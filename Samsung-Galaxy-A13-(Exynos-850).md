@@ -18,7 +18,7 @@ PREREQUISITES: SAMSUNG A13 (SM-A135F) ROOTED WITH MAGISK AND UNLOCKED BOOTLOADER
 
 [Link to AOSP (Only get arm32_binder64-ab-vanilla.img.xz)](https://github.com/TrebleDroid/treble_experimentations/releases)
 
-Disclaimer:
+# **Disclaimer:**
 
 I am not responsible for lost data, identity theft, lost money, security vulnerabilities, bricked devices or any other hardware or software malfunctions that comes as a result of trying these GSI flashing steps.
 BACKUP YOUR DATA AND OLD rom BEFORE trying these steps.
@@ -36,6 +36,8 @@ BACKUP YOUR DATA AND OLD rom BEFORE trying these steps.
 
 With that out of the way, here are the steps, pretty straightforward.
 
+# **STEPS**
+
 1. Flash TWRP
 2. Wipe -> Format Data -> yes -> format the data
 3. Main menu -> Reboot -> Recovery
@@ -52,4 +54,6 @@ With that out of the way, here are the steps, pretty straightforward.
 ### NOTE: Experimental - some features like calling do not work, I am currently looking for a fix to all mobile data/calling related features. 
 Update: Calling/VOLTE is broken?? with flossims. Use whatsapp or data to call/text. Messaging works though.
 
-Credits: All CRdroid/GSI devs, mcrazymanu for the TWRP and magisk for the root step, extra credits goes out to anyone involved in development for this phone/chipset (eg. physwizz)
+# **Credits where it is due**
+
+Credits: All GSI devs, mcrazymanu for the TWRP and magisk for the root step, extra credits goes out to anyone involved in development for this phone/chipset (eg. physwizz)
