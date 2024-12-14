@@ -6,6 +6,7 @@ PREREQUISITES: SAMSUNG A13 (SM-A135F) ROOTED WITH MAGISK AND UNLOCKED BOOTLOADER
 
 ### Tested on SM-A135F binary version 5.
 
+# **GSI LIST**
 
 [Link to TWRP](https://xdaforums.com/t/recovery-twrp-3-6-11-unofficial-for-samsung-a135f-a13.4485961/)
 
