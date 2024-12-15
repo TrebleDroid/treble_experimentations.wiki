@@ -6,9 +6,11 @@ PREREQUISITES: SAMSUNG A13 (SM-A135F) ROOTED WITH MAGISK AND UNLOCKED BOOTLOADER
 
 ### Tested on SM-A135F binary version 5.
 
-# **GSI LIST**
+# **GSI LIST AND USEFUL DOWNLOADS**
 
 [Link to TWRP](https://xdaforums.com/t/recovery-twrp-3-6-11-unofficial-for-samsung-a135f-a13.4485961/)
+
+[Multidisabler download](https://xdaforums.com/attachments/multidisabler-samsung-3-1-zip.5172523/)
 
 [Link to CRDROID Rom](https://github.com/naz664/crDroid_gsi/releases)
 
