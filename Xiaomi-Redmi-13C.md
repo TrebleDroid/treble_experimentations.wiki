@@ -1,9 +1,6 @@
 # Redmi 13C (gale/gust)
 ![Redmi 13C](https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-13c.jpg)
 
-### NOTE: There already are ROMs for the Redmi 13C. Go use them instead of these unstable GSI's.
-AOSP isn't unstable.
-
 ### Hardware support:
 - Camera: working
 - VoLTE: working (needs Phh Treble config)
@@ -17,6 +14,8 @@ AOSP isn't unstable.
 
 ### Notes:
 - If the screen goes dark during flashing in fastbootd, it's still in fastbootd. It's just turning the screen off to save power. You can wake the screen up by pressing the power button.
+
+- There already are ROMs for the Redmi 13C. Go use them instead.
 
 ### Flashing instructions:
 
