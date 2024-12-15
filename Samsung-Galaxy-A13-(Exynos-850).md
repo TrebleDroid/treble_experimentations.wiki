@@ -41,7 +41,7 @@ With that out of the way, here are the steps, pretty straightforward.
 1. Flash TWRP
 2. Wipe -> Format Data -> yes -> format the data
 3. Main menu -> Reboot -> Recovery
-4. Download CRdroid GSI (10.8) (a64_bvN-unofficial) by nazim and samsung multidisabler zip.
+4. Download your GSI of choice and the samsung multidisabler zip.
 5. Unzip, transfer to phone and flash CRdroid as image to /system in TWRP.
 6. Wipe -> advanced wipe -> Data -> Repair or change FS -> Change to EXT4
 7. Reboot recovery
