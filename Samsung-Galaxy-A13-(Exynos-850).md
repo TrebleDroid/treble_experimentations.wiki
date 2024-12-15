@@ -56,4 +56,4 @@ Update: Calling/VOLTE is broken?? with flossims. Use whatsapp or data to call/te
 
 # **Credits where it is due**
 
-Credits: All GSI devs, mcrazymanu for the TWRP and magisk for the root step, extra credits goes out to anyone involved in development for this phone/chipset (eg. physwizz)
+Credits: All GSI devs, phhusson, the whole treble project, Google, Samsung (for the phone, nothing else..), mcrazymanu for the TWRP and magisk for the root step, extra credits goes out to anyone involved in development for this phone/chipset (eg. physwizz)
