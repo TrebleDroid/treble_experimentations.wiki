@@ -54,7 +54,7 @@ With that out of the way, here are the steps, pretty straightforward.
 10. ENJOY!!!
 
 ### NOTE: Experimental - some features like calling do not work, I am currently looking for a fix to all mobile data/calling related features. 
-Update: Calling/VOLTE is broken?? with flossims. Use whatsapp or data to call/text. Messaging works though.
+Update: Calling/VOLTE shows up but is broken with flossims. I don't reccomend using flossims, just use whatsapp or data to call/text. Messaging works though (even though it shows up as not sent).
 
 # **Credits where it is due**
 
