@@ -44,7 +44,7 @@ With that out of the way, here are the steps, pretty straightforward.
 2. Wipe -> Format Data -> yes -> format the data
 3. Main menu -> Reboot -> Recovery
 4. Download your GSI of choice and the samsung multidisabler zip.
-5. Unzip, transfer to phone and flash your GSI of choice as image to /system in TWRP.
+5. Unzip, transfer to phone and flash your GSI of choice as image to /system in TWRP. (Install Image -> Select your GSI -> System Image -> Swipe and flash)
 6. Wipe -> advanced wipe -> Data -> Repair or change FS -> Change to EXT4
 7. Reboot recovery
 8. Wipe -> Advanced wipe -> data -> repair or change FS -> Change to F2FS then reboot back to recovery
