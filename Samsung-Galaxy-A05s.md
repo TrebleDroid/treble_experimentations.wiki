@@ -25,5 +25,5 @@ Tested by:
 
 ## ℹ️ Additional Notes
 
-- The status bar is terribly misaligned. On Evolution X GSIs from November 2024 or later, go to Phh Treble settings -> Misc features and set the status bar left padding to 55 to fix the alignment. You can also use Iconify to fix status bar alignment on other GSIs.
+- The status bar is terribly misaligned. On Evolution X GSIs from November 2024 or later, go to Phh Treble settings -> Misc features and set the status bar start padding to 55 to fix the alignment. You can also use Iconify to fix status bar alignment on other GSIs.
 - While mobile data does work out of the box, you have to install FLOSS IMS to get voice calling and incoming SMS working. You won't get audio when voice calling on SIM2.
