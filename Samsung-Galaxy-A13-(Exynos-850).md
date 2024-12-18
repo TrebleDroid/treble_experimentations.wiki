@@ -1,5 +1,5 @@
 # STEPS TO INSTALL GSI ON A SAMSUNG GALAXY A13 *SM-A135F*
-## TESTED WITH: AOSP BY TREBLEDROID, CRDROID, LINEAGEOS 21 TD BY ANDYYAN. Currently attempting to compile a PixelOS 14 GSI for a64.
+## TESTED WITH: AOSP BY TREBLEDROID, CRDROID, LINEAGEOS 21 TD BY ANDYYAN.
 PREREQUISITES: SAMSUNG A13 (SM-A135F) ROOTED WITH MAGISK AND UNLOCKED BOOTLOADER!!! <-- HIGHLY IMPORTANT
 
 ### Note: When installing GSI make sure the android version you have flashed on the phone already is lower or the same version of the GSI you are flashing. Thanks to Samsungs binary system, you can only downgrade to a few versions on your binary. If you are on android 12, stay on that and make sure you don't update for full GSI compatibility with GSIs like pixelexperience and SparkOS.
