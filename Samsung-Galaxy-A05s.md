@@ -3,20 +3,20 @@
 ## 📃 Steps to install
 Refer to [this](https://t.me/a05s_updates/3).
 
-Keep in mind that on binary 5 or newer, the touch screen does not work on TWRP. You'll need to use a mouse hooked up to a USB-C OTG adapter to navigate through the TWRP interface and enter fastboot mode. Once you're in fastboot mode, you can unplug the mouse from your phone and plug your phone into a PC.
+Keep in mind that on binary S5 or newer, the touch screen does not work on TWRP. You'll need to use a mouse hooked up to a USB-C OTG adapter to navigate through the TWRP interface and enter fastboot mode. Once you're in fastboot mode, you can unplug the mouse from your phone and plug your phone into a PC.
 
 ## ⚙️ Hardware support
 
-| Component                 | Status | Comment                                                   |
-|---------------------------|--------|-----------------------------------------------------------|
+| Component                 | Status  | Comment                                                   |
+|---------------------------|---------|-----------------------------------------------------------|
 | Camera                    | ⚠️     | Partially works, 720p/1080p video capture is only 30 fps  |
 | Speaker / Mic             | ✅     | Works                                                     |
 | Bluetooth                 | ❔     | Untested                                                  |
 | WiFi                      | ✅     | Works                                                     |
 | Tethering                 | ✅     | Works                                                     |
-| SIM / Mobile Data / Voice | ⚠️     | Partially works, Voice calling works reliably only on SIM1  |
+| SIM / Cellular            | ⚠️     | Partially works                                           |
 | VoLTE/VoWiFi              | ❌     | Does not work                                             |
-| Fingerprint               | ✅     | Works                                             |
+| Fingerprint               | ✅     | Works                                                     |
 | Face recognition          | ❔     | Untested                                                  |
 | Offline Charging          | ⚠️     | Does not show percentage                                  |
 
@@ -25,5 +25,5 @@ Tested by:
 
 ## ℹ️ Additional Notes
 
-- The status bar is terribly misaligned. On TrebleDroid-based GSIs from November 2024 or later, go to Phh Treble settings -> Misc features and set the status bar left padding to 55 to fix the alignment.
-- While mobile data does work, you won't get audio when voice calling on SIM2.
+- The status bar is terribly misaligned. On Evolution X GSIs from November 2024 or later, go to Phh Treble settings -> Misc features and set the status bar left padding to 55 to fix the alignment. You can also use Iconify to fix status bar alignment on other GSIs.
+- While mobile data does work out of the box, you have to install FLOSS IMS to get voice calling and incoming SMS working. You won't get audio when voice calling on SIM2.
