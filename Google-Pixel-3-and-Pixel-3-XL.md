@@ -17,21 +17,8 @@ Hardware status summary or important caveats:
 If someone maintains presets for your device, you can tell people how to apply those. https://github.com/TrebleDroid/treble_presets
 
 ## 📃 Steps to install
-This is for DSU Sideloader
-
-* Step 1
-* Step 2
-* Step 3
-
-<!-- 
-Most modern devices follow the generic procedure using fastboot.
-
-fastboot flash system system-arm64-aonly-gapps-su.img
-fastboot -w
-fastboot reboot
-
-Include useful info! For example: what to do if the system image is too large.
--->
+Haven't tested yet as I don't want to nuke my only phone.
+Chances are, generic instructions can be followed
 
 ## ⚙️ Hardware support
 
@@ -50,13 +37,12 @@ Common components may include: Camera, SIM / Mobile Data / Voice, Speaker / Mic,
 People are not interested in what works, so put what doesn't work first.
 -->
 
-Tested By: Pocket2441 - G013A UK, Firmware Version @ Date tested
+Tested By: Pocket2441 - G013A UK, TrebleDroid Builders ASOP 15 GSI image @ Sunday 22 December 2024
 
 ## ℹ️ Additional Notes
 
 - GSIs installed using DSU Sideloader
 - Minmal testing done
-- 
 <!-- Additional information that some people might find useful or non-critical issues.
 
 - X feature doesn't work...
