@@ -1,13 +1,12 @@
-# 📱 Google Pixel 3 - Blueline
-<!-- e.g. Google Pixel 6a - bluejay -->
+# 📱 Google Pixel 3 - Blueline 
 
-
-<!-- 
-Important device info most people should know.
-
-Device Info (arch, VNDK support):
-
-**System-as-root | VNDK Lite | ARM64**
+|          Device Info From Treble Info app     | Output From Treble Info |
+|---------------------------|-------|
+|Architecture |ARM64|
+| VNDK Version |34.0 (Android 14 Upside Down Cake)| 
+| System As root / A/B Structure |A/B|
+| VNDK | Not in lite mode/Not needed|
+| Dynamic Partitions | Yes|
 
 Hardware status summary or important caveats:
 
@@ -16,9 +15,9 @@ Hardware status summary or important caveats:
 - Z breaks Y, so...
 
 If someone maintains presets for your device, you can tell people how to apply those. https://github.com/TrebleDroid/treble_presets
--->
 
 ## 📃 Steps to install
+This is for DSU Sideloader
 
 * Step 1
 * Step 2
