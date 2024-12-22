@@ -5,7 +5,7 @@
 |Architecture |ARM64|
 | VNDK Version |34.0 (Android 14 Upside Down Cake)| 
 | System As root / A/B Structure |A/B|
-| VNDK | Not in lite mode/Not needed|
+| VNDK | Not in lite mode/Not needed (Use a image without VNDKLite)|
 | Dynamic Partitions | Yes|
 
 Hardware status summary or important caveats:
