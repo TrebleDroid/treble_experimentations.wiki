@@ -3,7 +3,7 @@
 |          Device Info From Treble Info app     | Output From Treble Info |
 |---------------------------|-------|
 |Architecture |ARM64|
-| VNDK Version |34.0 (Android 14 Upside Down Cake)| 
+| VNDK Version, Might be wrong, Would like a double check |34.0 (Android 14 Upside Down Cake)| 
 | System As root / A/B Structure |A/B|
 | VNDK | Not in lite mode/Not needed (Use a image without VNDKLite)|
 | Dynamic Partitions | Yes|
