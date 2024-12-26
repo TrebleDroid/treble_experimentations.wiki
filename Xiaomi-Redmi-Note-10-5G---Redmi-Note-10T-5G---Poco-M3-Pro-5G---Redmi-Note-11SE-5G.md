@@ -73,3 +73,4 @@ If you are rooted with Magisk, you can flash [this hotfix module](https://t.me/p
 * NaokoShoto - camellian @ evolutionX_arm64-ab-vndklite-7.6-unofficial-20230216 (Ponces build)
 * Masterofobzene - camellian @ LineageOS-22.0-20241225-VANILLA-EXT4-GSI.7z (MisterZtr build) - NO INTERNET (wifi nor data)
 * Masterofobzene - camellian @ aosp-arm64-ab-vanilla-15.0-20241108.img.xz (Ponces build) - NO INTERNET (wifi nor data)
+* Masterofobzene - camellian @ system-td-arm64-ab-vanilla.img.xz (TrebleDroid Builders build) - NO INTERNET (wifi nor data)
