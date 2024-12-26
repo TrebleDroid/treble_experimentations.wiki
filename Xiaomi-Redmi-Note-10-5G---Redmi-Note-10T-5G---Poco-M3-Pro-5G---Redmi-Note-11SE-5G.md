@@ -71,3 +71,5 @@ If you are rooted with Magisk, you can flash [this hotfix module](https://t.me/p
 * NaokoShoto - camellian @ PixelExperience_arm64-ab-12.0-20211218 (Ponces build)
 * KucingAbu - camellian @ ProjectElixir-3.6-gsi-13.0-20230223-1108-OFFICIAL (KrutosX & Lynix build)
 * NaokoShoto - camellian @ evolutionX_arm64-ab-vndklite-7.6-unofficial-20230216 (Ponces build)
+* Masterofobzene - camellian @ LineageOS-22.0-20241225-VANILLA-EXT4-GSI.7z (MisterZtr build) - NO INTERNET (wifi nor data)
+* Masterofobzene - camellian @ aosp-arm64-ab-vanilla-15.0-20241108.img.xz (Ponces build) - NO INTERNET (wifi nor data)
