@@ -3,9 +3,9 @@
 ## 📃 Steps to install
 Refer to [this](https://t.me/a05s_updates/3).
 
-Keep in mind that on TWRP builds for binary 5 or newer, the touch screen does not work. You'll need to use a mouse hooked up to a USB-C OTG adapter to navigate through the TWRP interface and enter fastboot mode. Once you're in fastboot mode, you can unplug the mouse from your phone and plug your phone into a PC.
+Keep in mind that on binary 5 or newer, the touch screen does not work on regular TWRP. You'll need to use a mouse hooked up to a USB-C OTG adapter to navigate through the TWRP interface and enter fastboot mode. Once you're in fastboot mode, you can unplug the mouse from your phone and plug your phone into a PC.
 
-Or you can alternatively install [this](https://github.com/galaxy-a05s/android_device_samsung_a05s/releases/download/TWRP-A057F-ARCHIVE/TWRP_4_Crypton.tar) build of TWRP by [@cd-Crypton](https://github.com/cd-Crypton).
+Or you can alternatively install [this](https://github.com/galaxy-a05s/android_device_samsung_a05s/releases/download/TWRP-A057F-ARCHIVE/TWRP_4_Crypton.tar) custom build of TWRP by [@cd-Crypton](https://github.com/cd-Crypton).
 
 ## ⚙️ Hardware support
 
