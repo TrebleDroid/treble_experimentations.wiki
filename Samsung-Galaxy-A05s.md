@@ -1,11 +1,9 @@
 # 📱 Samsung Galaxy A05s - a05s
 
 ## 📃 Steps to install
-Refer to [this](https://t.me/a05s_updates/3).
+Refer to [this](https://t.me/a05s_updates/3). For the A057F model, if it's on binary 5 or newer, download [@cd-Crypton](https://github.com/cd-Crypton)'s build of TWRP (named "TWRP_4_Crypton.tar").
 
-Keep in mind that on binary 5 or newer, the touch screen does not work on regular TWRP. You'll need to use a mouse hooked up to a USB-C OTG adapter to navigate through the TWRP interface and enter fastboot mode. Once you're in fastboot mode, you can unplug the mouse from your phone and plug your phone into a PC.
-
-Or you can alternatively install [this](https://github.com/galaxy-a05s/android_device_samsung_a05s/releases/download/TWRP-A057F-ARCHIVE/TWRP_4_Crypton.tar) custom build of TWRP by [@cd-Crypton](https://github.com/cd-Crypton).
+On other models (A057G and A057M), you might need to use a mouse hooked up to a USB-C OTG adapter to navigate through the TWRP interface if the touch screen doesn't work on your phone. Once you're in fastboot mode, you can unplug the mouse from your phone and plug your phone into a PC.
 
 ## ⚙️ Hardware support
 
@@ -30,3 +28,4 @@ Tested by:
 
 - The status bar is terribly misaligned. On Evolution X GSIs from November 2024 or later, go to Phh Treble Settings -> Misc features and set the status bar start padding to 55 to fix the alignment. Use [Iconify](https://github.com/Mahmud0808/Iconify) to fix status bar alignment on other GSIs.
 - While mobile data does work out of the box, you have to install FLOSS IMS to get voice calling and incoming SMS working. You won't get audio when voice calling on SIM2.
+- There is a Magisk [module](https://github.com/yuztra/yuztra/raw/cecdac78cba78abd9ae52cc01c008011ba9727b2/A05s_VoLTE_Fix_GSI.zip) that fixes VoLTE, but it's currently untested.
