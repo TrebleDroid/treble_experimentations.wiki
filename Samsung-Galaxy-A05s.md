@@ -7,18 +7,18 @@ On other models (A057G and A057M), you might need to use a mouse hooked up to a 
 
 ## ⚙️ Hardware support
 
-| Component                 | Status  | Comment                                                   |
-|---------------------------|---------|-----------------------------------------------------------|
-| Camera                    | ⚠️     | Partially works, 720p/1080p video capture is only 30 fps  |
-| Speaker / Mic             | ✅     | Works                                                     |
-| Bluetooth                 | ✅     | Works                                                     |
-| WiFi                      | ✅     | Works                                                     |
-| Tethering                 | ✅     | Works                                                     |
-| SIM / Cellular            | ⚠️     | Partially works                                           |
-| VoLTE/VoWiFi              | ❌     | Does not work                                             |
-| Fingerprint               | ✅     | Works                                                     |
-| Face recognition          | ✅     | Works                                                     |
-| Offline Charging          | ⚠️     | Does not show percentage                                  |
+| Component        | Status  | Comment                                                   |
+|------------------|---------|-----------------------------------------------------------|
+| Camera           | ⚠️     | Partially works, 720p/1080p video capture is only 30 fps  |
+| Speaker / Mic    | ✅     | Works                                                     |
+| Bluetooth        | ✅     | Works                                                     |
+| WiFi             | ✅     | Works                                                     |
+| Tethering        | ✅     | Works                                                     |
+| SIM / Cellular   | ✅     | Works with a Magisk [module](https://github.com/yuztra/yuztra/raw/cecdac78cba78abd9ae52cc01c008011ba9727b2/A05s_VoLTE_Fix_GSI.zip)|
+| VoLTE / VoWiFi   | ✅     | Works with a Magisk [module](https://github.com/yuztra/yuztra/raw/cecdac78cba78abd9ae52cc01c008011ba9727b2/A05s_VoLTE_Fix_GSI.zip)|
+| Fingerprint      | ✅     | Works                                                     |
+| Face recognition | ✅     | Works                                                     |
+| Offline Charging | ⚠️     | Does not show percentage                                  |
 
 Tested by:
 - [@yuztra](https://github.com/yuztra), SM-A057F (XID), A057FXXS7CXJ2, on 2024-12-17
@@ -27,5 +27,3 @@ Tested by:
 ## ℹ️ Additional Notes
 
 - The status bar is terribly misaligned. On Evolution X GSIs from November 2024 or later, go to Phh Treble Settings -> Misc features and set the status bar start padding to 55 to fix the alignment. Use [Iconify](https://github.com/Mahmud0808/Iconify) to fix status bar alignment on other GSIs.
-- While mobile data does work out of the box, you have to install FLOSS IMS to get voice calling and incoming SMS working. You won't get audio when voice calling on SIM2.
-- There is a Magisk [module](https://github.com/yuztra/yuztra/raw/cecdac78cba78abd9ae52cc01c008011ba9727b2/A05s_VoLTE_Fix_GSI.zip) that fixes VoLTE, but it's currently untested.
