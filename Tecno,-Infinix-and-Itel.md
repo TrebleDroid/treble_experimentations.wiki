@@ -10,6 +10,7 @@
 |[[Tecno Spark 5]]|KD7|✓|A|arm64|
 |[[Tecno Spark 6]]|KE7|✓|A/B|arm64|
 |[[Tecno Spark 10 Pro]]|KI7|✓|A/B|arm64|
+|[[Tecno Spark 20]]|KJ5|✓|A/B|arm64|
 |[[Tecno Spark 7P]]|V8's KF7j|✓|A/B|arm64|
 |[[Infinix Hot 7 ]]|X624B|?|A only |arm32
 |[[Infinix Hot 8]]|X650|✓|A/B|arm_binder64|
@@ -30,4 +31,3 @@
 |[[Infinix SMART 8 Plus]]|X6526|?|A/B|arm_binder64
 |[[Infinix SMART 6 HD]]|X6512|?|A/B|arm_binder64
 |[[Itel A32F]]|f8007|✓|A|arm|
-|[[Tecno Spark 20]]|KJ5|✓|A/B|arm64|
