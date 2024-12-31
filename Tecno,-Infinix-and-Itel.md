@@ -30,3 +30,4 @@
 |[[Infinix SMART 8 Plus]]|X6526|?|A/B|arm_binder64
 |[[Infinix SMART 6 HD]]|X6512|?|A/B|arm_binder64
 |[[Itel A32F]]|f8007|✓|A|arm|
+|[[Tecno Spark 20]]|KJ5|✓|A/B|arm64|
