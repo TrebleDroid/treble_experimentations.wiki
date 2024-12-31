@@ -4,9 +4,14 @@
 ###### Most of the GSIs work fine, but some may have different minor bugs
 
 ### Recommendations
-- **[Evolution X](https://github.com/mytja/treble_evo/releases):**  
 
 - **[crDroid (Android 14)](https://github.com/ChonDoit/treble_superior_patches/releases/):**  
+
+- **[DerpFest](https://github.com/KoysX/treble_DerpFest_GSI/releases):**
+
+- **[Evolution X](https://github.com/mytja/treble_evo/releases):**  
+
+- **[Breeze GSI](https://t.me/PixelExperienceGsi/227397):**  
   
 ---
 
@@ -20,8 +25,6 @@
 - **[LineageOS TD-based](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-td/):**  
 
 - **[Voltage OS](https://github.com/cawilliamson/treble_voltage/releases/):**  
-  
-- **[Breeze GSI](https://t.me/PixelExperienceGsi/227397):**  
 
 - **[LineageOS A15](https://github.com/MisterZtr/LineageOS_gsi/releases):**  
 
@@ -88,10 +91,10 @@
    
 ## Tweaks
 ### Enable VoLTE
-Go to Settings -> Phh Treble Settings -> IMS -> Click "Create IMS APN"
-Go to Settings -> Phh Treble Settings -> IMS -> Install IMS APK for MediaTek S Vendor
-
-
+- Go to Settings -> Phh Treble Settings -> IMS features -> Click "Create IMS APN"
+- Go to Settings -> Phh Treble Settings -> IMS features -> Install IMS APK for MediaTek S Vendor
+- Go to Settings -> Phh Treble Settings -> IMS features -> turn on "Request IMS Network"
+- Go to Settings -> Phh Treble Settings -> IMS features -> turn on "Force the presence of 4G Calling setting"
 then reboot
 
 ---
