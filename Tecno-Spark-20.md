@@ -5,7 +5,7 @@
 
 ### Recommendations
 
-- **[crDroid (Android 14)](https://github.com/ChonDoit/treble_superior_patches/releases/):**  
+- **[crDroid (Android 14)](https://github.com/naz664/crDroid_gsi/releases):**  
 
 - **[DerpFest](https://github.com/KoysX/treble_DerpFest_GSI/releases):**
 
@@ -65,7 +65,7 @@
 * Empty out logical partitions used by the stock ROM to free some space:
     ```
     $ fastboot delete-logical-partition product
-	$ fastboot delete-logical-partition system_ext
+    $ fastboot delete-logical-partition system_ext
     ```
 * Flash the system image with the GSI build you want to put on:
     ```
@@ -95,7 +95,7 @@
 - Go to Settings -> Phh Treble Settings -> IMS features -> Install IMS APK for MediaTek S Vendor
 - Go to Settings -> Phh Treble Settings -> IMS features -> turn on "Request IMS Network"
 - Go to Settings -> Phh Treble Settings -> IMS features -> turn on "Force the presence of 4G Calling setting"
-then reboot
+- then reboot
 
 ---
    
