@@ -14,7 +14,7 @@
 
 ### Decent Choices
 - **[AOSP](https://github.com/ponces/treble_aosp/releases):**  
-  A good option with a solid and stable performance.
+  Decent
 
 - **[iodéOS](https://gitlab.iode.tech/ota/release/-/tree/master/gsi):**  
   Decent smoothness paired with privacy-focused features for users who prioritize data protection.
