@@ -29,7 +29,7 @@
   Provides decent smoothness and good performance.
   
 - **[Breeze GSI](https://t.me/PixelExperienceGsi/227397):**  
-  Moderate performance, not ideal for users seeking top-tier smoothness.
+  Decent smoothness
 
 - **[LineageOS A15](https://github.com/MisterZtr/LineageOS_gsi/releases):**  
    Offers a lightweight and smooth experience.
