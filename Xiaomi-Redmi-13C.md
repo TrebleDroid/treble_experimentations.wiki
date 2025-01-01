@@ -8,7 +8,7 @@
 - Wi-Fi: working
 - SIM/Mobile Data: working
 - Fingerprint: working
-- NFC: not tested
+- NFC: logo shows(untested though)
 - MTP: working
 - Speaker/Mic: working
 
