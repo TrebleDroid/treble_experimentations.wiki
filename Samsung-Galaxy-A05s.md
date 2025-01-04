@@ -28,4 +28,4 @@ Tested by:
 
 - The status bar is terribly misaligned. On Evolution X GSIs from November 2024 or later, go to Phh Treble Settings -> Misc features and set the status bar start padding to 55 to fix the alignment. Use [Iconify](https://github.com/Mahmud0808/Iconify) to fix status bar alignment on other GSIs.
 - While mobile data does work out of the box, you have to install FLOSS IMS to get voice calling and incoming SMS working. You won't get audio when voice calling on SIM2.
-- There is a Magisk [module](https://github.com/yuztra/yuztra/raw/cecdac78cba78abd9ae52cc01c008011ba9727b2/A05s_VoLTE_Fix_GSI.zip) that fixes VoLTE, but it's currently untested.
+- A version of the open-source Qualcomm IMS is available as a Magisk [module](https://github.com/yuztra/yuztra/raw/cecdac78cba78abd9ae52cc01c008011ba9727b2/A05s_VoLTE_Fix_GSI.zip), however it doesn't work on certain GSIs.
