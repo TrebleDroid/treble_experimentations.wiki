@@ -1,7 +1,6 @@
-# 📱 Redmi Note 11 Pro 4G - viva/veux
-<!-- e.g. Google Pixel 6a - bluejay -->
+# 📱 Xiaomi Redmi Note 11 Pro 4G - viva/vida
 
-`viva` is the global version while `veux` is the India-exclusive version.
+`viva` is the global version while `vida` is the India-exclusive version.
 
 Mediatek MT6781 (ARM64) - VNDK 31.0
 
