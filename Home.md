@@ -1,4 +1,4 @@
-## ![android GSI](https://i.imgur.com/cJJ0zxQ.png)
+## ![Android GSI](https://raw.githubusercontent.com/changanmoon/changanmoon/refs/heads/pictures/android-gsi.png)
 ### What is Project Treble, GSI, etc?
 Here's [[Frequently Asked Questions (FAQ)]]
 
