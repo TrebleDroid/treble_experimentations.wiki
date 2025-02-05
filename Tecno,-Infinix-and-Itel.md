@@ -24,6 +24,7 @@
 |[[Infinix Note 10 Pro]]|X695C|✓|A/B|arm64|
 |[[Infinix Note 12 Turbo]]|X670|✓|A/B|arm64|
 |[[Infinix Note 30 / 30 Pro]]|X6833B/X678B|✓|A/B|arm64|
+|[[Infinix Hot 30]]|X6831|✓|A/B|arm64|
 |[[Infinix SMART 5]] or [[Infinix Hot 10 Lite]]|X657B|✓|A/B|arm_binder64
 |[[Infinix Zero 6]]|X620|✓|A/B|arm64|
 |[[Infinix Zero 8]]|X687|✓|A/B|arm64|
