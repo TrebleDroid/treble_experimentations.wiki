@@ -4,35 +4,42 @@ Works as expected.
 
 ## Steps to install
 
-**WARNING: This guide assumes that you are using the A slot instead of the B slot. To move to the A slot, use `fastboot set_active a`, flash super.img from firmware and reboot, or you can use the B slot by replacing all the "_a" suffix to "_b" suffix.**
-
 * Unlock bootloader
 * Disable VBMETA
     ```
     fastboot --disable-verification --disable-verity flash vbmeta vbmeta.img
     ```
 * Enter fastboot
+
     ```
     adb reboot fastboot
     ```
+
     or
+
     ```
     fastboot reboot fastboot
     ```
+
 * Remove product and system_ext partitions
+
     ```
-    fastboot delete-logical-partition product_a
-    fastboot delete-logical-partition system_ext_a
+    fastboot delete-logical-partition product
+    fastboot delete-logical-partition system_ext
     ```
 
 * Flash the GSI
+
     ```
-    fastboot flash system_a system-ab-gsi.img
+    fastboot flash system system.img
     ```
+
 * Wipe data
+
     ```
     fastboot -w
     ```
+
 * Reboot the device 
 * Factory reset (if showing error)
 
@@ -44,7 +51,7 @@ The current TD based GSI builds doesn't include the overlay for Infinix Hot 30 (
 
 Use as a [Magisk](https://github.com/topjohnwu/Magisk) Module.
 
-**WARNING: The system won't work properly if the overlay isn't installed. **
+**WARNING: The system won't work properly if the overlay isn't installed.**
 
 ### Hardware Support
 
