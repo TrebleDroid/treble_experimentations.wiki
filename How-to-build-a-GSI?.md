@@ -127,7 +127,7 @@ git am patch
 
 5. Go to the phh device repo and run `bash generate.sh vendor/lineage/config/common_full_phone.mk` - adapting for the ROM you wish to build for. 
 
-6. Lunch the [build variant](https://github.com/TrebleDroid/treble_experimentations/blob/master/build.sh#L380) you want (ex. treble_arm64_avN-userdebug) and start the build
+6. Lunch the [build variant](https://github.com/TrebleDroid/treble_experimentations/blob/master/build.sh#L380) you want (ex. treble_arm64_bvN-userdebug) and start the build
 
 ```
 . build/envsetup.sh
