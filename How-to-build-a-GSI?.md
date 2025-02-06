@@ -100,14 +100,14 @@ In simple steps:
 
 1. Repo init the rom you want to build GSI for.
 ```
-# LineageOS 19.1 is used for this example
+# LineageOS 22.1 is used for this example
 mkdir ~/rom &&  cd ~/rom
-repo init -u https://github.com/LineageOS/android.git -b lineage-19.1
+repo init -u https://github.com/LineageOS/android.git -b lineage-22.1
 ```
 
 2. Add phh repos to your local_manifest
 ```
-git clone https://github.com/phhusson/treble_manifest .repo/local_manifests -b android-12.0
+git clone https://github.com/TrebleDroid/treble_manifest .repo/local_manifests -b android-15.0
 ```
 After git clone you need to remove or delete replace.xml (.repo/local_manifests/replace.xml) if you're building any ROM except AOSP GSI.
 
@@ -117,9 +117,9 @@ After git clone you need to remove or delete replace.xml (.repo/local_manifests/
 repo sync -c -j6 --force-sync --no-tags --no-clone-bundle
 ```
 
-4. Modify the source to fix issues in other devices using [phh patches](https://github.com/phhusson/treble_experimentations/releases/latest/download/patches-for-developers.zip):
+4. Modify the source to fix issues in other devices using [phh patches](https://github.com/TrebleDroid/treble_experimentations/releases/latest/download/patches-for-developers.zip):
 
-* Download [the patches](https://github.com/phhusson/treble_experimentations/releases/latest/download/patches-for-developers.zip), then apply each patch in its project:
+* Download [the patches](https://github.com/TrebleDroid/treble_experimentations/releases/latest/download/patches-for-developers.zip), then apply each patch in its project:
 
 ```
 git am patch
@@ -127,11 +127,11 @@ git am patch
 
 5. Go to the phh device repo and run `bash generate.sh vendor/lineage/config/common_full_phone.mk` - adapting for the ROM you wish to build for. 
 
-6. Lunch the [build variant](https://github.com/phhusson/treble_experimentations/blob/master/build.sh#L380) you want (ex. treble_arm64_avN-userdebug) and start the build
+6. Lunch the [build variant](https://github.com/TrebleDroid/treble_experimentations/blob/master/build.sh#L380) you want (ex. treble_arm64_avN-userdebug) and start the build
 
 ```
 . build/envsetup.sh
-lunch treble_arm64_avN-userdebug
+lunch treble_arm64_bvN-userdebug
 WITHOUT_CHECK_API=true make -j$(nproc) systemimage
 ```
 
