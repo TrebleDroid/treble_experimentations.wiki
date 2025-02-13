@@ -47,6 +47,7 @@
 |[[DEXP B260]]|b260|✓|A|arm|
 |[[DEXP BL250]]|bl250|✓|A|arm|
 |[[DIGMA VOX V40 3G]]|VT4055MG|✓|A|arm|
+|[[Doogee T10s]]||✓|A/B|arm64|
 |[[Doogee X5]]|X5|✓|A|arm|
 |[[Doogee X5 Max]]|X5max|✓|A|arm|
 |[[Doogee X5 Max Pro]]|X5max_PRO|✓|A|arm|
