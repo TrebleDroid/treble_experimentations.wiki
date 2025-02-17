@@ -28,7 +28,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 14	
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|31 Jan|iodéOS|iodé.tech|[Download release](https://gitlab.iode.tech/ota/release/-/tree/master/gsi) / [Download beta](https://gitlab.iode.tech/ota/betas)|[GitLab](https://gitlab.iode.tech/os/public/manifests/android)|ARM64|Dec 2024|
+|31 Jan|iodéOS|iodé.tech|[Download release](https://gitlab.iode.tech/ota/release/-/tree/master/gsi) / [Download beta](https://gitlab.iode.tech/ota/betas)|[GitLab](https://gitlab.iode.tech/os/public/manifests/android)|ARM64|Jan 2025|
 |14 Jun|Google GSI|Google|[Download](https://ci.android.com/builds/branches/aosp-android14-gsi/grid?) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jun 2024|
 |08 May|AOSP|TrebleDroid Builders|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|[GitHub](https://github.com/TrebleDroid)|ARM64 - Binder|Mar 2024|
 
