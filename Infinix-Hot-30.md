@@ -5,11 +5,11 @@ Works as expected.
 ## Steps to install
 
 * Unlock bootloader
-* Disable VBMETA
+* Disable verification and AVB by flashing stock vbmeta.
     ```
     fastboot --disable-verification --disable-verity flash vbmeta vbmeta.img
     ```
-* Enter fastboot
+* Enter fastbootd
 
     ```
     adb reboot fastboot
