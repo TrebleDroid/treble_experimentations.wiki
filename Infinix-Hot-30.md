@@ -70,7 +70,7 @@ Use as a [Magisk](https://github.com/topjohnwu/Magisk) Module.
 | Tethering                 | Works                                                    |
 | Proximity Sensor          | Works                                                    |
 | Accelerometer / Gyroscope | Works                                                    |
-| VoLTE                     | Works with "IMS features / Install IMS APK for MediaTek S vendor / |
+| VoLTE                     | Works with "IMS features / Install IMS APK for MediaTek R+ vendor / |
 |                           | Force presence of 4G calling / Re-toggle VoLTE in SIM settings" |
 | RCS Message               | Works                                                    |
 | Fingerprint               | Works                                                    |
@@ -89,3 +89,4 @@ Use as a [Magisk](https://github.com/topjohnwu/Magisk) Module.
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 10.2 - 2025-01-18](https://github.com/mytja/treble_evo/releases/tag/20250118)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 9.7 - 2024-12-26](https://github.com/mytja/treble_evo/releases/tag/20241226)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [LineageOS 21 TD-based](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-td/lineage-21.0-20250125-UNOFFICIAL-arm64_bgN-signed.img.gz/download)
+- [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Phh' GSI - android_15.0.0_r9 ci-20250117](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250117)
