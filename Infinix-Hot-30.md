@@ -2,6 +2,8 @@
 
 Works as expected.
 
+Required GSI: ARM64 A/B
+
 ## Steps to install
 
 * Unlock bootloader
