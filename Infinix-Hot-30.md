@@ -2,7 +2,7 @@
 
 Works as expected.
 
-Required GSI: ARM64 A/B
+Required GSI: ARM64 A/B VNDK
 
 ## Steps to install
 
