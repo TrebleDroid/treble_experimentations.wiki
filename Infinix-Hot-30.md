@@ -53,13 +53,64 @@ Use as a [Magisk](https://github.com/topjohnwu/Magisk) Module.
 
 **WARNING: The system won't work properly if the overlay isn't installed.**
 
+### Post Installation Tweaks
+
+Open Settings > Phh Treble Settings
+
+Transsion Features: 
+
+- Enable DT2W (For double tap to wake, uses more battery) 
+- Enable USB OTG (for OTG) 
+
+Doze Features: 
+
+- Enable Handwave Gesture 
+- Enable Out-of-pocket gesture
+
+Misc Features: 
+
+- Use alternate way to detect headset. 
+- Disable Audio Effects (Fixes calling and microphone issues in few apps, breaks audio in VLC though) 
+- Brighten Screen on Face Unlock. 
+- Force FPS > 1080x2460@90.0 (For 90hz)
+- Rotation perf hint instead of touch. 
+- Mediatek GED KPI Support
+- Disable SF GL Backpressure 
+- Disable SF HWC Backpressure 
+- Force enable Camera2API HAL3
+- Use System wide BT HAL
+- Allow binder thread on incoming call. 
+- Disable "Voice Call In" Route
+- Secure adb
+
+IMS Features: 
+
+- Create IMS APN
+- Install IMS APK for MediaTek R+ vendor
+- Request IMS Network
+- Force presence of 4G calling
+
+Customization Features
+
+- System UI Tuner > Status Bar > Headset (for headset icon) 
+
+Play Integrity Fix:
+
+Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix/releases) and [TrickyStore](https://github.com/5ec1cff/TrickyStore) 
+
+Kernel Tweaks (might improve performance and battery life):
+
+Install [KTweak](https://github.com/tytydraco/ktweak/releases) as Magisk Module. 
+
+**Warning:** Do not install any fast charging module. They have Qualcomm Specific Codes and might break fast charging. 
+
 ### Hardware Support
 
 | Component                 | Comment                                                  |
 |---------------------------|----------------------------------------------------------|
 | Camera                    | Works                                                    |
 | Speaker / Mic             | Works                                                    |
-| Headphone                 | Works                                                    |
+| Headphone                 | Works                                                     |
 | USB DAC                   | Untested                                                 |
 | USB OTG                   | Untested                                                 |
 | GPS                       | Works                                                    |
@@ -77,7 +128,7 @@ Use as a [Magisk](https://github.com/topjohnwu/Magisk) Module.
 | Brightness                | Works                                                    |
 | Auto Brightness           | Works                                                    |
 | Offline Charging          | Works                                                    |
-| Fast Charging             | Works                                                    |
+| Fast Charging             | Works (when screen turned off)                                                   |
 | Display Refreshing Rate   | Supports 60Hz/90Hz with "Misc features / Force FPS"      |
 |                           | Enable "Dynamic FPS" for dynamic switching               |
 | Double Tap To Wake        | Works                                                    |
