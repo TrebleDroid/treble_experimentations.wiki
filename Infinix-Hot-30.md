@@ -98,11 +98,7 @@ Customization Features
 
 Play Integrity Fix:
 
-Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix/releases) and [TrickyStore](https://github.com/5ec1cff/TrickyStore) 
-
-Kernel Tweaks (might improve performance and battery life):
-
-Install [KTweak](https://github.com/tytydraco/ktweak/releases) as Magisk Module. 
+Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix/releases) and [TrickyStore](https://github.com/5ec1cff/TrickyStore)  
 
 **Warning:** Do not install any fast charging module. They have Qualcomm Specific Codes and might break fast charging. 
 
