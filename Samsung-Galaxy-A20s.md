@@ -77,13 +77,14 @@ To boot Android 15 GSIs, you need a custom kernel with [this fix](https://github
 | VoLTE / VoWiFi            | No. Tried PHH's FLOSS IMS but didn't manage to get it to work                                |
 | WiFi / Hotspot            | Yes                                                                                          |
 | Bluetooth / BT Tethering  | Turns on, but didn't test it yet                                                             |
-| USB Tethering             | Not tested                                                                                   |
+| USB Tethering             | Yes                                                                                          |
 | GPS                       | Yes                                                                                          |
 | Camera / Flashlight       | Yes, but wide & depth cameras aren't exposed so apps can't detect it                         |
 | Speaker / Mic             | Yes                                                                                          |
 | Headphones                | Yes                                                                                          |
 | Fingerprint               | No                                                                                           |
+| SD Card                   | Not tested                                                                                   |
+| ADB / MTP / PTP / MIDI    | ADB works. Other modes don't seem to work. Tried with the usual MTP kernel fix but no luck   |
 | Offline Charging          | No                                                                                           |
-| MTP & PTP                 | No. Tried with the usual kernel fix but still doesn't work                                   |
 
 GSI tested: [android_15.0.0_r9 ci-20250117](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250117) on an A207M/DS with permissive SELinux
