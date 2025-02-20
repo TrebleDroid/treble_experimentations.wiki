@@ -1,68 +1,29 @@
-# Device
-
-Summary of what works and doesn't
+# Samsung Galaxy A20s
 
 ## Steps to install
 
-* Make sure you have a way to revert back to stock firmware if needed (this usually goes without saying).
-* Make sure to unlock your A20s bootloader **(This will wipe all data so make sure to backup first)**
-
-    * Connect your device to a Wi-Fi network
-    * Open Settings>About Phone>Software Information>Tap Build Number 7 times
-    * Authenticate with your lock screen method or fingerprint if asked
-    * Go back, then open Developer options
-    * Enable USB Debugging>Press OK when a dialog box appears
-    * Enable OEM unlocking>Press OK when a dialog box appears too
-    * Long press the power button>Tap Power Off twice then wait for phone to vibrate or screen to become fully dim to make sure the phone is fully off
-    * Connect one side of the USB cable to a PC then keep pressing both volume buttons (don't press the power button yet) and connect the other side of the USB cable to your phone
-    * Let go of all buttons when the screen turns on and you see the warning about custom binaries
+1. All of the following information is for the Android 11 firmware (specifically kernel & vendor). So update your phone to Android 11 if you haven't already
+2. Unlock the bootloader **(This will wipe all data so make sure to backup first)**
+    * Connect to a Wi-Fi network
+    * Enable developer options
+    * In developer options, enable OEM unlocking
+    * Boot into download mode
+        * With the phone off, hold both volume keys and plug your device to a computer. Release the buttons once you see a blue screen
     * Long press volume up button for about 7 seconds then let go of it
-    * Press volume up once to confirm bootloader unlocking process **(This will erase all the data in the phone so BE SURE to make a BACKUP first)**
+    * Press volume up once to confirm bootloader unlocking process **(This will erase all the data in the phone)**
+3. Download a GSI, make sure it's **ARM64 A/B**. Its file extension should be **".img"** if its a zip, tar or xz (whatever) it probably needs to be extracted.
+4. Download an **[empty vbmeta](https://drive.google.com/file/d/16xBFnIqcYZd8N0zqdhIk8kd_Bi-Lbxw6/view?usp=sharing)** (to disable secure boot verification)
+5. Boot into recovery mode (`adb reboot recovery` or turn on the phone holding the volume up & power key)
+6. Press **factory reset**, **erase cache partition** and then **Reboot to bootloader**.
+7. Flash the GSI and VBMETA using your preferred method:
+    * **Heimdall (Windows/Linux)**: Boot into download mode & run `heimdall flash --SYSTEM <gsi.img> --VBMETA <vbmeta.img>`. Note that Heimdall on Windows might require you to install some drivers.
+    * **Odin (Windows)**: Boot into download mode, rename the GSI to `system.img`, rename the VBMETA image to `vbmeta.img`, add both to a TAR file & flash it in the AP slot. Note that some versions of Odin might not work properly.
 
-
-* Download a **GSI**, and make sure it's **ARM64 A/B vndklite**
-
-    * You may also download Gapps GSIs if you want, but I don't know if the `system` partition on this device will allow for this.
-    * The maximum size for a GSI as I tested was **2.3GB**, others larger may or may not work, haven't tested.
-
-* Download **heimdall-flash** package, if you are on fedora (which I recommend), you can just do that:
-```
-sudo dnf install heimdall
-```
-
-* Prepare your GSI by storing it alongwith an **empty vbmeta** (to disable secure boot verification) in a folder, let's say the folder will be called `a20s_gsi`, you may create that folder in your home directory by running the following commands:
-```
-cd ~
-mkdir a20s_gsi
-cd a20s_gsi
-```
-
-* Copy your **GSI file** into that folder, you may just use the graphical file manager to simplify that process, and rename it `gsi.img`
-* Copy the **empty vbmeta image** file `avbnull.img` file into the **same folder as above** (you may download this file from [here](https://drive.google.com/file/d/16xBFnIqcYZd8N0zqdhIk8kd_Bi-Lbxw6/view?usp=sharing) if you don't have it)
-* Fully power down your phone (long press power button and tap "power off" twice, then wait for screen to be fully dim and for the device to viberate).
-* Reboot into **recovery mode**, and do a **factory reset** and **erase cache partition**, then choose **power off**
-* Boot into **download mode** (long press **both volume buttons** then **connect usb cable** then **let go of all buttons when the screen turns on**)
-* Press **volume up** once to **confirm** going into **DL mode**
-* Connect your phone into your pc and run
-```
-heimdall detect
-```
-this should give device detected.
-
-* Start a **terminal** in the **same directory you created earlier in this guide** (in this case it's the `a20s_gsi` folder) and **run the following commands**:
-```
-heimdall flash --SYSTEM gsi.img --VBMETA avbnull.img
-```
-
-* where of course `gsi.img` should be the **gsi file**
-* and `avbnull.img` is the **empty vbmeta image file**
-* Press enter, wait for it to reach 100% for both SYSTEM and VBMETA, once completed, your phone will reboot, enjoy!
-
+## Important
+The bootloader of this device has a bug where it refuses to load modified **boot** or **recovery** partitions. If you ever plan on doing this (for example to install Magisk or TWRP), you need to "fix" the boot/recovery image first. [More information here](https://github.com/GalaxyA20s/A20s-Fix-Bootable-Image)
 
 ## Hardware support
-
-## Android 13
-
+### Android 13
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
 | Camera                    | Works                                                     |
@@ -70,7 +31,7 @@ heimdall flash --SYSTEM gsi.img --VBMETA avbnull.img
 | Bluetooth                 | Works (and BT Audio works too)                            |
 | WiFi                      | Works                                                     |
 | SIM / Mobile Data / Voice | Works (To hear the other side in call you have to enable some setting under Phh Settings>Misc settings under telephony settings)                                                    |
-| VoLTE                     | Not working, works in stock FW, Might work if you [create an overlay](https://github.com/TrebleDroid/treble_experimentations/wiki/How-to-create-an-overlay%3F)                                             |
+| VoLTE                     | Not working, works in stock FW                            |
 | Fingerprint               | Works                                                     |
 | Offline Charging          | Untested                                                  |
 | Fast Charging             | Works                                                     |
@@ -79,16 +40,13 @@ heimdall flash --SYSTEM gsi.img --VBMETA avbnull.img
 | MTP (Connection to PC via Cable) and other connection modes | Only options File Transfer and PTP don't work, USB Tethering and MIDI work properly                             |
 | ADB (via Wi-Fi or USB)                          | Works                                                          |
 | Other feature             | To be tested                                              |
----
 
 Tested By: **InsertX2k** - On **SM-A207F/DS(EGY)**, Build Number - **A207FXXS5CWF1**
 
 GSI Tested: [LineageOS 20.0 TD-Based](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20241118-UNOFFICIAL-arm64_bvN-vndklite.img.gz/download) (arm64 a/b vndklite GSI)
 
-## Android 14
-
-This device booted properly on Android 14 TrebleDroid GSI
-
+----
+### Android 14
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
 | Camera                    | Works                                                     |
@@ -105,10 +63,10 @@ This device booted properly on Android 14 TrebleDroid GSI
 | MTP (Connection to PC via Cable) and other connection modes | Only options File Transfer and PTP don't work, USB Tethering and MIDI work properly                             |
 | ADB (via Wi-Fi or USB)                          | Works                                                          |
 | Other feature             | To be tested                                              |
----
 
 GSI tested: [android_14.0.0_r27 ci-20240226 TrebleDroid](https://github.com/TrebleDroid/treble_experimentations/releases/download/ci-20240226/system-td-arm64-ab-vndklite-vanilla.img.xz)
 
+---
 ## Android 15
 
 Unfortunately, not booting in Android 15 TrebleDroid GSI, this may get fixed in later updates of TD GSIs, but that's what I tested.
