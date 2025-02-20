@@ -47,6 +47,7 @@ GSI Tested: [LineageOS 20.0 TD-Based](https://sourceforge.net/projects/andyyan-g
 
 ----
 ### Android 14
+Note: Android 14 QPR2 and QPR3 GSIs don't boot. This is probably related to the same issue in Android 15 (more info below)
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
 | Camera                    | Works                                                     |
@@ -54,7 +55,7 @@ GSI Tested: [LineageOS 20.0 TD-Based](https://sourceforge.net/projects/andyyan-g
 | Bluetooth                 | Works (and BT Audio works too)                            |
 | WiFi                      | Works                                                     |
 | SIM / Mobile Data / Voice | Untested                                                  |
-| VoLTE                     | Not working, works in stock FW, Might work if you [create an overlay](https://github.com/TrebleDroid/treble_experimentations/wiki/How-to-create-an-overlay%3F)                                             |
+| VoLTE                     | Not working, works in stock FW                            |
 | Fingerprint               | Works                                                     |
 | Offline Charging          | Untested                                                  |
 | Fast Charging             | Works                                                     |
@@ -68,7 +69,20 @@ GSI tested: [android_14.0.0_r27 ci-20240226 TrebleDroid](https://github.com/Treb
 
 ---
 ## Android 15
+To boot Android 15 GSIs, you need a custom kernel with [this fix](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/commit/e8bedc92132230962d4bbaca3af56fdaf67a2a80).
 
-Unfortunately, not booting in Android 15 TrebleDroid GSI, this may get fixed in later updates of TD GSIs, but that's what I tested.
+| Component                 |      Works?                                                                                  |
+|---------------------------|----------------------------------------------------------------------------------------------|
+| SIM / Mobile Data / Voice | Yes                                                                                          |
+| VoLTE                     | No. Tried PHH's FLOSS IMS but didn't manage to get it to work                                |
+| WiFi / Hotspot            | Yes                                                                                          |
+| Bluetooth                 | Yes                                                                                          | 
+| GPS                       | Yes                                                                                          |
+| Camera / Flashlight       | Yes, but wide & depth cameras aren't exposed so apps can't detect it                         |
+| Speaker / Mic             | Yes                                                                                          |
+| Headphones                | Yes                                                                                          |
+| Fingerprint               | No                                                                                           |
+| Offline Charging          | No                                                                                           |
+| MTP & PTP                 | No. Tried with the usual kernel fix but still doesn't work                                   |
 
-GSI tested: [android_15.0.0_r5 ci-20241218](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20241218)
+GSI tested: [android_15.0.0_r9 ci-20250117](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250117) on an A207M/DS with permissive SELinux
