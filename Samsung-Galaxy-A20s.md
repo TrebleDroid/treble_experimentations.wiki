@@ -73,10 +73,11 @@ To boot Android 15 GSIs, you need a custom kernel with [this fix](https://github
 
 | Component                 |      Works?                                                                                  |
 |---------------------------|----------------------------------------------------------------------------------------------|
-| SIM / Mobile Data / Voice | Yes                                                                                          |
-| VoLTE                     | No. Tried PHH's FLOSS IMS but didn't manage to get it to work                                |
+| SIM / Mobile Data / Voice / SMS | Yes                                                                                    |
+| VoLTE / VoWiFi            | No. Tried PHH's FLOSS IMS but didn't manage to get it to work                                |
 | WiFi / Hotspot            | Yes                                                                                          |
-| Bluetooth                 | Yes                                                                                          | 
+| Bluetooth / BT Tethering  | Turns on, but didn't test it yet                                                             |
+| USB Tethering             | Not tested                                                                                   |
 | GPS                       | Yes                                                                                          |
 | Camera / Flashlight       | Yes, but wide & depth cameras aren't exposed so apps can't detect it                         |
 | Speaker / Mic             | Yes                                                                                          |
