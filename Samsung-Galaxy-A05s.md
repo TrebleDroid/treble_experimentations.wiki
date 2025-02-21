@@ -1,7 +1,7 @@
 # 📱 Samsung Galaxy A05s - a05s
 
 ## 📃 Steps to install
-Refer to [this](https://t.me/a05s_updates/3). For the A057F model, if it's on binary 5 or newer, download [@cd-Crypton](https://github.com/cd-Crypton)'s build of TWRP (named "TWRP_4_Crypton.tar").
+Refer to [this](https://t.me/a05s_updates/3). For the A057F model, if it's on binary 5 or newer **and** has an Ilitek touch screen, flash this [custom](https://t.me/samsung_a05s/1/17684?single) build of TWRP. Chipone touch screens are not currently supported at the time of writing.
 
 On other models (A057G and A057M), you might need to use a mouse hooked up to a USB-C OTG adapter to navigate through the TWRP interface if the touch screen doesn't work on your phone. Once you're in fastboot mode, you can unplug the mouse from your phone and plug your phone into a PC.
 
