@@ -2,7 +2,7 @@
 
 ## Steps to install
 
-1. All of the following information is for the Android 11 firmware (specifically kernel & vendor). So update your phone to Android 11 if you haven't already
+1. All of the following information applies only to devices with the Android 11 firmware. So update yours to Android 11 if you haven't already
 2. Unlock the bootloader **(This will wipe all data so make sure to backup first)**
     * Connect to a Wi-Fi network
     * Enable developer options
@@ -14,10 +14,10 @@
 3. Download a GSI, make sure it's **ARM64 A/B**. Its file extension should be **".img"** if its a zip, tar or xz (whatever) it probably needs to be extracted.
 4. Download an **[empty vbmeta](https://drive.google.com/file/d/16xBFnIqcYZd8N0zqdhIk8kd_Bi-Lbxw6/view?usp=sharing)** (to disable secure boot verification)
 5. Boot into recovery mode (`adb reboot recovery` or turn on the phone holding the volume up & power key)
-6. Press **factory reset**, **erase cache partition** and then **Reboot to bootloader**.
-7. Flash the GSI and VBMETA using your preferred method:
-    * **Heimdall (Windows/Linux)**: Boot into download mode & run `heimdall flash --SYSTEM <gsi.img> --VBMETA <vbmeta.img>`. Note that Heimdall on Windows might require you to install some drivers.
-    * **Odin (Windows)**: Boot into download mode, rename the GSI to `system.img`, rename the VBMETA image to `vbmeta.img`, add both to a TAR file & flash it in the AP slot. Note that some versions of Odin might not work properly.
+6. Press **factory reset**, **erase cache partition** and then **Reboot to bootloader** (to boot into download mode).
+7. With the device in download mode, flash the GSI and VBMETA using your preferred method:
+    * **Heimdall (Windows/Linux)**: Run `heimdall flash --SYSTEM <gsi.img> --VBMETA <vbmeta.img>`. Note that Heimdall on Windows might require you to install some drivers.
+    * **Odin (Windows)**: Rename the GSI to `system.img`, rename the VBMETA image to `vbmeta.img`, add both to a TAR file & flash it in the AP slot. Note that some versions of Odin might not work properly.
 
 ## Important
 The bootloader of this device has a bug where it refuses to load modified **boot** or **recovery** partitions. If you ever plan on doing this (for example to install Magisk or TWRP), you need to "fix" the boot/recovery image first. [More information here](https://github.com/GalaxyA20s/A20s-Fix-Bootable-Image)
@@ -79,7 +79,7 @@ To boot Android 15 GSIs, you need a custom kernel with [this fix](https://github
 | Bluetooth / BT Tethering  | Turns on, but didn't test it yet                                                             |
 | USB Tethering             | Yes                                                                                          |
 | GPS                       | Yes                                                                                          |
-| Camera / Flashlight       | Yes, but wide & depth cameras aren't exposed so apps can't detect it                         |
+| Camera / Flashlight       | Yes, but ultrawide & depth cameras aren't exposed so apps can't detect it                         |
 | Speaker / Mic             | Yes                                                                                          |
 | Headphones                | Yes                                                                                          |
 | Fingerprint               | No                                                                                           |
