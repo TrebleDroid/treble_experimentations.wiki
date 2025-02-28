@@ -95,6 +95,7 @@
 |[[Razer Phone]]|cheryl|✓|A/B|arm64|
 |[[Razer Phone 2]]|aura|✓|A/B|arm64|
 |[[RED Hydrogen One]]|HydrogenONE|✓|A/B|arm64|
+|[[Schok Volt SV55]]|SV55216|✓|A/B|arm_binder64|
 |[[Sharp Aquos P6 / V1]]|HD1|✓|A/B|arm64|
 |[[Sharp Aquos S2 / C10]]|SS2 / SAT|✓|A/B|arm64|
 |[[Sharp Aquos S3 / D10]]|HH1 / HH6 and SD1|✓|A/B|arm64|
