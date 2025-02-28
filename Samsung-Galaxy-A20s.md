@@ -11,13 +11,13 @@
         * With the phone off, hold both volume keys and plug your device to a computer. Release the buttons once you see a blue screen
     * Long press volume up button for about 7 seconds then let go of it
     * Press volume up once to confirm bootloader unlocking process **(This will erase all the data in the phone)**
-3. Download a GSI, make sure it's **ARM64 A/B**. Its file extension should be **".img"** if its a zip, tar or xz (whatever) it probably needs to be extracted.
+3. Download a GSI, make sure it's **ARM64 A/B vndklite**. Its file extension should be **".img"** if its a zip, tar or xz (whatever) it probably needs to be extracted.
 4. Download an **[empty vbmeta](https://drive.google.com/file/d/16xBFnIqcYZd8N0zqdhIk8kd_Bi-Lbxw6/view?usp=sharing)** (to disable secure boot verification)
 5. Boot into recovery mode (`adb reboot recovery` or turn on the phone holding the volume up & power key)
 6. Press **factory reset**, **erase cache partition** and then **Reboot to bootloader** (to boot into download mode).
 7. With the device in download mode, flash the GSI and VBMETA using your preferred method:
     * **Heimdall (Windows/Linux)**: Run `heimdall flash --SYSTEM <gsi.img> --VBMETA <vbmeta.img>`. Note that Heimdall on Windows might require you to install some drivers.
-    * **Odin (Windows)**: Rename the GSI to `system.img`, rename the VBMETA image to `vbmeta.img`, add both to a TAR file & flash it in the AP slot. Note that some versions of Odin might not work properly.
+    * **Odin (Windows)**: Rename the GSI to `system.img.ext4`, rename the VBMETA image to `vbmeta.img`, add both to a TAR file & flash it in the AP slot. Note that some versions of Odin might not work properly.
 
 ## Important
 The bootloader of this device has a bug where it refuses to load modified **boot** or **recovery** partitions. If you ever plan on doing this (for example to install Magisk or TWRP), you need to "fix" the boot/recovery image first. [More information here](https://github.com/GalaxyA20s/A20s-Fix-Bootable-Image)
