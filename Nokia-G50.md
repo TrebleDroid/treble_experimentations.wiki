@@ -1,6 +1,6 @@
 # [Nokia G50] - [punisher / PHR]
 
-Bootloader Unlock : TBD (following test is performed on prototype unit with retail OS)
+Bootloader Unlock : This is currently paid service.
 
 ## Hardware Support (Android 11)
 
