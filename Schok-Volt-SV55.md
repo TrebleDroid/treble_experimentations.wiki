@@ -14,9 +14,9 @@
 
 ## Additional Notes
 
-You'll need to delete product partition under fastbootd before flashing GSI:
+You'll need to delete product and system_ext partition under fastbootd before flashing GSI:
 ```
-fastboot delete-logical-partition system_ext_a
+fastboot delete-logical-partition system_ext
 fastboot delete-logical-partition product
 ```
 
