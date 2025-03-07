@@ -1,7 +1,12 @@
 # General Mobile GM 24 Pro (G514 / G515)
 
-- Mostly all of the features work, except fingerprint. Needs to be worked on
-- This device *might* also be "NUU A25" and "DCODE Bold 3 Pro"
+- A phone released by General Mobile in August 2023 under the new "GM 24" series. It is known to be "COOSEA F40 Pro" from COOSEA GROUP's websites before the phone's launch along with GM Phoenix 5G being COOSEA X9, but both of the phones seem to have vanished from COOSEA's website after both the phones have launched. The phone features a stunning 6.7-inch AMOLED display with decent performance with it's Helio G99 processor. Some of the cons of the phone are the camera and microphones. They are very under acceptable quality.
+
+## Disclaimer! This phone is also known as:
+- COOSEA F40 Pro (ODM model)
+- DCODE Bold 3 Pro (Pakistan)
+- NUU A25 (USA)
+- nuvey PRO K10 (Uzbekistan)
 
 ## Device properties
 
@@ -21,7 +26,6 @@ Rear Camera  | 50.0MP + 2.0MP + 0.08MP
 Front Camera | 16.0MP
 Release Date | August 2023
 
-
 ## Steps to install
 
 * Boot into fastboot (Note: After selecting "fastboot mode", there's no visual signal that you're in fastboot. Make sure you verify it by running `fastboot devices`
@@ -37,9 +41,15 @@ Release Date | August 2023
     $ fastboot reboot fastboot
     ```
 
-* Flash system (you might have to delete the product and/or system_a-cow partition to flash large images)
+* Flash system
     ```
     $ fastboot flash system system_arm64-vanilla.img
+    ```
+
+* In case of insufficient space:
+    ```
+    $ fastboot delete-logical-partition product
+    $ fastboot delete-logical-partition system-a_cow
     ```
 
 ## Hardware support
@@ -57,11 +67,8 @@ Release Date | August 2023
 | Offline Charging          | Working                                                   |
 ---
 
-## Resources
-| Resource    | Link | By |
-|-------------|------|----|
-| **STOCK ROM** | To be uploaded| loongruige |
-| Dark logo   | [logo_final.bin](https://cdn.discordapp.com/attachments/1227287601560424448/1244252092743290911/logo_final.bin?ex=66546f8f&is=66531e0f&hm=ab6a70cfa81afe712673bea6b5a38d2f88e5fad74bbf2d3acf8adbb3802f2caa&) | loongruige |
-| Patched LK (with delay) | [lk_a.bin](https://cdn.discordapp.com/attachments/1227287601560424448/1244252170317074452/lk_a.bin?ex=66546fa2&is=66531e22&hm=dbb79089af5f12d86b6d65e4a3d2e0e8a458dce7972b27057fd55efe88a72e4c&) | loongruige |
+## Extra notes by users:
+- Even though the phone is released with Android 13, the vendor image is from Android 12, as mentioned on the build.prop file. The vendor didn't change in the Android 14 update.
 
-Tested By: [loongruige](https://github.com/loongruige) - G514, Android 13 - May 2024
+Tested By:
+[lruige](https://github.com/lruige) - G514, Android 13 - May 2024 & March 2025
