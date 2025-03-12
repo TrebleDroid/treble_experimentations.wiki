@@ -4,14 +4,14 @@
 
 1. All of the following information applies only to devices with the Android 11 firmware. So update yours to Android 11 if you haven't already
 2. Unlock the bootloader **(This will wipe all data so make sure to backup first)**
-    * Connect to a Wi-Fi network
+    * Make sure the phone is connected to internet
     * Enable developer options
     * In developer options, enable OEM unlocking
     * Boot into download mode
         * With the phone off, hold both volume keys and plug your device to a computer. Release the buttons once you see a blue screen
-    * Long press volume up button for about 7 seconds then let go of it
+    * Hold Volume Up for about 7 seconds then let go of it
     * Press volume up once to confirm bootloader unlocking process **(This will erase all the data in the phone)**
-3. Download a GSI, make sure it's **ARM64 A/B vndklite**. Its file extension should be **".img"** if its a zip, tar or xz (whatever) it probably needs to be extracted.
+3. Download a GSI, make sure it's **ARM64 A/B**. Its file extension should be **".img"** if its a zip, tar or xz (whatever) it probably needs to be extracted.
 4. Download an **[empty vbmeta](https://drive.google.com/file/d/16xBFnIqcYZd8N0zqdhIk8kd_Bi-Lbxw6/view?usp=sharing)** (to disable secure boot verification)
 5. Boot into recovery mode (`adb reboot recovery` or turn on the phone holding the volume up & power key)
 6. Press **factory reset**, **erase cache partition** and then **Reboot to bootloader** (to boot into download mode).
@@ -20,7 +20,7 @@
     * **Odin (Windows)**: Rename the GSI to `system.img.ext4`, rename the VBMETA image to `vbmeta.img`, add both to a TAR file & flash it in the AP slot. Note that some versions of Odin might not work properly.
 
 ## Important
-The bootloader of this device has a bug where it refuses to load modified **boot** or **recovery** partitions. If you ever plan on doing this (for example to install Magisk or TWRP), you need to "fix" the boot/recovery image first. [More information here](https://github.com/GalaxyA20s/A20s-Fix-Bootable-Image)
+The bootloader of this device has a bug where it refuses to load modified **boot** or **recovery** partitions. If you ever plan on modifying them (for example to install Magisk or TWRP), you need to "fix" the boot/recovery image first. [More information here](https://github.com/GalaxyA20s/A20s-Fix-Bootable-Image)
 
 ## Hardware support
 ### Android 13
@@ -47,7 +47,7 @@ GSI Tested: [LineageOS 20.0 TD-Based](https://sourceforge.net/projects/andyyan-g
 
 ----
 ### Android 14
-Note: Android 14 QPR2 and QPR3 GSIs don't boot. This is probably related to the same issue in Android 15 (more info below)
+**Note**: Android 14 QPR2 and QPR3 GSIs don't boot. This is probably caused by the same issue preventing Android 15 from booting (more info below)
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
 | Camera                    | Works                                                     |
@@ -79,12 +79,12 @@ To boot Android 15 GSIs, you need a custom kernel with [this fix](https://github
 | Bluetooth / BT Tethering  | Turns on, but didn't test it yet                                                             |
 | USB Tethering             | Yes                                                                                          |
 | GPS                       | Yes                                                                                          |
-| Camera / Flashlight       | Yes, but ultrawide & depth cameras aren't exposed so apps can't detect it                         |
+| Camera / Flashlight       | Yes, but ultrawide & depth cameras aren't exposed so apps can't detect them                  |
 | Speaker / Mic             | Yes                                                                                          |
 | Headphones                | Yes                                                                                          |
 | Fingerprint               | No                                                                                           |
 | SD Card                   | Not tested                                                                                   |
-| ADB / MTP / PTP / MIDI    | ADB works. Other modes don't seem to work. Tried with the usual MTP kernel fix but no luck   |
+| ADB / MTP / PTP / MIDI    | ADB works. MTP and other modes don't.                                                        |
 | Offline Charging          | No                                                                                           |
 
 GSI tested: [android_15.0.0_r9 ci-20250117](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250117) on an A207M/DS with permissive SELinux
