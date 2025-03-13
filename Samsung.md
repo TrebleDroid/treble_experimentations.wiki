@@ -1,6 +1,7 @@
 |Device Name|Codename|Support from OEM|Image Type|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
 |[[Samsung Galaxy A6 (2018)]]|a6lte|✓|A/B|arm_binder64|
+|[Samsung Galaxy A01](https://github.com/TrebleDroid/treble_experimentations/wiki/Galaxy-A01)|a01q|✓|A/B|arm_binder64|
 |[Samsung Galaxy A01Core](https://github.com/phhusson/treble_experimentations/wiki/Galaxy-A01Core-SM%E2%80%90A013G)|a013|✓|A/B|arm_binder64|
 |[[Samsung Galaxy A04e]]|a042x|✓|A|arm64|
 |[[Samsung Galaxy A03]]|a03nnxx|✓|A/B|arm64|
