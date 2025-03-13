@@ -2,7 +2,7 @@
 
 * Ensure you have latest official software
 * Unlock Bootloader
-* Flash [horoidrom's TWRP 3.7](https://androidfilehost.com/?fid=10620683726822064218)
+* Flash [horoidrom's TWRP 3.7](https://androidfilehost.com/?fid=10620683726822064218) with Odin (AP)
 * Reboot to recovery, wipe Data, Cache and Dalvik
 * From recovery, select Reboot, Fastboot
 * Erase system: `fastboot erase system`
