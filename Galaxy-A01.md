@@ -1,5 +1,6 @@
 # 📱 Galaxy A01 - a01q
-System-as-root | arm_binder64
+- System-as-root | arm_binder64
+- Version tested: SM‐A015M/DS
 ## 📃 Steps to install
 
 * Ensure you have latest official software
