@@ -1,4 +1,6 @@
-# Steps to install
+# 📱 Galaxy A01 - a01q
+System-as-root | arm_binder64
+## 📃 Steps to install
 
 * Ensure you have latest official software
 * Unlock Bootloader
@@ -10,7 +12,7 @@
 * Flash GSI: `fastboot flash system /path/to/your/system.img`
 * Reboot to system
 
-## Hardware support
+## ⚙️ Hardware support
 
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
@@ -25,6 +27,6 @@
 | Offline Charging          | Works                                                     |
 ---
 
-GSI tested: [AndyYan's LineageOS 20.0](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/).
-
-The gallery app has some issues playing videos recorded with the camera app, though downloaded videos can be played smoothly. Not sure why is that. VLC works fine for both occasions.
+## ℹ️ Additional Notes
+- GSI tested: [AndyYan's LineageOS 20.0](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/).
+- The gallery app has some issues playing videos recorded with the camera app, though downloaded videos can be played smoothly. Not sure why is that. VLC works fine for both occasions.
