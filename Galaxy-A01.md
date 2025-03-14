@@ -31,4 +31,4 @@
 ## ℹ️ Additional Notes
 - GSI tested: [AndyYan's LineageOS 20.0](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/).
 - The gallery app has some issues playing videos recorded with the camera app, though downloaded videos can be played smoothly. Not sure why is that. VLC works fine for both occasions.
-- When the device is locked, incoming calls result in dialer app being black, with only the status bar visible. Alternative dialer apps such as Phone by Google work as intended.
+- When the device is locked, incoming calls result in a black dialer app, with only the status bar visible. Alternative dialer apps such as Phone by Google work as intended.
