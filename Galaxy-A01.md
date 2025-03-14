@@ -14,21 +14,18 @@
 * Reboot to system
 
 ## ⚙️ Hardware support
+| Component                 | Status |      Comment                                              |
+|---------------------------|--------|-----------------------------------------------------------|
+| Camera                    | ✅    |                                                           |
+| Speaker / Mic             | ✅    |                                                           |
+| SIM / Mobile Data / Voice | ✅    |                                                           |
+| Bluetooth                 | ✅    | If you enable System Wide BT HAL                          |
+| WiFi                      | ✅    |                                                           |
+| Thetering                 | ✅    |                                                           |
+| VoLTE                     | ❔     | Not tested                                                |
+| Face recognition          | ❔     | Not tested                                                |
+| Offline Charging          | ✅    |                                                           |
 
-| Component                 |      Comment                                              |
-|---------------------------|-----------------------------------------------------------|
-| Camera                    | Works                                                     |
-| Speaker / Mic             | Works                                                     |
-| Bluetooth                 | Works                                                     |
-| WiFi                      | Works                                                     |
-| Tethering                 | Works                                                     |
-| SIM / Mobile Data / Voice | Works                                                     |
-| VoLTE                     | Not tested                                                |
-| Face recognition          | Not tested                                                |
-| Offline Charging          | Works                                                     |
----
 
 ## ℹ️ Additional Notes
-- GSI tested: [AndyYan's LineageOS 20.0](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/).
-- The gallery app has some issues playing videos recorded with the camera app, though downloaded videos can be played smoothly. Not sure why is that. VLC works fine for both occasions.
-- When the device is locked, incoming calls result in a black dialer app, with only the status bar visible. Alternative dialer apps such as Phone by Google work as intended.
+- GSI tested: [AndyYan's LineageOS 21.0](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-td/).
