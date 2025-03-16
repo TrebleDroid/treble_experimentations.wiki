@@ -49,7 +49,7 @@ Required GSI: ARM64 A/B VNDK
 
 The current TD based GSI builds doesn't include the overlay for Infinix Hot 30 (X6831) by default. To install the overlay install this module:
 
-[Infinix.Hot.30.Overlay.zip](https://github.com/fluentmoheshwar/infinixhot30overlay/releases/download/v1.0/Infinix.Hot.30.Overlay.zip)
+[Infinix.Hot.30.Overlay.zip](https://github.com/fluentmoheshwar/infinixhot30overlay/releases/download/v1.1/Infinix.Hot.30.Overlay.zip)
 
 Use as a [Magisk](https://github.com/topjohnwu/Magisk) Module.
 
