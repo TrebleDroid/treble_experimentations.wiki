@@ -28,4 +28,5 @@
 
 
 ## ℹ️ Additional Notes
-- GSI tested: [AndyYan's LineageOS 21.0](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-td/).
+- GSI tested: [AndyYan's LineageOS 21.0](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-td/)
+- [More stuff on the A01/M01](https://t.me/samsung_galaxy_m01_a01_m11_a11/108) (Telegram Link)
