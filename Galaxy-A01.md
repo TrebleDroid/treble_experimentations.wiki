@@ -24,7 +24,7 @@
 | Thetering                 | ✅    |                                                           |
 | VoLTE                     | ❔     | Not tested                                                |
 | Face recognition          | ❔     | Not tested                                                |
-| Offline Charging          | ✅    |                                                           |
+| Offline Charging          | ⚠️    | Works but screen stays awake                              |
 
 
 ## ℹ️ Additional Notes
