@@ -1,0 +1,1 @@
+How to install a Kali nethunter with root? How to unlock a root? Please tell and suggest.
