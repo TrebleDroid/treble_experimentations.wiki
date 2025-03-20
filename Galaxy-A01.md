@@ -1,6 +1,7 @@
 # 📱 Galaxy A01 - a01q
 - System-as-root | arm_binder64
 - Version tested: SM‐A015M/DS
+- Please read this page in its entirety before attempting any of the steps
 ## 📃 Steps to install
 
 * Ensure you have the latest official software
@@ -9,9 +10,9 @@
 * Reboot to recovery, select 'Wipe' -> 'Format Data' -> 'yes'
 * Download Multidisabler from [this XDA thread](https://xdaforums.com/t/pie-10-11-system-as-root-multidisabler-disables-encryption-vaultkeeper-auto-flash-of-stock-recovery-proca-wsm-cass-etc.3919714/). If you want to keep encryption, download [this](https://github.com/SolidHal/multidisabler-samsung-keep-encryption/releases) instead
 * Now flash it onto your device with adb sideload: `adb sideload /path/to/multidisabler-samsung-3.1.zip `
-* Go to Wipe and format data again
+* Select 'Wipe' and format data again
 * Wipe Data, Cache and Dalvik (Factory Reset)
-* Select Reboot -> Fastboot
+* Select 'Reboot' -> 'Fastboot'
 * Erase system: `fastboot erase system`
 * Delete product: `fastboot delete-logical-partition product`
 * Flash GSI: `fastboot flash system /path/to/your/system.img`
