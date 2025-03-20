@@ -26,8 +26,8 @@ Required GSI: ARM64 A/B VNDK
 * Remove product and system_ext partitions
 
     ```
-    fastboot delete-logical-partition product
-    fastboot delete-logical-partition system_ext
+    fastboot delete-logical-partition product_a
+    fastboot delete-logical-partition system_ext_a
     ```
 
 * Flash the GSI
