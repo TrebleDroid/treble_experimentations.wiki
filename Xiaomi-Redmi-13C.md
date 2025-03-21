@@ -2,15 +2,15 @@
 ![Redmi 13C](https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-13c.jpg)
 
 ### Hardware support:
-- Camera: working
-- VoLTE: working (needs Phh Treble config)
-- Bluetooth: working
-- Wi-Fi: working
-- SIM/Mobile Data: working
-- Fingerprint: working
-- NFC: logo shows (untested though)
-- MTP: working
-- Speaker/Mic: working
+* Camera: working✅
+* VoLTE: working ⚠️ (needs Phh Treble config)
+* Bluetooth: working✅
+* Wi-Fi: working✅
+* SIM/Mobile Data: working ✅
+* Fingerprint: working✅
+* NFC: working? ✅
+* MTP: working✅
+* Speaker/Mic: working ✅
 
 ### Notes:
 - If the screen goes dark during flashing in fastbootd, it's still in fastbootd. It's just turning the screen off to save power. You can wake the screen up by pressing the power button.
@@ -33,8 +33,10 @@ Step 5: Erase userdata: `fastboot -w` # If this does not work, factory reset in 
 
 Step 6: Flash stock boot (optional but recommended): `fastboot flash boot PATH_TO_BOOT.img`
 
-Step 7: Disable dm-verity: `fastboot flash --disable-verity --disable-verification vbmeta PATH_TO_VBMETA.img`
+Step 7: Enter bootloader: fastboot reboot bootloader
 
-Step 8: Reboot by running `fastboot reboot`
+Step 8: Disable dm-verity: fastboot flash --disable-verity --disable-verification vbmeta PATH_TO_VBMETA.img
+
+Step 9: Reboot by running fastboot reboot
 
 If the phone starts bootlooping, try holding the power up button till you get to recovery and doing a factory reset.
