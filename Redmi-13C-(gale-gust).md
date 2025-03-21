@@ -1,16 +1,16 @@
 # Redmi 13C
 
-## Hardware support:
+## Hardware support(A14/ maybe A15):
 
-    Camera: working
-    VoLTE: working (needs Phh Treble config)
-    Bluetooth: working
-    Wi-Fi: working
-    SIM/Mobile Data: working
-    Fingerprint: working
-    NFC: logo shows(untested though)
-    MTP: working
-    Speaker/Mic: working
+    Camera: working✅
+    VoLTE: working ⚠️ (needs Phh Treble config)
+    Bluetooth: working✅
+    Wi-Fi: working✅
+    SIM/Mobile Data: working ✅
+    Fingerprint: working✅
+    NFC: working? ✅
+    MTP: working✅
+    Speaker/Mic: working ✅
 
 ## Notes:
 
