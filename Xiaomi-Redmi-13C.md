@@ -33,10 +33,10 @@ Step 5: Erase userdata: `fastboot -w` # If this does not work, factory reset in 
 
 Step 6: Flash stock boot (optional but recommended): `fastboot flash boot PATH_TO_BOOT.img`
 
-Step 7: Enter bootloader: fastboot reboot bootloader
+Step 7: Enter bootloader: `fastboot reboot bootloader`
 
-Step 8: Disable dm-verity: fastboot flash --disable-verity --disable-verification vbmeta PATH_TO_VBMETA.img
+Step 8: Disable dm-verity: `fastboot flash --disable-verity --disable-verification vbmeta PATH_TO_VBMETA.img`
 
-Step 9: Reboot by running fastboot reboot
+Step 9: Reboot by running: `fastboot reboot`
 
 If the phone starts bootlooping, try holding the power up button till you get to recovery and doing a factory reset.
