@@ -126,11 +126,12 @@ Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chit
 | Brightness                | Works                                                    |
 | Auto Brightness           | Works                                                    |
 | Offline Charging          | Works                                                    |
-| Fast Charging             | Works (when screen turned off)                                                   |
+| Fast Charging             | Works (when screen turned off)                           |
 | Display Refreshing Rate   | Supports 60Hz/90Hz with "Misc features / Force FPS"      |
 |                           | Enable "Dynamic FPS" for dynamic switching               |
 | Double Tap To Wake        | Works                                                    |
 | Vibration                 | Works                                                    |
+| FM Radio                  | Maybe (didn't work in my testing, but I think they are bug of the rom) |
 
 ---
 
@@ -139,3 +140,5 @@ Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chit
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 9.7 - 2024-12-26](https://github.com/mytja/treble_evo/releases/tag/20241226)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [LineageOS 21 TD-based](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-td/lineage-21.0-20250125-UNOFFICIAL-arm64_bgN-signed.img.gz/download)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Phh' GSI - android_15.0.0_r9 ci-20250117](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250117)
+- [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 10.3.1 - 2025-03-30](https://github.com/mytja/treble_evo/releases/tag/20250330)
+- [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 9.9.2 - 2025-03-19](https://github.com/mytja/treble_evo/releases/tag/20250319)
