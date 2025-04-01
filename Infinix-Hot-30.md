@@ -96,7 +96,7 @@ Customization Features
 
 - System UI Tuner > Status Bar > Headset (for headset icon) 
 
-Play Integrity Fix:
+Play Integrity Fix (only required if your GSI doesn't provide it by default):
 
 Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix/releases) and [TrickyStore](https://github.com/5ec1cff/TrickyStore)  
 
