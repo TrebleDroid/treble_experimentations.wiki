@@ -28,18 +28,24 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 |---------------------------|-----------------------------------------------------------|
 | Camera                    | Works                                                     |
 | Speaker / Mic             | Works                                                     |
-| Bluetooth                 | Works (and BT Audio works too)                            |
+| Bluetooth                 | Works (and BT Audio works too)*                            |
 | WiFi                      | Works                                                     |
-| SIM / Mobile Data / Voice | Works (To hear the other side in call you have to enable some setting under Phh Settings>Misc settings under telephony settings)                                                    |
+| SIM / Mobile Data / Voice | Works*** (To hear the other side in call you have to enable some setting under Phh Settings>Misc settings under telephony settings)                                                    |
 | VoLTE                     | Not working, works in stock FW                            |
 | Fingerprint               | Works                                                     |
 | Offline Charging          | Untested                                                  |
 | Fast Charging             | Works                                                     |
 | Screen mirroring (Cast)   | Doesn't work                                              |
 | SD Card                   | Works                                                     |
-| MTP (Connection to PC via Cable) and other connection modes | Only options File Transfer and PTP don't work, USB Tethering and MIDI work properly                             |
+| MTP (Connection to PC via Cable) and other connection modes | Only options File Transfer and PTP don't work, USB Tethering and MIDI work properly**                             |
 | ADB (via Wi-Fi or USB)                          | Works                                                          |
 | Other feature             | To be tested                                              |
+
+*-Bluetooth file transfer works ONLY if you are sending or receiving files from a device with bluetooth version newer than 2.0, and connecting to more than one device at once can cause bluetooth to become buggy.
+
+**-MTP works on a modified kernel with [this patch](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/commit/2c4a2487a2d3abf50b9206ad792bb4492e3c5382) and [this patch](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/commit/5f4f599a475c77cd5aadbca8d234acbf3dcb1ec1) and a magisk module that [reverts this patch](https://github.com/TrebleDroid/device_phh_treble/commit/60b9a5c81d602c853e5b4d62d02c8409b21f0d63)
+
+***-In-call audio functionality depends on the GSI, the one linked below is tested to have call audio working just fine.
 
 Tested By: **InsertX2k** - On **SM-A207F/DS(EGY)**, Build Number - **A207FXXS5CWF1**
 
