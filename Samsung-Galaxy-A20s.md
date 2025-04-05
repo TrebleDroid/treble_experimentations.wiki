@@ -49,7 +49,7 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 
 Tested By: **InsertX2k** - On **SM-A207F/DS(EGY)**, Build Number - **A207FXXS5CWF1**
 
-GSI Tested: [LineageOS 20.0 TD-Based](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20241118-UNOFFICIAL-arm64_bvN-vndklite.img.gz/download) (arm64 a/b vndklite GSI)
+GSI Tested: [LineageOS 20.0 TD-Based](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/History/lineage-20.0-20241118-UNOFFICIAL-arm64_bgN-vndklite-signed.img.gz/download) (arm64 a/b vndklite GSI with Gapps and No SuperUser)
 
 ----
 ### Android 14
