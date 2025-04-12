@@ -30,7 +30,7 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 | Speaker / Mic             | Works                                                     |
 | Bluetooth                 | Works (and BT Audio works too)*                            |
 | WiFi                      | Works                                                     |
-| SIM / Mobile Data / Voice | Works*** (To hear the other side in call you have to enable some setting under Phh Settings>Misc settings under telephony settings)                                                    |
+| SIM / Mobile Data / Voice | Works***                                                     |
 | VoLTE / VoWiFi            | Not working, works in stock OS                            |
 | Fingerprint               | Works                                                     |
 | Offline Charging          | Works                                                     |
