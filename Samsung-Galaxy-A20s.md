@@ -33,8 +33,8 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 | SIM / Mobile Data / Voice | Works***                                                     |
 | VoLTE / VoWiFi            | Not working, works in stock OS                            |
 | Fingerprint               | Works                                                     |
-| Offline Charging          | Works****                                                     |
-| Fast Charging             | Works                                                     |
+| Offline Charging          | Works                                                     |
+| Fast Charging             | Works****                                                     |
 | Screen mirroring (Cast)   | Doesn't work                                              |
 | SD Card                   | Works                                                     |
 | MTP (Connection to PC via Cable) and other connection modes | Only options File Transfer and PTP don't work, USB Tethering and MIDI work properly**                             |
@@ -47,7 +47,7 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 
 ***-In-call audio functionality depends on the GSI, the one linked below is tested to have call audio working just fine.
 
-****-On the linked GSI below, Fast Charging only works when device is fully powered off (in the Offline Charging state).
+****-On the GSI linked below, Fast Charging only works when device is fully powered off (in the Offline Charging state), it also works on other GSIs (see Android 14).
 
 Tested By: **InsertX2k** - On **SM-A207F/DS(EGY)**, Build Number - **A207FXXS5CWF1**
 
