@@ -67,8 +67,8 @@ and adjust the screen brightness on your phone
 | Bluetooth                 | √ |
 | WiFi                      | √ |
 | SIM / Mobile Data / Voice | √ |
-| Brightness                | [*](https://github.com/phhusson/treble_experimentations/wiki/Samsung-Galaxy-S21-Plus-(Snapdragon)#Brightness)(Display is dimmed; Fix provided here) |
+| Brightness                | [*](https://github.com/phhusson/treble_experimentations/wiki/Samsung-Galaxy-S21-Plus-(Snapdragon)#Brightness) (Display is dimmed; Fix provided here) |
 | Screen Flickers.          | Go to "Screen flickers" for fix method |
 ---
 
-@litszwaiboris - 2024/05/20 (Updated:2024/07/16)
+@litszwaiboris - 2024/05/20 (Updated:2025/04/18)
