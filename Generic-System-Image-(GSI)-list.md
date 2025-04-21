@@ -20,9 +20,9 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |19 Apr|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Apr 2025|
+|18 Apr|Evolution X|mytja|[Download](https://github.com/mytja/treble_evo/releases) / [Mirror 1](https://git.severkar.eu/mytja/treble_evo/releases)|[GitHub](https://github.com/mytja/treble_evo)|ARM64|Apr 2025|
 |18 Apr|AOSP|ponces|[Telegram](https://t.me/phhtreble) / [Download](https://github.com/ponces/treble_aosp/releases)|[GitHub](https://github.com/ponces/treble_aosp)|ARM64|Apr 2025|
 |14 Apr|VoltageOS|cawilliamson|[Download](https://github.com/cawilliamson/treble_voltage/releases)|[GitHub](https://github.com/cawilliamson/treble_voltage)|ARM64|Mar 2025|
-|12 Apr|Evolution X|mytja|[Download](https://github.com/mytja/treble_evo/releases) / [Mirror 1](https://git.severkar.eu/mytja/treble_evo/releases)|[GitHub](https://github.com/mytja/treble_evo)|ARM64|Apr 2025|
 |22 Mar|LineageOS "Light"|AndyYan|[XDA](https://xdaforums.com/t/gsi-15-lineageos-22-light-poc.4711135/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-22-light/)|[GitHub](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-22-light)|ARM64|Mar 2025|
 |21 Mar|Miku UI|yukineko2233|[Download](https://github.com/yukineko2233/treble_build_miku/releases)|[GitHub](https://github.com/yukineko2233/treble_build_miku)|ARM64|Mar 2025|
 |17 Nov|KLC OS|Kanagawa Yamada|[Telegram](https://t.me/KanagawaLabCom) / [Download](https://github.com/LoggingNewMemory/KLC_OS/releases)|[GitHub](https://github.com/LoggingNewMemory/KLC_OS/)|ARM64|Nov 2024|
@@ -37,7 +37,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 14	
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|30 Mar|Evolution X|Ned|[Download](https://t.me/Nuvem_papacu/106) / [Telegram](https://t.me/nuvempapacuchat) | [GitHub](https://github.com/Doze-off/treble_evo_optimized)|ARM64|Mar 2025|
 |22 Mar|LineageOS TD-based|AndyYan|[XDA](https://xdaforums.com/t/gsi-14-lineageos-21-trebledroid-based.4654132/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-td/)|[Github](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-21-td)|ARM64 - Binder|Mar 2025|
 |19 Mar|Evolution X|mytja|[Download](https://github.com/mytja/treble_evo/releases/tag/20250319) / [Mirror 1](https://git.severkar.eu/mytja/treble_evo/releases)|[GitHub](https://git.severkar.eu/mytja/treble_evo/releases/tag/20250319)|ARM64|Mar 2025|
 |15 Mar|SuperiorOS (End Of Life)|ChonDoit|[Telegram](https://t.me/elranchodecornelio/271) / [Download](https://github.com/ChonDoit/treble_superior_patches/releases/tag/A14)|[Github](https://github.com/ChonDoit/treble_superior_patches)|ARM64|Dec 2024|
