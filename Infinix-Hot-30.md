@@ -47,6 +47,8 @@ Required GSI: ARM64 A/B VNDK
 
 ### Installing Overlay
 
+Installing overlay isn't required if you're using [Evolution X 9.9.3](https://github.com/mytja/treble_evo/releases/tag/20250422)
+
 The current TD based GSI builds doesn't include the overlay for Infinix Hot 30 (X6831) by default. To install the overlay install this module:
 
 [Infinix.Hot.30.Overlay.zip](https://github.com/fluentmoheshwar/infinixhot30overlay/releases/download/v1.1/Infinix.Hot.30.Overlay.zip)
@@ -108,7 +110,7 @@ Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chit
 |---------------------------|----------------------------------------------------------|
 | Camera                    | Works                                                    |
 | Speaker / Mic             | Works                                                    |
-| Headphone                 | Works                                                     |
+| Headphone                 | Works                                                    |
 | USB DAC                   | Untested                                                 |
 | USB OTG                   | Untested                                                 |
 | GPS                       | Works                                                    |
@@ -126,10 +128,10 @@ Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chit
 | Brightness                | Works                                                    |
 | Auto Brightness           | Works                                                    |
 | Offline Charging          | Works                                                    |
-| Fast Charging             | Works (when screen turned off)                           |
+| Fast Charging             | Works (when screen turned off)                          |
 | Display Refreshing Rate   | Supports 60Hz/90Hz with "Misc features / Force FPS"      |
 |                           | Enable "Dynamic FPS" for dynamic switching               |
-| Double Tap To Wake        | Works                                                    |
+| Double Tap to Wake        | Works                                                    |
 | Vibration                 | Works                                                    |
 | FM Radio                  | Maybe (didn't work in my testing, but I think they are bug of the rom) |
 
@@ -142,3 +144,4 @@ Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chit
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Phh' GSI - android_15.0.0_r9 ci-20250117](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250117)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 10.3.1 - 2025-03-30](https://github.com/mytja/treble_evo/releases/tag/20250330)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 9.9.2 - 2025-03-19](https://github.com/mytja/treble_evo/releases/tag/20250319)
+- [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 9.9.3 - 2025-04-22](https://github.com/mytja/treble_evo/releases/tag/20250422)
