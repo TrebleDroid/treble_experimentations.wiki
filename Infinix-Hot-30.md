@@ -47,6 +47,8 @@ Required GSI: ARM64 A/B VNDK
 
 ### Installing Overlay
 
+Won't be required after https://github.com/TrebleDroid/vendor_hardware_overlay/pull/140 merges.
+
 Note: Installing overlay isn't required if you're using [Evolution X 9.9.3](https://github.com/mytja/treble_evo/releases/tag/20250422), [Evolution X 10.5](https://github.com/mytja/treble_evo/releases/tag/20250412) or [PixelOS](https://github.com/mytja/treble_pixelos/releases)
 
 The current TD based GSI builds doesn't include the overlay for Infinix Hot 30 (X6831) by default. To install the overlay install this module:
@@ -57,7 +59,9 @@ Use as a [Magisk](https://github.com/topjohnwu/Magisk) Module.
 
 **WARNING: The system won't work properly if the overlay isn't installed.**
 
-### Post Installation Tweaks
+### Post Installation Tweaks 
+
+Won't be required after https://github.com/TrebleDroid/treble_presets/pull/18 merges.
 
 Open Settings > Phh Treble Settings
 
