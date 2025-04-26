@@ -47,7 +47,7 @@ Required GSI: ARM64 A/B VNDK
 
 ### Installing Overlay
 
-Note: Installing overlay isn't required if you're using [Evolution X 9.9.3](https://github.com/mytja/treble_evo/releases/tag/20250422)
+Note: Installing overlay isn't required if you're using [Evolution X 9.9.3](https://github.com/mytja/treble_evo/releases/tag/20250422), [Evolution X 10.5 - 2025-04-12](https://github.com/mytja/treble_evo/releases/tag/20250412) or [PixelOS](https://github.com/mytja/treble_pixelos/releases)
 
 The current TD based GSI builds doesn't include the overlay for Infinix Hot 30 (X6831) by default. To install the overlay install this module:
 
@@ -145,3 +145,4 @@ Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chit
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 10.3.1 - 2025-03-30](https://github.com/mytja/treble_evo/releases/tag/20250330)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 9.9.2 - 2025-03-19](https://github.com/mytja/treble_evo/releases/tag/20250319)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 9.9.3 - 2025-04-22](https://github.com/mytja/treble_evo/releases/tag/20250422)
+- [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [PixelOS April release](https://github.com/mytja/treble_pixelos/releases/tag/20250426)
