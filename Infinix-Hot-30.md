@@ -47,7 +47,7 @@ Required GSI: ARM64 A/B VNDK
 
 ### Installing Overlay
 
-Note: Installing overlay isn't required if you're using [Evolution X 9.9.3](https://github.com/mytja/treble_evo/releases/tag/20250422), [Evolution X 10.5 - 2025-04-12](https://github.com/mytja/treble_evo/releases/tag/20250412) or [PixelOS](https://github.com/mytja/treble_pixelos/releases)
+Note: Installing overlay isn't required if you're using [Evolution X 9.9.3](https://github.com/mytja/treble_evo/releases/tag/20250422), [Evolution X 10.5](https://github.com/mytja/treble_evo/releases/tag/20250412) or [PixelOS](https://github.com/mytja/treble_pixelos/releases)
 
 The current TD based GSI builds doesn't include the overlay for Infinix Hot 30 (X6831) by default. To install the overlay install this module:
 
