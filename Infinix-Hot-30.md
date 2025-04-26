@@ -6,41 +6,46 @@ Required GSI: ARM64 A/B VNDK
 
 ## Steps to install
 
-* Unlock bootloader
-* Disable verification and AVB by flashing stock vbmeta.
-    ```
-    fastboot --disable-verification --disable-verity flash vbmeta vbmeta.img
-    ```
+* [Unlock bootloader](https://xdaforums.com/t/infinix-hot-30-x6831-all-in-one-guide.4610973)
+* Make sure you're running latest stock rom or any other GSI (it may not work if you have custom rom installed)
+* Disable verification and AVB by flashing [Google's vbmeta](https://dl.google.com/developers/android/qt/images/gsi/vbmeta.img) or stock one.
+
+```
+fastboot --disable-verification --disable-verity flash vbmeta vbmeta.img
+```
+
 * Enter fastbootd
 
-    ```
-    adb reboot fastboot
-    ```
+From Booted Device:
 
-    or
+```
+adb reboot fastboot
+ ```
 
-    ```
-    fastboot reboot fastboot
-    ```
+From fastboot:
+
+```
+fastboot reboot fastboot
+```
 
 * Remove product and system_ext partitions
 
-    ```
-    fastboot delete-logical-partition product_a
-    fastboot delete-logical-partition system_ext_a
-    ```
+```
+fastboot delete-logical-partition product_a
+fastboot delete-logical-partition system_ext_a
+```
 
 * Flash the GSI
 
-    ```
-    fastboot flash system system.img
-    ```
+```
+fastboot flash system filename.img
+```
 
 * Wipe data
 
-    ```
-    fastboot -w
-    ```
+```
+fastboot -w
+```
 
 * Reboot the device 
 * Factory reset (if showing error)
