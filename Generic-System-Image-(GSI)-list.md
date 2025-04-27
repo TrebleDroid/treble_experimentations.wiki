@@ -19,7 +19,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|22 Apr|Infinity X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-04-27)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|Apr 2025|
+|27 Apr|Infinity X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-04-27)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|Apr 2025|
 |26 Apr|PixelOS|mytja|[Download](https://github.com/mytja/treble_pixelos/releases/tag/20250426)|[Github](https://github.com/mytja/treble_pixelos)|ARM64|Apr 2025|
 |21 Apr|Evolution X|mytja|[Download](https://github.com/mytja/treble_evo/releases/tag/20250421) / [Mirror 1](https://git.severkar.eu/mytja/treble_evo/releases/tag/20250421)|[GitHub](https://github.com/mytja/treble_evo)|ARM64|Apr 2025|
 |19 Apr|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.04.19)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Apr 2025|
