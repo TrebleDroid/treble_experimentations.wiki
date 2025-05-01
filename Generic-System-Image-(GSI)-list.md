@@ -78,7 +78,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 
 
 
-## Latest Android 10, 11, 12 GSIs	
+## LAtest Android 10, 11, 1	
 |Updated|Version|Image|Maintainer|Links|Sources|Partition Style|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |18 Jan|12|LineageOS 19.1|AndyYan|[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/)|[GitHub](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-19.1)|SAR|ARM64 - Binder|Jan 2025|
