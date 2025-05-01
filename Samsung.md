@@ -90,6 +90,7 @@
 |[[Samsung Galaxy S23]]|dm1q|✓|A/B|arm64|
 |[[Samsung Galaxy Tab A 8.0 (2019)]]|gtowifi and gto|✓|A (A/B after updated to One UI 2.1)|arm64|
 |[[Samsung Galaxy Tab A 10.1 (2019)]]|gta3xlwifi and gta3xl|✓|A/B|arm_binder64|
+|[[Samsung Galaxy Tab A7 10.4" (2020)]]|gta4l, gta4ljt and gta4lwifi|✓|A/B|arm64|
 |[[Samsung Galaxy Tab S4 10.5]]|gts4lwifi and gts4llte|✓|A|arm64|
 |[[Samsung Galaxy Tab S5e]]|gts4lv and gts4lvwifi|✓|A/B|arm64|
 |[[Samsung Galaxy Tab S6]]|gts6l and gts6lwifi|✓|A/B|arm64|
