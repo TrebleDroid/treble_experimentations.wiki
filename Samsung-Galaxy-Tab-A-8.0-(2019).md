@@ -28,4 +28,4 @@ Link: [click here to continue to the download](https://samfrew.com/download/Gala
 ## Device wiki notes:
 
 * Created by: Ryzen5-3600 (9/21/2020)
-* Last edited by: Ryzen5-3600 (9/21/2020)
+* Last edited by: smarttubed (5/3/2025)
