@@ -14,9 +14,7 @@ It might be a play on the Meghan Trainor song [All About That Bass](https://yout
 
 Use Treble Info:
 
-[APK](https://gitlab.com/hackintosh5/TrebleInfo/-/releases)
-
-[Google Play](https://play.google.com/store/apps/details?id=tk.hack5.treblecheck)
+[Dowload](https://gitlab.com/hackintosh5/TrebleInfo/-/releases)
 
 Note that in order to be certified by Google, any device that launched with Android Oreo or higher must be treble-enabled. However, not all devices work properly.
 
