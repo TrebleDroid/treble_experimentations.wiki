@@ -216,7 +216,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |May 2021|Havoc|Braialindo|[Download](https://download.havoc-os.com/)/[Telegram](https://t.me/havocgsi)|non-SaR - SaR|arm - arm64 - binder|
 |May 2021|BlissROMs|eremitein|[Telegram](https://t.me/joinchat/CdHnpVThoZCgvPZx7ESNBA) / [Download](https://github.com/eremitein/treble-patches/wiki/BLESS11-Project)|non-SaR - SaR|arm - arm64 - binder|
 |Apr 2021|CherishOS 2.6|Braialindo|[Website](https://cherishos.com/) /[Telegram](https://t.me/treblechat) / [Download](https://sourceforge.net/projects/braiagsi/files/CherishOS/)|non-SaR - SaR|arm - arm64 - binder|
-|Feb 2021|Havoc|xEugW|[XDA](https://forum.xda-developers.com/t/11-official-havoc-os-4-1-arm64-arm-a64-a-ab-ab-vndklite-gapps-vanilla.4076903/) /Discontinued|non-SaR - SaR|arm - arm64 - binder|
 
 ## Unofficial Android 11
 |Last Updated|ROM|Maintainer|Thread/Download|Partition Style|Architecture|
