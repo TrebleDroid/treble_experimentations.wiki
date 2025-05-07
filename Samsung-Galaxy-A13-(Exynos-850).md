@@ -4,6 +4,9 @@ PREREQUISITES: SAMSUNG A13 (SM-A135F) ROOTED WITH MAGISK AND UNLOCKED BOOTLOADER
 
 ### Note: When installing GSI make sure the android version you have flashed on the phone already is lower or the same version of the GSI you are flashing. Thanks to Samsungs binary system, you can only downgrade to a few versions on your binary. If you are on android 12, stay on that and make sure you don't update for full GSI compatibility with GSIs like pixelexperience and SparkOS.
 
+## Note for using Arm64 GSIS with ported vendor
+IF YOU WOULD LIKE TO USE AN ARM64 GSI, HEAD OVER TO https://drive.google.com/drive/folders/1-NPRddmPL4XAYNAw9isRQsduvGz1v0Hd?sort=13&direction=a . Default GSI in the zip is AOSP. Replace the system.img with your GSI Of choice, or flash the images in fastboot (with patched recovery)
+
 ### Tested on SM-A135F binary version 5.
 
 # **GSI LIST AND USEFUL DOWNLOADS**
