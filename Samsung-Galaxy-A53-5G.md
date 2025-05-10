@@ -85,7 +85,7 @@ This procedure should work for any Samsung device and was modified from [woffles
 | SMS                              | Working with mitigations                                                                                 |
 | SIM / Mobile Data / Voice        | Working (if not, try to reflash the GSI or wipe data from recovery)                                                                 |
 | VoLTE                            | Not Working                                                                                                  |
-| Fingerprint                      | Working                                                                                                      |
+| Fingerprint                      | Working (Not Working on A15+)                                                                                                     |
 | NFC                              | Working                                                                                                      |
 | Offline Charging                 | Not Working                                                                                                      |
 | 5G                               | Working (as of [TrebleDroid Android 14 release on 22. 2. 2024](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20240222))                                                                                                  |
@@ -107,7 +107,7 @@ If you've upgraded to an Android 14 GSI, you will encounter an issue where you w
 In case you encounter such an issue, you may want to downgrade to one Android 13 GSI. SMS sending works on Android 13 GSIs.
 
 ## GSI support
-Android 15 GSIs are NOT supported.
+Android 15 GSIs are supported. UDFPS fingerprint is not functional.
 
 Android 14 GSIs are supported (only VNDK). Bootloops while running on VNDKlite vendor.
 
