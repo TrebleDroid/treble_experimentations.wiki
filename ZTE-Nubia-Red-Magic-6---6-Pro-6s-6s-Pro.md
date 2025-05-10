@@ -55,7 +55,7 @@ PWR + VOL- --> Bootloader
 | Offline Charging          | Works                                                    |
 | Quick Charging            | Works  |
 | Fan Control *               | Works with "Nubia features / FAN speed" (Supported auto start/stop depending on charging state)                                                    |
-| Logo LED                  | Not working |
+| Logo LED                  | Not really working (In some rom, it will show up when charging) |
 | RGB LEDs                  | Works with "Nubia features / REDMAGIC RGB" |
 | Display Refreshing Rate   | Supports 60/90/120/144/165Hz with "Misc features / Force FPS" |
 | Double Tap To Wake Up (dt2w) *                 | Works with "Nubia features / Enable DT2W"  |
@@ -66,13 +66,16 @@ PWR + VOL- --> Bootloader
 
 \* (TrebleDroid Android >= 14)
 
-\** The Chinese version doesn't have NFC. If you want to stop hwmanager from flooring log with (init: try to start nfc): 
-- Root with magisk and install module [magic_overlayfs](https://github.com/HuskyDG/magic_overlayfs). 
-- Then open termux and run cmd: `su -mm -c magic_remount_rw` to enable r/w. 
-- Open any file explorer and go to `/odm/etc/vintf/` then remove `manifest_nfc.xml`.
-- Next, go to `/odm/etc/permissions/sku_nfc/` and remove all files starting with `android.hardware.nfc`.
 
+\** The Chinese version doesn't have NFC. If you want to stop hwmanager from flooring log with (init: try to start nfc) to save battery: 
+- (Deprecated)
+  - Root with magisk and install module [magic_overlayfs](https://github.com/HuskyDG/magic_overlayfs). 
+  - Then open termux and run cmd: `su -mm -c magic_remount_rw` to enable r/w. 
+  - Open any file explorer and go to `/odm/etc/vintf/` then remove `manifest_nfc.xml`.
+  - Next, go to `/odm/etc/permissions/sku_nfc/` and remove all files starting with `android.hardware.nfc`.
 
+- (New module)
+  - Since `magic_overlayfs` repo is removed, you could this is magisk module: [disable_nfc.zip](https://github.com/user-attachments/files/20144182/disable_nfc.zip). Just install using magisk and you good to go.
 ## Tweaks
 
 | Name | Comment |
