@@ -133,7 +133,7 @@ adb shell 'sqlite3 /data/data/com.google.android.gsf/databases/gservices.db \
 
 ### How to build a GSI?
 
-Follow [this guide](https://github.com/phhusson/treble_experimentations/wiki/How-to-build-a-GSI%3F)
+Follow [this guide](https://github.com/TrebleDroid/treble_experimentations/wiki/How-to-build-a-GSI%3F)
 
 ### Why do the latest GSI packages have xz file extension? How to install it?
 
