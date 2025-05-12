@@ -15,3 +15,6 @@
 |[[Google Pixel 8 and Pixel 8 Pro]]|shiba and husky|✓|A/B|arm64|
 |[[Google Pixel Fold]]|felix|✓|A/B|arm64|
 |[[Google Pixel Tablet]]|tangorpro|✓|A/B|arm64|
+|[[Google Pixel 9 and Pixel 9 Pro and Pixel 9 Pro XL]]|tokay and caiman and komodo|✓|A/B|arm64|
+|[[Google Pixel 9 Pro Fold]]|comet|✓|A/B|arm64|
+|[[Google Pixel 9a]]|tegu|✓|A/B|arm64|
