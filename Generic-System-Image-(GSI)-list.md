@@ -20,7 +20,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |17 May|PixelOS|mytja|[Download](https://github.com/mytja/treble_pixelos/releases/tag/20250517)|[Github](https://github.com/mytja/treble_pixelos)|ARM64|May 2025|
-|15 May|VoltageOS⚠|cawilliamson|[Download](https://github.com/cawilliamson/treble_voltage/releases/tag/4.3-20250515.104059)|[GitHub](https://github.com/cawilliamson/treble_voltage)|ARM64 - Binder|May 2025|
+|16 May|VoltageOS(⚠READ NOTES)|cawilliamson|[Download](https://github.com/cawilliamson/treble_voltage/releases/tag/4.3-20250516.141346)|[GitHub](https://github.com/cawilliamson/treble_voltage)|ARM64 - Binder|May 2025|
 |15 May|Infinity X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-05-15)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|May 2025|
 |15 May|DerpFest|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-05-15)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|May 2025|
 |13 May|AOSP|ponces|[Telegram](https://t.me/phhtreble) / [Download](https://github.com/ponces/treble_aosp/releases)|[GitHub](https://github.com/ponces/treble_aosp)|ARM64|May 2025|
