@@ -28,6 +28,7 @@
 |[[OPPO A57]]|A57/CPH1701| |A/B|arm64|
 |[[OPPO A5s]]|CPH1909|✓|A|arm64|
 |[[OPPO A12]]|CPH2083|✓|A/B|arm64|
+|[[OPPO A15]]|CPH2185|✓|A/B|arm64|
 |[[OPPO A54]]|CPH2239|✓|A/B|arm64|
 |[[OPPO Ace2]]|PDHM00|✓|A/B|arm64|
 |[[OPPO Find X2]]|PDEM10 and PDET10|✓|A/B|arm64|
