@@ -41,7 +41,7 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 | ADB (via Wi-Fi or USB)                          | Works                                                          |
 | Other feature             | To be tested                                              |
 
-*-Bluetooth file transfer works ONLY if you are sending or receiving files from a device with bluetooth version newer than 2.0, and connecting to more than one device at once can cause bluetooth to become buggy.
+*-Bluetooth file transfer works ONLY if you are sending or receiving files from a device with bluetooth version newer than 2.0, and connecting to more than one device at once can cause bluetooth to become buggy, the only solution to this is to use a GSI that reports the correct device model (SM-A207F), or modify `system.prop` values to have the correct device model.
 
 **-MTP works on a modified kernel with [this patch](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/commit/2c4a2487a2d3abf50b9206ad792bb4492e3c5382) and [this patch](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/commit/5f4f599a475c77cd5aadbca8d234acbf3dcb1ec1) and a magisk module that [reverts this patch](https://github.com/TrebleDroid/device_phh_treble/commit/60b9a5c81d602c853e5b4d62d02c8409b21f0d63)
 
@@ -66,18 +66,22 @@ GSI Tested: [LineageOS 20.0 TD-Based](https://sourceforge.net/projects/andyyan-g
 | VoLTE                     | Not working, works in stock FW                            |
 | Fingerprint               | Works                                                     |
 | Offline Charging          | Untested                                                  |
-| Fast Charging             | Works                                                     |
+| Fast Charging             | Works*                                                     |
 | Screen mirroring (Cast)   | Doesn't work                                              |
 | SD Card                   | Works                                                     |
-| MTP (Connection to PC via Cable) and other connection modes | Only options File Transfer and PTP don't work, USB Tethering and MIDI work properly                             |
+| MTP (Connection to PC via Cable) and other connection modes | Only options File Transfer and PTP don't work, USB Tethering and MIDI work properly**                             |
 | ADB (via Wi-Fi or USB)                          | Works                                                          |
 | Other feature             | To be tested                                              |
+
+*-Fast Charging on most GSIs require the SELinux mode of the kernel to be Permissive to work properly.
+
+**-Can be fixed using the solution in Android 13 info.
 
 GSI tested: [android_14.0.0_r27 ci-20240226 TrebleDroid](https://github.com/TrebleDroid/treble_experimentations/releases/download/ci-20240226/system-td-arm64-ab-vndklite-vanilla.img.xz)
 
 ---
 ## Android 15
-To boot Android 15 GSIs, you need a custom kernel with [this fix](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/commit/e8bedc92132230962d4bbaca3af56fdaf67a2a80).
+To boot Android 15 GSIs, you need a custom kernel with [this fix](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/commit/e8bedc92132230962d4bbaca3af56fdaf67a2a80), and permissive SELinux mode.
 
 | Component                 |      Works?                                                                                  |
 |---------------------------|----------------------------------------------------------------------------------------------|
