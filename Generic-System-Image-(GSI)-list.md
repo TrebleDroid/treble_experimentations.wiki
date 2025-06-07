@@ -20,8 +20,8 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|07 Jun|Infinity X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-06-07)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|?|
 |05 Jun|VoltageOS|cawilliamson|[Download](https://github.com/cawilliamson/treble_voltage/releases/tag/4.3-20250601.211442)|[GitHub](https://github.com/cawilliamson/treble_voltage)|ARM64 - Binder|May 2025|
-|26 May|Infinity X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-05-25)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|May 2025|
 |23 May|LineageOS "Light"|AndyYan|[XDA](https://xdaforums.com/t/gsi-15-lineageos-22-light-poc.4711135/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-22-light/)|[GitHub](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-22-light)|ARM64|May 2025|
 |17 May|crDroid|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/android_crdroid/releases/tag/2025-05-17)|[GitHub](https://github.com/Doze-off/android_crdroid)|ARM64|May 2025|
 |17 May|PixelOS|mytja|[Download](https://github.com/mytja/treble_pixelos/releases/tag/20250517)|[Github](https://github.com/mytja/treble_pixelos)|ARM64|May 2025|
