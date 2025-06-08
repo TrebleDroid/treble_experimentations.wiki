@@ -20,9 +20,12 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|08 Jun|HorizonDroid|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/HorizonDroid_treble/releases/tag/2025-06-07)|[GitHub](https://github.com/HorizonV2)|ARM64|?|
-|08 Jun|Project Pixelage|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/android_manifest_pixelage/releases/tag/2025-06-07)|[GitHub](https://github.com/Doze-off/android_manifest_pixelage)|ARM64|?|
+|08 Jun|AICP|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/AICP_treble/releases)|[GitHub](https://github.com/Doze-off/AICP_treble)|ARM64|May 2025|
+|08 Jun|Halcyon|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/halcyon_treble/releases)|[GitHub](https://github.com/Doze-off/halcyon_treble)|ARM64|May 2025|
+|08 Jun|HorizonDroid|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/HorizonDroid_treble/releases/tag/2025-06-07)|[GitHub](https://github.com/HorizonV2)|ARM64|Jun 2025|
+|07 Jun|Project Pixelage|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/android_manifest_pixelage/releases/tag/2025-06-07)|[GitHub](https://github.com/Doze-off/android_manifest_pixelage)|ARM64|May 2025|
 |07 Jun|Infinity X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-06-07)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|Jun 2025|
+|06 Jun|AxionOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-06-05)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|May 2025|
 |06 Jun|DerpFest|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-06-06)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Jun 2025|
 |05 Jun|VoltageOS|cawilliamson|[Download](https://github.com/cawilliamson/treble_voltage/releases/tag/4.3-20250601.211442)|[GitHub](https://github.com/cawilliamson/treble_voltage)|ARM64 - Binder|May 2025|
 |23 May|LineageOS "Light"|AndyYan|[XDA](https://xdaforums.com/t/gsi-15-lineageos-22-light-poc.4711135/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-22-light/)|[GitHub](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-22-light)|ARM64|May 2025|
@@ -31,7 +34,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |13 May|AOSP|ponces|[Telegram](https://t.me/phhtreble) / [Download](https://github.com/ponces/treble_aosp/releases)|[GitHub](https://github.com/ponces/treble_aosp)|ARM64|May 2025|
 |09 May|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.05.09)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|May 2025|
 |04 May|BlissOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/blissOS_treble/releases)|[GitHub](https://github.com/Doze-off/blissOS_treble)|ARM64|Apr 2025|
-|04 May|AxionOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/axion_aosp/releases)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Feb 2025|
 |29 Apr|BlackIron (End of Life)|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/manifest_black/releases)|[GitHub](https://github.com/Doze-off/manifest_black)|ARM64|Apr 2025|
 |21 Apr|Evolution X (End of Life)|mytja|[Download](https://github.com/mytja/treble_evo/releases/tag/20250421) / [Mirror 1](https://git.severkar.eu/mytja/treble_evo/releases/tag/20250421)|[GitHub](https://github.com/mytja/treble_evo)|ARM64|Apr 2025|
 |21 Mar|Miku UI|yukineko2233|[Download](https://github.com/yukineko2233/treble_build_miku/releases)|[GitHub](https://github.com/yukineko2233/treble_build_miku)|ARM64|Mar 2025|
