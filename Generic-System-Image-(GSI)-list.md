@@ -20,6 +20,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|08 Jun|HorizonDroid|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/HorizonDroid_treble/releases/tag/2025-06-07)|[GitHub](https://github.com/HorizonV2)|ARM64|?|
 |08 Jun|Project Pixelage|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/android_manifest_pixelage/releases/tag/2025-06-07)|[GitHub](https://github.com/Doze-off/android_manifest_pixelage)|ARM64|?|
 |07 Jun|Infinity X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-06-07)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|Jun 2025|
 |06 Jun|DerpFest|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-06-06)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Jun 2025|
@@ -31,7 +32,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |09 May|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.05.09)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|May 2025|
 |04 May|BlissOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/blissOS_treble/releases)|[GitHub](https://github.com/Doze-off/blissOS_treble)|ARM64|Apr 2025|
 |04 May|AxionOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/axion_aosp/releases)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Feb 2025|
-|30 Apr|HorizonDroid|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/HorizonDroid_treble/releases)|[GitHub](https://github.com/HorizonV2)|ARM64|Apr 2025|
 |29 Apr|BlackIron (End of Life)|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/manifest_black/releases)|[GitHub](https://github.com/Doze-off/manifest_black)|ARM64|Apr 2025|
 |21 Apr|Evolution X (End of Life)|mytja|[Download](https://github.com/mytja/treble_evo/releases/tag/20250421) / [Mirror 1](https://git.severkar.eu/mytja/treble_evo/releases/tag/20250421)|[GitHub](https://github.com/mytja/treble_evo)|ARM64|Apr 2025|
 |21 Mar|Miku UI|yukineko2233|[Download](https://github.com/yukineko2233/treble_build_miku/releases)|[GitHub](https://github.com/yukineko2233/treble_build_miku)|ARM64|Mar 2025|
