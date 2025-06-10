@@ -20,7 +20,8 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|10 Jun|Evolution X|Papacu|[Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-06-09)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|?|
+|10 Jun|Evolution X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-06-09)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|?|
+|09 Jun|WitAqua|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2025-06-08)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|?|
 |08 Jun|AICP|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/AICP_treble/releases)|[GitHub](https://github.com/Doze-off/AICP_treble)|ARM64|May 2025|
 |08 Jun|Halcyon|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/halcyon_treble/releases)|[GitHub](https://github.com/Doze-off/halcyon_treble)|ARM64|May 2025|
 |07 Jun|HorizonDroid|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/HorizonDroid_treble/releases/tag/2025-06-07)|[GitHub](https://github.com/HorizonV2)|ARM64|Jun 2025|
