@@ -18,6 +18,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|08 Jun|WitAqua|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2025-06-08)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Jun 2025|
 |07 Jun|Infinity X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-06-07)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|Jun 2025|
 |15 Apr|AOSP|TrebleDroid Builders|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|[GitHub](https://github.com/TrebleDroid)|ARM64 - Binder|Apr 2025|
 |14 Apr|QPR2 Google GSI|Google|[Download GMS](https://dl.google.com/developers/android/vic/images/gsi/gsi_gms_arm64-exp-BP1A.250405.005.C1-13151952-48d6db2a.zip) / [Download NO GMS](https://dl.google.com/developers/android/vic/images/gsi/aosp_arm64-exp-BP1A.250405.005.C1-13151952-61d23231.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Apr 2025|
@@ -26,16 +27,15 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|10 Jun|AxionOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-06-10)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Jun 2025|
 |10 Jun|SuperiorOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/SuperiorOS_treble/releases/tag/2025-06-10)|[GitHub](https://github.com/Doze-off/SuperiorOS_treble)|ARM64|Jun 2025|
 |09 Jun|Evolution X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-06-09)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|Jun 2025|
-|08 Jun|WitAqua|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2025-06-08)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Jun 2025|
 |08 Jun|AICP|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/AICP_treble/releases)|[GitHub](https://github.com/Doze-off/AICP_treble)|ARM64|May 2025|
 |08 Jun|Halcyon|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/halcyon_treble/releases)|[GitHub](https://github.com/Doze-off/halcyon_treble)|ARM64|Apr 2025|
 |07 Jun|HorizonDroid|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/HorizonDroid_treble/releases/tag/2025-06-07)|[GitHub](https://github.com/HorizonV2)|ARM64|Jun 2025|
 |07 Jun|Project Pixelage|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/android_manifest_pixelage/releases/tag/2025-06-07)|[GitHub](https://github.com/Doze-off/android_manifest_pixelage)|ARM64|May 2025|
-|06 Jun|DerpFest|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-06-06)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Jun 2025|
-|05 Jun|VoltageOS|cawilliamson|[Download](https://github.com/cawilliamson/treble_voltage/releases/tag/4.3-20250601.211442)|[GitHub](https://github.com/cawilliamson/treble_voltage)|ARM64 - Binder|May 2025|
+|06 Jun|DerpFest|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-06-06)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|May 2025|
+|05 Jun|AxionOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-06-05)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|May 2025|
+|05 Jun|VoltageOS|cawilliamson|[Download](https://github.com/cawilliamson/treble_voltage/releases/tag/4.3-20250601.211442)|[GitHub](https://github.com/cawilliamson/treble_voltage)|ARM64 - Binder|Jun 2025|
 |23 May|LineageOS "Light"|AndyYan|[XDA](https://xdaforums.com/t/gsi-15-lineageos-22-light-poc.4711135/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-22-light/)|[GitHub](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-22-light)|ARM64|May 2025|
 |17 May|crDroid|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/android_crdroid/releases/tag/2025-05-17)|[GitHub](https://github.com/Doze-off/android_crdroid)|ARM64|May 2025|
 |17 May|PixelOS|mytja|[Download](https://github.com/mytja/treble_pixelos/releases/tag/20250517)|[Github](https://github.com/mytja/treble_pixelos)|ARM64|May 2025|
