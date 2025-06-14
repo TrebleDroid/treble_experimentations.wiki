@@ -17,6 +17,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|14 Jun|DerpFest|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-06-14)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Jun 2025|
 |12 Jun|Infinity X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-06-12)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|Jun 2025|
 |08 Jun|WitAqua|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2025-06-08)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Jun 2025|
 |15 Apr|AOSP|TrebleDroid Builders|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|[GitHub](https://github.com/TrebleDroid)|ARM64 - Binder|Apr 2025|
@@ -26,9 +27,8 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|14 Jun|DerpFest|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-06-14)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|?|
-|12 Jun|Matrixx|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Matrixx_treble/releases/tag/2025-06-12)|[GitHub](https://github.com/Doze-off/Matrixx_treble)|ARM64|?|
-|11 Jun|GenesisOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Genesis_treble/releases/tag/2025-06-10)|[GitHub](https://github.com/Doze-off/Genesis_treble)|ARM64|?|
+|12 Jun|Matrixx|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Matrixx_treble/releases/tag/2025-06-12)|[GitHub](https://github.com/Doze-off/Matrixx_treble)|ARM64|May 2025|
+|11 Jun|GenesisOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Genesis_treble/releases/tag/2025-06-10)|[GitHub](https://github.com/Doze-off/Genesis_treble)|ARM64|May 2025|
 |10 Jun|SuperiorOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/SuperiorOS_treble/releases/tag/2025-06-10)|[GitHub](https://github.com/Doze-off/SuperiorOS_treble)|ARM64|Jun 2025|
 |09 Jun|Evolution X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-06-09)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|Jun 2025|
 |08 Jun|AICP|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/AICP_treble/releases)|[GitHub](https://github.com/Doze-off/AICP_treble)|ARM64|May 2025|
