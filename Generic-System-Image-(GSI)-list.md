@@ -28,6 +28,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |14 Jun|DerpFest|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-06-14)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|?|
 |12 Jun|Matrixx|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Matrixx_treble/releases/tag/2025-06-12)|[GitHub](https://github.com/Doze-off/Matrixx_treble)|ARM64|?|
+|11 Jun|GenesisOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/Genesis_treble/releases/tag/2025-06-10)|[GitHub](https://github.com/Doze-off/Genesis_treble)|ARM64|?|
 |10 Jun|SuperiorOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/SuperiorOS_treble/releases/tag/2025-06-10)|[GitHub](https://github.com/Doze-off/SuperiorOS_treble)|ARM64|Jun 2025|
 |09 Jun|Evolution X|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-06-09)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|Jun 2025|
 |08 Jun|AICP|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/AICP_treble/releases)|[GitHub](https://github.com/Doze-off/AICP_treble)|ARM64|May 2025|
