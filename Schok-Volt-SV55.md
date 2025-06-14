@@ -30,9 +30,12 @@ To activate VoLTE:
 - Reboot the phone.
 - Change preferred Network Type to LTE (recommended), turn off "VoLTE" then turn it on again. Repeat this step when you replace to another SIM.
 
+To enable external speaker, turn on
+
 ## Known issue
 
 The phone seems to lack VoLTE configuration for some operators.
+To enable external speaker, turn on "Use alternate audio policy" in Qualcomm settings.
 
 ## Tested By:
 
