@@ -13,6 +13,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|15 Jun|VoltageOS|Papacu|[Telegram](https://t.me/Papacu_GSI_MODs) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases/tag/2025-06-15)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Jun 2025|
 
 ## Official Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
