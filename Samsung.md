@@ -103,4 +103,4 @@
 |[[Samsung Galaxy A12s (Exynos 850)]]|a127f|x|A/B|arm64|
 |[[Samsung Galaxy A13 (Media Tek Helio G80)]]|A137f|x|A/B|arm_binder64|
 |[[Samsung Galaxy A13 (Exynos 850)]]|A135f|x|A/B|arm_binder64|
-|[[Samsung Galaxy A16 4G|SM-A165F|✓|A/B|arm64]]
+|[[Samsung Galaxy A16 4G (MediaTek Helio G99)]]|SM-A165F|✓|A/B|arm64]]
