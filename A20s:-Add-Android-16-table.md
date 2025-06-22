@@ -2,7 +2,7 @@
 
 ## Steps to install
 
-1. All of the following information applies only to devices with the Android 11 firmware. So update yours to Android 11 if you haven't already
+1. All of the following information applies only to devices with the Android 11 firmware. So update yours to Android 11 if needed.
 2. Unlock the bootloader **(This will wipe all data so make sure to backup first)**
     * Make sure the phone is connected to internet
     * Enable developer options
@@ -11,7 +11,7 @@
         * With the phone off, hold both volume keys and plug your device to a computer. Release the buttons once you see a blue screen
     * Hold Volume Up for about 7 seconds then let go of it
     * Press volume up once to confirm bootloader unlocking process **(This will erase all the data in the phone)**
-3. Download a GSI, make sure it's **ARM64 A/B**. Its file extension should be **".img"** if its a zip, tar or xz (whatever) it probably needs to be extracted.
+3. Download a GSI, make sure it's **ARM64 A/B**. Its file extension should be **".img"** if its a zip, tar or xz (whatever) it probably needs to be extracted. Try the vndklite/non-vndklite variant. If one doesn't boot, try the other one.
 4. Download an **[empty vbmeta](https://drive.google.com/file/d/16xBFnIqcYZd8N0zqdhIk8kd_Bi-Lbxw6/view?usp=sharing)** (to disable secure boot verification)
 5. Boot into recovery mode (`adb reboot recovery` or turn on the phone holding the volume up & power key)
 6. Press **factory reset**, **erase cache partition** and then **Reboot to bootloader** (to boot into download mode).
@@ -81,7 +81,7 @@ GSI tested: [android_14.0.0_r27 ci-20240226 TrebleDroid](https://github.com/Treb
 
 ---
 ## Android 15
-To boot Android 15 GSIs, you need a custom kernel with [this fix](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/commit/e8bedc92132230962d4bbaca3af56fdaf67a2a80), and permissive SELinux mode.
+To boot Android 15 GSIs you need a modified kernel with a fix & permissive SELinux, like [this one](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/releases).
 
 | Component                 |      Works?                                                                                  |
 |---------------------------|----------------------------------------------------------------------------------------------|
@@ -100,3 +100,25 @@ To boot Android 15 GSIs, you need a custom kernel with [this fix](https://github
 | Offline Charging          | No                                                                                           |
 
 GSI tested: [android_15.0.0_r9 ci-20250117](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250117) on an A207M/DS with permissive SELinux
+
+---
+## Android 16
+To boot Android 16 GSIs you need a kernel with permissive SELinux, like [this one](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/releases).
+
+| Component                 |      Works?                                                                                  |
+|---------------------------|----------------------------------------------------------------------------------------------|
+| SIM / Mobile Data / Voice / SMS | Not tested                                                                             |
+| VoLTE / VoWiFi            | Not tested                                                                                   |
+| WiFi / Hotspot            | WiFi works. Hotspot not tested                                                               |
+| Bluetooth / BT Tethering  | Tried a BT speaker & BT Tethering. Both seem to work fine                                    |
+| USB Tethering             | Yes                                                                                          |
+| GPS                       | Yes                                                                                          |
+| Camera / Flashlight       | Yes, but ultrawide & depth cameras aren't exposed so apps can't detect them                  |
+| Speaker / Mic             | Yes                                                                                          |
+| Headphones                | Yes                                                                                          |
+| Fingerprint               | No                                                                                           |
+| SD Card                   | Yes                                                                                          |
+| ADB / MTP / PTP / MIDI    | ADB works. MTP and other modes don't.                                                        |
+| Offline Charging          | Yes
+
+GSI tested: [android_16.0.0_r1 ci-20250617](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250617) (`system-td-arm64-vanilla.img.xz`) on an A207M/DS with permissive SELinux
