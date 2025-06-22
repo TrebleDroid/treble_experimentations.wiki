@@ -101,6 +101,8 @@ To boot Android 15 GSIs you need a modified kernel with a fix & permissive SELin
 
 GSI tested: [android_15.0.0_r9 ci-20250117](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250117) on an A207M/DS with permissive SELinux
 
+**Note:** r26 builds don't boot due to an issue.
+
 ---
 ## Android 16
 To boot Android 16 GSIs you need a kernel with permissive SELinux, like [this one](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/releases).
