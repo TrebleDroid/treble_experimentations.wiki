@@ -80,7 +80,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|17 Jun|Pixel Experience Plus|ChonDoit|[Telegram](https://t.me/elranchodecornelio/291) / [Download](https://github.com/ChonDoit/treble_peplus_patches/releases/tag/v20250616)|[GitHub](https://github.com/ChonDoit/treble_peplus_patches)|ARM64|Apr 2025|
+|22 Jun|Pixel Experience Plus|ChonDoit|[Telegram](https://t.me/elranchodecornelio/292) / [Download](https://github.com/ChonDoit/treble_peplus_patches/releases/tag/v20250621)|[GitHub](https://github.com/ChonDoit/treble_peplus_patches)|ARM64|Jun 2025|
 |21 Feb|LineageOS<br>TD-based|AndyYan|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-trebledroid-based.4517345/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/)|[GitHub](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-20-td)|ARM64 - Binder|Feb 2025|
 |20 Aug|SuperiorOS|ChonDoit|[Telegram](https://t.me/elranchodecornelio/250) / [Download](https://github.com/ChonDoit/treble_superior_patches/releases/tag/A13)|[Github](https://github.com/ChonDoit/treble_superior_patches)|ARM64|Aug 2024|
 |21 Jul|DerpFest|MarisaDAZA|[Download](https://github.com/MarisaDAZA/treble_DerpFest_GSI/releases)|[GitHub](https://github.com/MarisaDAZA/treble_DerpFest_GSI)|ARM64|Jul 2024|
