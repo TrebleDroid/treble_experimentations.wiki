@@ -25,3 +25,21 @@ fastboot flash system path/to/your/gsi/image.img
 
 4. Do factory reset under recovery mode and boot the phone.
 
+## Hardware Support (Android 13)
+
+| Component                 |      Comment                                              |
+|---------------------------|-----------------------------------------------------------|
+| Camera                    | √                                                         |
+| Speaker / Mic             | √                                                         |
+| Bluetooth                 | √                                                         |
+| WiFi                      | √                                                         |
+| SIM / Mobile Data / Voice | √                                                         |
+| VoLTE                     | ×                                                         |
+| 5G                        | ×                                                         |
+
+
+## Tested By:
+
+@HikariCalyx @ ZTE ChangXing 50 7543N MyOS13.0.28_7543N_CMGKK @ 25/06/2025
+
+Template created by @zguithues
