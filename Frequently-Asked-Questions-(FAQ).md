@@ -95,7 +95,7 @@ Vanilla versions do not include any of the above.
 
 * `S = superuser included`
 
-* `Z = enhanced dynamic superuzer`
+* `Z = enhanced dynamic superuser`
 
 
 * `-lite = Android11 for vndklite vendors`
