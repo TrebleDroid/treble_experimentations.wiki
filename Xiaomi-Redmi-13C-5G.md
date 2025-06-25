@@ -37,4 +37,4 @@ Step 8: Disable dm-verity: `fastboot flash --disable-verity --disable-verificati
 
 Step 9: Reboot by running: `fastboot reboot`
 
-If the phone starts bootlooping, try holding the power up button till you get to recovery and doing a factory reset.
+If the phone starts bootlooping, try holding the volume up button till you get to recovery and doing a factory reset.
