@@ -4,7 +4,7 @@ This also applies on Chinese version of this phone indicated as 7541N, 7542N and
 
 - ChangXing 50 (畅行50)
 - Fresh 50 (小鲜50)
-- Voyageg 40/40S/41 (远航40/40S/41)
+- Voyage 40/40S/41 (远航40/40S/41)
 
 ## Bootloader unlock
 
