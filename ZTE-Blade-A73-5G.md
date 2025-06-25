@@ -25,7 +25,7 @@ fastboot flash system path/to/your/gsi/image.img
 
 4. Do factory reset under recovery mode and boot the phone.
 
-## Hardware Support (Android 13)
+## Hardware Support (Android 14)
 
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
