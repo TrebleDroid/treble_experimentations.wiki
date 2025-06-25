@@ -8,12 +8,12 @@
 |[[ZTE Blade A5 (2019)]]|p963f30|✓|A/B|arm64|
 |[[ZTE Blade A530]]|p639t10|✓|A|arm64|
 |[[ZTE Blade A7 (2020)]]|p662f02|✓|A/B|arm32_binder64|
+|[[ZTE Blade A73 5G]]|p720s16|✓|A/B|arm64|
 |[[ZTE Blade L8]]|p731f20|✓|A/B|arm32_binder64|
 |[[ZTE Blade V9]]|p450f10|✓|A|arm64|
 |[[ZTE Blade V9 Vita]]|p840f03|✓|A|arm64|
 |[[ZTE Blade V10]]|p671f20|✓|A/B|arm64|
 |[[ZTE Blade V20]]|p671f60|✓|A/B|arm64|
-|[[ZTE 7543N]]|7543N|
 |[[ZTE Nubia Mini 5G]]|tp1803|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic]]|nx609j|✓|A|arm64|
 |[[ZTE Nubia Red Magic 3 / 3S]]|nx629j|✓|A/B|arm64|
