@@ -48,6 +48,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |17 May|PixelOS|mytja|[Download](https://github.com/mytja/treble_pixelos/releases/tag/20250517)|[Github](https://github.com/mytja/treble_pixelos)|ARM64|May 2025|
 |13 May|AOSP|ponces|[Telegram](https://t.me/phhtreble) / [Download](https://github.com/ponces/treble_aosp/releases)|[GitHub](https://github.com/ponces/treble_aosp)|ARM64|May 2025|
 |09 May|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.05.09)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|May 2025|
+|05 May|Orion|Doze-off|[Telegram](https://t.me/GSIs_MODs_tweaks) / [Download](https://github.com/Doze-off/orion_treble/releases/tag/2025-05-05)|[GitHub](https://github.com/Doze-off/orion_treble)|ARM64|Apr 2025|
 |04 May|BlissOS|Doze-off|[Telegram](https://t.me/GSIs_MODs_tweaks) / [Download](https://github.com/Doze-off/blissOS_treble/releases)|[GitHub](https://github.com/Doze-off/blissOS_treble)|ARM64|Apr 2025|
 |29 Apr|BlackIron (End of Life)|Doze-off|[Telegram](https://t.me/GSIs_MODs_tweaks) / [Download](https://github.com/Doze-off/manifest_black/releases)|[GitHub](https://github.com/Doze-off/manifest_black)|ARM64|Apr 2025|
 |21 Apr|Evolution X (End of Life)|mytja|[Download](https://github.com/mytja/treble_evo/releases/tag/20250421) / [Mirror 1](https://git.severkar.eu/mytja/treble_evo/releases/tag/20250421)|[GitHub](https://github.com/mytja/treble_evo)|ARM64|Apr 2025|
