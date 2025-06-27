@@ -1,4 +1,6 @@
 # Samsung Galaxy A20s
+A budget A-Series Android smartphone manufactured by Samsung in Late 2019 running on the msm8953 platform (with Snapdragon 450 CPU, Adreno 506 GPU), and three variants (3/32GB, 4/64GB, 2/32GB) for RAM/Storage, and 3 models depending on your region (SM-A207F, SM-A207M, SM-A2070).
+
 
 ## Steps to install
 
@@ -53,7 +55,7 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 
 *****-There is a bug with Whatsapp audio records that makes the sound stutter when listening to them via the app, It can be fixed by enabling **"Use alternative audio policy"** in **Phh-treble settings**. 
 
-******-Some GSIs have buggy or broken Fast Charging, but that's pretty rare as most GSIs I have tested have Fast Charging working just fine.
+******-Some GSIs have buggy or broken Offline Charging, but that's pretty rare as most GSIs I have tested have Offline Charging working just fine.
 
 Tested By: **InsertX2k** - On **SM-A207F/DS(EGY)**, Build Number - **A207FXXS5CWF1**
 
