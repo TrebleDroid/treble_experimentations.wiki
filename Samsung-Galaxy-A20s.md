@@ -27,13 +27,13 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
 | Camera                    | Works                                                     |
-| Speaker / Mic             | Works                                                     |
+| Speaker / Mic             | Works*****                                                     |
 | Bluetooth                 | Works (and BT Audio works too)*                            |
 | WiFi                      | Works                                                     |
 | SIM / Mobile Data / Voice | Works***                                                     |
 | VoLTE / VoWiFi            | Not working, works in stock OS                            |
 | Fingerprint               | Works                                                     |
-| Offline Charging          | Works                                                     |
+| Offline Charging          | Works******                                                     |
 | Fast Charging             | Works****                                                     |
 | Screen mirroring (Cast)   | Doesn't work                                              |
 | SD Card                   | Works                                                     |
@@ -41,17 +41,23 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 | ADB (via Wi-Fi or USB)                          | Works                                                          |
 | Other feature             | To be tested                                              |
 
-*-Bluetooth file transfer works ONLY if you are sending or receiving files from a device with bluetooth version newer than 2.0, and connecting to more than one device at once can cause bluetooth to become buggy, the only solution to this is to use a GSI that reports the correct device model (SM-A207F), or modify `system.prop` values to have the correct device model.
+*-Bluetooth file transfer works ONLY if you are sending or receiving files from a device with bluetooth version newer than 2.0, and connecting to more than one device at once can cause bluetooth to become buggy, the only solution to this issue is to flash the [custom kernel](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/releases/latest) and use a GSI that reports the correct device model (**SM-A207F**) or modify props in the file `build.prop` to reflect the correct device model.
 
 **-MTP works on a modified kernel with [this patch](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/commit/2c4a2487a2d3abf50b9206ad792bb4492e3c5382) and [this patch](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/commit/5f4f599a475c77cd5aadbca8d234acbf3dcb1ec1) and a magisk module that [reverts this patch](https://github.com/TrebleDroid/device_phh_treble/commit/60b9a5c81d602c853e5b4d62d02c8409b21f0d63)
 
 ***-In-call audio functionality depends on the GSI, the one linked below is tested to have call audio working just fine.
 
-****-On the GSI linked below, Fast Charging only works when device is fully powered off (in the Offline Charging state), it also works on other GSIs (see Android 14).
+***-You may need to enable the option to **automatically restart RIL** in **Phh-treble settings** if the in-call Audio is broken after a very long system uptime.
+
+****-The functionality of Fast Charging while booted into the system is dependent upon the GSI you are running, but you can try to flash [the custom kernel](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/releases/latest), it may fix your problem.
+
+*****-There is a bug with Whatsapp audio records that makes the sound stutter when listening to them via the app, It can be fixed by enabling **"Use alternative audio policy"** in **Phh-treble settings**. 
+
+******-Some GSIs have buggy or broken Fast Charging, but that's pretty rare as most GSIs I have tested have Fast Charging working just fine.
 
 Tested By: **InsertX2k** - On **SM-A207F/DS(EGY)**, Build Number - **A207FXXS5CWF1**
 
-GSI Tested: [LineageOS 20.0 TD-Based](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/History/lineage-20.0-20241118-UNOFFICIAL-arm64_bgN-vndklite-signed.img.gz/download) (arm64 a/b vndklite GSI with Gapps and No SuperUser)
+GSI Tested: [Pixel Experience Plus 2025-06-16 Android 13](https://github.com/ChonDoit/treble_peplus_patches/releases/download/v20250616/PE-Plus_A13-RO-arm64-bgN-slim_20250616.img.xz) (arm64 A/B, Slim, No SuperUser, and with Gapps installed)
 
 ----
 ### Android 14
@@ -76,6 +82,8 @@ GSI Tested: [LineageOS 20.0 TD-Based](https://sourceforge.net/projects/andyyan-g
 *-Fast Charging on most GSIs require the SELinux mode of the kernel to be Permissive to work properly.
 
 **-Can be fixed using the solution in Android 13 info.
+
+**Pretty much all notes of Android 13 apply to Android 14 too.**
 
 GSI tested: [android_14.0.0_r27 ci-20240226 TrebleDroid](https://github.com/TrebleDroid/treble_experimentations/releases/download/ci-20240226/system-td-arm64-ab-vndklite-vanilla.img.xz)
 
