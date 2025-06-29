@@ -53,7 +53,7 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 
 ****-The functionality of Fast Charging while booted into the system is dependent upon the GSI you are running, but you can try to flash [the custom kernel](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/releases/latest), it may fix your problem.
 
-*****-There is a bug with Whatsapp audio records that makes the sound stutter when listening to them via the app, It can be fixed by enabling **"Use alternative audio policy"** in **Phh-treble settings**. 
+*****-There is a bug (in the linked GSI) with Whatsapp audio records that makes the sound stutter when listening to them via the app.
 
 ******-Some GSIs have buggy or broken Offline Charging, but that's pretty rare as most GSIs I have tested have Offline Charging working just fine.
 
