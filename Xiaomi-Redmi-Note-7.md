@@ -1,17 +1,10 @@
 # Redmi Note 7 (lavender)
-The device works with phh-treble  perfectly. <s>Some issues that are currently seen include:<br>
-<s>1. Brightness flickering<br>
-<s>2. Adaptive brightness doesn't work<br>
-<s>3. Proximity sensor has some issues if you enable->disable the adaptive brightness (to fix it, just enable->disable adaptive brightness again)<br>
-
-<a href="https://github.com/phhusson/vendor_hardware_overlay/pull/114">Fixed</a>
-
-NOTE: Fingerprint sensor will now not work if you disable forceencrypt - [Issue #409](https://github.com/phhusson/treble_experimentations/issues/409)
+The device works with TrebleDroid perfectly, except the brightness flickering on Android 13+.
 
 ## Steps to Install
 ### Step 1: Unlocking the Bootloader
-- Unlock the bootloader using Xiaomi's own [Mi Unlock](https://en.miui.com/unlock/download_en.html), which is only on Windows or you can use Franesco Tescari's [MiUnlockTool](xiaomitool.com/MiUnlockTool) which is available on Linux, MacOS and Windows. 
-- Once the bootloader is unlocked, you will see the text "Unlocked", with a unlock symbol, on the bottom of your boot screen. 
+- Unlock the bootloader using Xiaomi's own [Mi Unlock](https://en.miui.com/unlock/download_en.html), which is only on Windows. 
+- Once the bootloader is unlocked, you will see a unlock symbol, on the top of your boot screen. 
 
 ### Step 2: Enable Debugging Permissions
 - Enable USB debugging on your device and make sure ADB is authorized and the reboot to fastboot mode and validate that fastboot can access your device by executing:
@@ -27,15 +20,17 @@ $ fastboot devices
 $ fastboot -w
 ```
 
-### Step 4: Flash TWRP
-- Download the latest version of the unofficial TWRP from XDA (The link to the TWRP I tested is located below)
+### Step 4: Flash TWRP or OrangeFox.
+- Download the latest version of the official TWRP or OrangeFox
 - Flash TWRP with fastboot
 ```
 $ fastboot flash recovery recovery.img
 ```
 
-### Step 5: Install phh-treble AOSP 9.0
-- Download the latest version of phh-treble AOSP 9.0 from [here](https://github.com/phhusson/treble_experimentations/releases)
+### Step 5: Install Phh-Treble / TrebleDroid AOSP 10 or newer.
+- Download the latest version of Phh AOSP 10-12L from [here](https://github.com/phhusson/treble_experimentations/releases) or TD AOSP 13+ from [here](https://github.com/TrebleDroid/treble_experimentations/releases)
+- If you'll install Android 14 or newer, it's recommended to use the vendor and boot of a 4.19 kernel ROM.
+- If you'll use TD AOSP 16, either flash an Android 11+ custom ROM as a preflash, or if you'll use the stock MIUI vendor, use the '-old' variant.
 - Extract the *.xz file to retrieve your system.img (naming scheme will be different)
 - If you're flashing with fastboot, run the following command:
 ```
@@ -49,8 +44,8 @@ $ adb push system-*.img /sdcard/TWRP/system-*.img
 ```
 - Perform a factory reset and then perform the following sequence of steps: _Install > Install Image > Navigate to TWRP > Select "system-*.img"_
 
-### Step 6: Install Magisk
-- Download Magisk from the XDA forums (v19.0 worked for me)
+### Step 6A: Install Magisk
+- Download Magisk from topjohnwu's GitHub page (v27 or v29 recommended)
 - Load the Magisk-*.zip to your internal storage using ADB push or similar:
 ```
 $ adb push Magisk-*.zip /sdcard/TWRP/Magisk-*.zip
@@ -58,19 +53,26 @@ $ adb push Magisk-*.zip /sdcard/TWRP/Magisk-*.zip
 
 - Install Magisk-*.zip using TWRP by following the sequence of steps: _Install > Navigate to TWRP > Select Magisk zip_
 
+### Step 6B: Install KernelSU (if you're on 4.19 kernel)
+- Download KSU manager from weishu's GitHub page (v0.9.5 recommended)
+- Download a KSU-patched custom kernel.
+- Load the kernel zip to your internal storage using ADB push or similar:
+```
+$ adb push *.zip /sdcard/TWRP/
+```
+
+- Install kernel zip using TWRP by following the sequence of steps: _Install > Navigate to TWRP > Select kernel zip_
+- After step 8, install the KernelSU manager and voila!
+
 ### Step 7: Install GAPPS
 - Install GAPPS in the same way as Step 6, if you haven't selected the gapps package
 
 ### Step 8: Reboot to System
 - Wait for the device encryption to complete on the first boot. If you don't want to enable force encryption, you can disable it before this first boot by flashing a zip in TWRP (you should find it on Google)
-- The device will reboot and initate the first-boot process. Let it complete and you should be entering the Setup Wizard
+- The device will reboot and initate the first-boot process. Let it complete and you should be entering the Setup Wizard (if you've installed gapps)
 
 ### Step 9: Additional Fixes
-- To get SafetyNet to pass on this you will need to enable late_service_start for Magisk. Find the link below.
-
-#### Helpful Links:
-- XDA All-in-One - https://forum.xda-developers.com/redmi-note-7/how-to/one-redmi-note-7-unlock-bootloader-t3890751
-- SafetyNet Workaround - https://github.com/phhusson/treble_experimentations/issues/116
+- To get Play Integrity to pass on this you will need to do a standard Play Integrity fixing Magisk/KSU setup.
 
 ## Hardware support
 
@@ -100,5 +102,11 @@ Tested By:
    - Model: Redmi Note 7 (lavender)
    - Region: EU
    - MIUI Vendor: MIUI Stable 10.2.7.0
+
+Modernized to TrebleDroid by:
+1. Username: mrdoge0
+   - Model: Redmi Note 7 (lavender)
+   - Region: Global
+   - Custom Vendor: pix106's LineageOS 22.x builds for lavender
 
 Template created by @zguithues and @hackintosh5
