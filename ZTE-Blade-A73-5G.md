@@ -6,6 +6,10 @@ This also applies on Chinese version of this phone indicated as 7541N, 7542N and
 - Fresh 50 (小鲜50)
 - Voyage 40/40S/41 (远航40/40S/41)
 
+For 7160N, you need to flash bootloader images from Chinese version of this phone.
+
+[bootloader_image.zip](https://github.com/user-attachments/files/21060864/bootloader_image.zip)
+
 ## Bootloader unlock
 
 Please use ums9620_ZTE_universal.zip from this GitHub releases page: https://github.com/TomKing062/CVE-2022-38694_unlock_bootloader/releases/latest
