@@ -32,12 +32,13 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 | Speaker / Mic             | Works*****                                                     |
 | Bluetooth                 | Works (and BT Audio works too)*                            |
 | WiFi                      | Works                                                     |
+| Wi-Fi Direct              | Doesn't work                                              |
 | SIM / Mobile Data / Voice | Works***                                                     |
 | VoLTE / VoWiFi            | Not working, works in stock OS                            |
 | Fingerprint               | Works                                                     |
 | Offline Charging          | Works******                                                     |
 | Fast Charging             | Works****                                                     |
-| Screen mirroring (Cast)   | Doesn't work                                              |
+| Screen mirroring (Cast)   | Doesn't work*******                                              |
 | SD Card                   | Works                                                     |
 | MTP (Connection to PC via Cable) and other connection modes | Only options File Transfer and PTP don't work, USB Tethering and MIDI work properly**                             |
 | ADB (via Wi-Fi or USB)                          | Works                                                          |
@@ -57,9 +58,11 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 
 ******-Some GSIs have buggy or broken Offline Charging, but that's pretty rare as most GSIs I have tested have Offline Charging working just fine.
 
+*******-Screen Mirroring (Cast) feature can be enabled on AOSP-based GSIs by setting the prop `persist.debug.wfd.enable=1` in the `build.prop` file, but since Wi-Fi Direct doesn't work, this will only enable Cast but it will not make it work.
+
 Tested By: **InsertX2k** - On **SM-A207F/DS(EGY)**, Build Number - **A207FXXS5CWF1**
 
-GSI Tested: [Pixel Experience Plus 2025-06-16 Android 13](https://github.com/ChonDoit/treble_peplus_patches/releases/download/v20250616/PE-Plus_A13-RO-arm64-bgN-slim_20250616.img.xz) (arm64 A/B, Slim, No SuperUser, and with Gapps installed)
+GSI Tested: [Pixel Experience Plus 2025-06-22 Android 13](https://github.com/ChonDoit/treble_peplus_patches/releases/download/v20250621/PE-Plus_A13-RO-arm64-bgN-slim_20250621.img.xz) (arm64 A/B, Slim, No SuperUser, and with Gapps installed)
 
 ----
 ### Android 14
