@@ -31,6 +31,8 @@ fastboot flash system path/to/your/gsi/image.img
 
 ## Hardware Support (Android 14)
 
+Chinese variant doesn't have NFC hardware, so it cannot be tested.
+
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
 | Camera                    | √                                                         |
@@ -38,6 +40,7 @@ fastboot flash system path/to/your/gsi/image.img
 | Bluetooth                 | √                                                         |
 | WiFi                      | √                                                         |
 | SIM / Mobile Data / Voice | √                                                         |
+| NFC                       | ?                                                         |
 | VoLTE                     | ×                                                         |
 | 5G                        | ×                                                         |
 
