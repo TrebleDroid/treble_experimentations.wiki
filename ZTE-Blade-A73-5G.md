@@ -1,6 +1,6 @@
 # [ZTE Blade A73 5G] - [p720s16]
 
-This also applies on Chinese version of this phone indicated as 7541N, 7542N, 7543N, and 7546N, including following variants:
+This also applies on Chinese version of this phone indicated as 7541N, 7542N, 7543N, 7545N and 7546N, including following variants:
 
 - ChangXing 50 (畅行50)
 - Fresh 50 (小鲜50)
