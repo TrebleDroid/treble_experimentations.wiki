@@ -37,7 +37,7 @@ fastboot reboot
 ## GSI tested
 those at least boot and have no obvious issue I could find yet - hardware support table will follow
 * iode-5.14-20250622-arm64_ab.img (official)
-* A15-GrapheneOS-Beta4.img (unofficial, xda)
-* CalyxOS-15-6.4.2-unofficial.img (unofficial, xda)
-* crDroid-10.13-arm64_bvN-Unofficial.img (unofficial, github)
-* /e/OS 3.0.2-a15-20250706-microG-gsi.img (unofficial, sforge)
+* A15-GrapheneOS-Beta4.img (unofficial, by Nullvalue, xda)
+* CalyxOS-15-6.4.2-unofficial.img (unofficial, by Nullvalue, xda)
+* crDroid-10.13-arm64_bvN-Unofficial.img (unofficial, by naz664, github)
+* /e/OS 3.0.2-a15-20250706-microG-gsi.img (unofficial, by Colors, sforge)
