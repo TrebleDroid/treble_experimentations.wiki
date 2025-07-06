@@ -15,9 +15,9 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|06 Jul|Evolution X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-07-06)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|Jun 2025|
 |30 Jun|VoltageOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases/tag/2025-06-30)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Jun 2025|
 |29 Jun|YAAP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/YAAP_treble/releases/tag/2025-06-29)|[GitHub](https://github.com/Doze-off/YAAP_treble)|ARM64|Jun 2025|
-|27 Jun|Evolution X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-06-27)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|Jun 2025|
 |26 Jun|AOSP|ponces|[Telegram](https://t.me/phhtreble) / [Download](https://github.com/ponces/treble_aosp/releases/tag/v2025.06.25)|[GitHub](https://github.com/ponces/treble_aosp)|ARM64|Jun 2025|
 |20 Jun|LessAOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/lessAOSP_treble/releases/tag/2025-06-20)|[GitHub](https://github.com/Doze-off/lessAOSP_treble)|ARM64|Jun 2025|
 
