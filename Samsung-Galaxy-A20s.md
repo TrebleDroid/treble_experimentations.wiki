@@ -31,7 +31,7 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 | Camera                    | Works                                                     |
 | Speaker / Mic             | Works*****                                                     |
 | Bluetooth                 | Works (and BT Audio works too)*                            |
-| WiFi                      | Works                                                     |
+| Wi-Fi                     | Works (and Hotspot works too)                             |
 | Wi-Fi Direct              | Doesn't work                                              |
 | SIM / Mobile Data / Voice | Works***                                                     |
 | VoLTE / VoWiFi            | Not working, works in stock OS                            |
