@@ -52,6 +52,8 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 
 ***-You may need to enable the option to **automatically restart RIL** in **Phh-treble settings** if the in-call Audio is broken after a very long system uptime.
 
+***-For Mobile Data, This phone (or the GSI) currently has a bug when using 4G (LTE) as the connection mode where it fails to access internet and causes the phone to excessively overheat, this can be fixed by enabling the option to **restart qcrild on boot** in PhhTreble Settings app.
+
 ****-The functionality of Fast Charging while booted into the system is dependent upon the GSI you are running, but you can try to flash [the custom kernel](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/releases/latest), it may fix your problem.
 
 *****-There is a bug (in the linked GSI) with Whatsapp audio records that makes the sound stutter when listening to them via the app.
