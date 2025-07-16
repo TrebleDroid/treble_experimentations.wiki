@@ -19,7 +19,7 @@
 |[[BLU Vivo XL4]]|V0350WW|✓|A|arm64|
 |[[BLU G90 Pro]]|G0370WW|✓|A/B|arm64|
 |[[Bluboo D6]]|D6|✓|A|arm|
-|[[Bluefox NX1]]|N/A|✓|A/B|arm64|
+|[[Bluefox NX1]]|n/a|✓|A/B|arm64|
 |[[BQ Aquaris C]]|jeice|✓|A|arm|
 |[[Cherry Mobile Flare S8]]|X930|√|A/B|arm64|
 |[[Cherry Mobile Omega X]]|X960|√|A/B|arm64|
