@@ -25,8 +25,8 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|15 Jul|DerpFest (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-07-15)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Jul 2025|
 |12 Jul|Infinity X (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-07-12)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|Jul 2025|
-|14 Jun|DerpFest|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-06-14)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Jun 2025|
 |08 Jun|WitAqua|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2025-06-08)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Jun 2025|
 |15 Apr|AOSP|TrebleDroid Builders|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|[GitHub](https://github.com/TrebleDroid)|ARM64 - Binder|Apr 2025|
 |14 Apr|QPR2 Google GSI|Google|[Download GMS](https://dl.google.com/developers/android/vic/images/gsi/gsi_gms_arm64-exp-BP1A.250405.005.C1-13151952-48d6db2a.zip) / [Download NO GMS](https://dl.google.com/developers/android/vic/images/gsi/aosp_arm64-exp-BP1A.250405.005.C1-13151952-61d23231.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Apr 2025|
