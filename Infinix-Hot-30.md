@@ -124,7 +124,7 @@ Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chit
 | USB OTG                   | Untested                                                 |
 | GPS                       | Works                                                    |
 | Bluetooth                 | Works                                                    |
-| NFC                       | Works                                                    |
+| NFC                       | Works (Does not work on Android 16, idk how to fix it)                                                    |
 | WiFi                      | Works                                                    |
 | SIM / Mobile Data / Voice | Works                                                    |
 | Tethering                 | Works                                                    |
