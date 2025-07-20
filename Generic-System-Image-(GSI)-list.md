@@ -7,6 +7,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|18 Jul|Infinity X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-07-18)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|Jun 2025|
 |18 Jul|WitAqua|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2025-07-18)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Jun 2025|
 |18 Jul|DerpFest|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-07-18)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Jul 2025|
 |17 Jul|QPR1 Google GSI (Beta)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP31.250610.004-13769805-cd26b67c.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP31.250610.004-13769805-8f08bbb3.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jul 2025|
