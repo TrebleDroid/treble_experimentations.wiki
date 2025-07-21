@@ -35,9 +35,30 @@ fastboot reboot
 ```
 
 ## GSI tested
-those at least boot and have no obvious issue I could find yet - hardware support table will follow
+those at least boot and have no fundamental issue, but see hw support table
 * iode-5.14-20250622-arm64_ab.img (official)
 * A15-GrapheneOS-Beta4.img (unofficial, by Nullvalue, xda)
 * CalyxOS-15-6.4.2-unofficial.img (unofficial, by Nullvalue, xda)
 * crDroid-10.13-arm64_bvN-Unofficial.img (unofficial, by naz664, github)
 * /e/OS 3.0.2-a15-20250706-microG-gsi.img (unofficial, by Colors, sforge)
+
+### Hardware support table
+
+for /e/OS 3.0.2-a15-20250706-microG-gsi
+
+| Component                 |      Comment          |
+|---------------------------|-----------------------|
+| Display                   | Works                 |
+| Camera                    | Works                 |
+| Speaker / Mic             | Works                 |
+| Fingerprint               | Works                 |
+| WiFi                      | Works                 |
+| Bluetooth                 | Works                 |
+| NFC                       | Not functional        |
+| FM Radio                  | Untested              |
+| SDCard                    | Untested              |
+| MTP                       | Untested              |
+| SIM / Mobile Data         | Works                 |
+| VoLTE                     | Not functional*       |
+
+(* tested with phh ims-mtk-s.apk download) 
