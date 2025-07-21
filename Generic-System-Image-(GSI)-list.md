@@ -17,6 +17,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|20 Jul|Clover|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Clover_treble/releases/tag/2025-07-20)|[GitHub](https://github.com/Doze-off/Clover_treble)|ARM64|Jul 2025|
 |19 Jul|Evolution X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-07-19)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|Jul 2025|
 |19 Jul|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-07-19)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Jul 2025|
 |19 Jul|VoltageOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases/tag/2025-07-19)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Jul 2025|
