@@ -107,10 +107,6 @@ Customization Features
 
 - System UI Tuner > Status Bar > Headset (for headset icon) 
 
-Play Integrity Fix (only required if your GSI doesn't provide it by default):
-
-Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chiteroman/PlayIntegrityFix/releases) and [TrickyStore](https://github.com/5ec1cff/TrickyStore)  
-
 **Warning:** Do not install any fast charging module. They have Qualcomm Specific Codes and might break fast charging. 
 
 ### Hardware Support
@@ -124,9 +120,9 @@ Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chit
 | USB OTG                   | Untested                                                 |
 | GPS                       | Works                                                    |
 | Bluetooth                 | Works                                                    |
-| NFC                       | Works (Does not work on Android 16, idk how to fix it)                                                    |
+| NFC                       | Works (Does not work on Android 16, idk how to fix it)   |
 | WiFi                      | Works                                                    |
-| SIM / Mobile Data / Voice | Works                                                    |
+| SIM / Mobile Data / Voice | Works (mobile data doesn't work on Android 16)           |
 | Tethering                 | Works                                                    |
 | Proximity Sensor          | Works                                                    |
 | Accelerometer / Gyroscope | Works                                                    |
@@ -137,7 +133,7 @@ Enable Zygisk in Magisk and Install [Play Integrity Fix](https://github.com/chit
 | Brightness                | Works                                                    |
 | Auto Brightness           | Works                                                    |
 | Offline Charging          | Works                                                    |
-| Fast Charging             | Works (when screen turned off)                          |
+| Fast Charging             | Works (when screen turned off)                           |
 | Display Refreshing Rate   | Supports 60Hz/90Hz with "Misc features / Force FPS"      |
 |                           | Enable "Dynamic FPS" for dynamic switching               |
 | Double Tap to Wake        | Works                                                    |
