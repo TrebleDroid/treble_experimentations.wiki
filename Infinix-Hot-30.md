@@ -58,7 +58,7 @@ Note: Installing overlay isn't required if you're using [Evolution X 9.9.3](http
 
 The current TD based GSI builds doesn't include the overlay for Infinix Hot 30 (X6831) by default. To install the overlay install this module:
 
-[Infinix.Hot.30.Overlay.zip](https://github.com/fluentmoheshwar/infinixhot30overlay/releases/download/v1.1/Infinix.Hot.30.Overlay.zip)
+[Infinix.Hot.30.Overlay.zip](https://github.com/fluentmoheshwar/infinixhot30overlay/releases)
 
 Use as a [Magisk](https://github.com/topjohnwu/Magisk) Module.
 
@@ -66,46 +66,7 @@ Use as a [Magisk](https://github.com/topjohnwu/Magisk) Module.
 
 ### Post Installation Tweaks 
 
-Won't be required after https://github.com/TrebleDroid/treble_presets/pull/18 merges.
-
-Open Settings > Phh Treble Settings
-
-Transsion Features: 
-
-- Enable DT2W (For double tap to wake, uses more battery) 
-- Enable USB OTG (for OTG) 
-
-Doze Features: 
-
-- Enable Handwave Gesture 
-- Enable Out-of-pocket gesture
-
-Misc Features: 
-
-- Use alternate way to detect headset. 
-- Disable Audio Effects (Fixes calling and microphone issues in few apps, breaks audio in VLC though) 
-- Brighten Screen on Face Unlock. 
-- Force FPS > 1080x2460@90.0 (For 90hz)
-- Rotation perf hint instead of touch. 
-- Mediatek GED KPI Support
-- Disable SF GL Backpressure 
-- Disable SF HWC Backpressure 
-- Force enable Camera2API HAL3
-- Use System wide BT HAL
-- Allow binder thread on incoming call. 
-- Disable "Voice Call In" Route
-- Secure adb
-
-IMS Features: 
-
-- Create IMS APN
-- Install IMS APK for MediaTek R+ vendor
-- Request IMS Network
-- Force presence of 4G calling
-
-Customization Features
-
-- System UI Tuner > Status Bar > Headset (for headset icon) 
+Open Settings > Phh Treble Settings > My Device > Apply Presets
 
 **Warning:** Do not install any fast charging module. They have Qualcomm Specific Codes and might break fast charging. 
 
@@ -120,7 +81,7 @@ Customization Features
 | USB OTG                   | Untested                                                 |
 | GPS                       | Works                                                    |
 | Bluetooth                 | Works                                                    |
-| NFC                       | Works (Does not work on Android 16, idk how to fix it)   |
+| NFC                       | Works (Does not work on Android 16)   |
 | WiFi                      | Works                                                    |
 | SIM / Mobile Data / Voice | Works (mobile data doesn't work on Android 16)           |
 | Tethering                 | Works                                                    |
@@ -151,3 +112,7 @@ Customization Features
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 9.9.2 - 2025-03-19](https://github.com/mytja/treble_evo/releases/tag/20250319)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 9.9.3 - 2025-04-22](https://github.com/mytja/treble_evo/releases/tag/20250422)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [PixelOS April release](https://github.com/mytja/treble_pixelos/releases/tag/20250426)
+- [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 10.7 A15 QPR2](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-06-09)
+- [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [iode.tech GSI](https://gitlab.iode.tech/ota/release/-/tree/master/gsi)
+
+**Note**: Unstable but tested GSIs aren't listed here. 
