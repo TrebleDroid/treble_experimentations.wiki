@@ -33,7 +33,7 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 | Bluetooth                 | Works (and BT Audio works too)*                            |
 | Wi-Fi                     | Works (and Hotspot works too)                             |
 | Wi-Fi Direct              | Doesn't work                                              |
-| SIM / Mobile Data / Voice | Works***                                                     |
+| SIM / Mobile Data / Voice | Works (Voice only works for SIM 1)***                                                     |
 | VoLTE / VoWiFi            | Not working, works in stock OS                            |
 | Fingerprint               | Works                                                     |
 | Offline Charging          | Works******                                                     |
@@ -50,7 +50,7 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 
 ***-In-call audio functionality depends on the GSI, the one linked below is tested to have call audio working just fine.
 
-***-You may need to enable the option to **automatically restart RIL** in **Phh-treble settings** if the in-call Audio is broken after a very long system uptime.
+***-You may need to enable the option to **automatically restart RIL** in **Phh-treble settings** if the in-call Audio is broken after a very long system uptime, Also, **PhhTreble GSIs have a bug (specific to Samsung devices) where the incall audio for SIM 2 isn't working**, and if you are using Dual SIMs, you will not be able to hear any audio in calls made by SIM 2, this issue can be fixed by [flashing this Magisk module](https://github.com/InsertX2k/a14gsifixesa20s/releases/latest), and granting the app (DS InCall Audio Service) Phone permissions, then opening the launcher icon, and stopping then starting the service.
 
 ***-For Mobile Data, This phone (or the GSI) currently has a bug when using 4G (LTE) as the connection mode where it fails to access internet and causes the phone to excessively overheat, this can be fixed by enabling the option to **restart qcrild on boot** in PhhTreble Settings app.
 
@@ -73,7 +73,7 @@ GSI Tested: [Pixel Experience Plus 2025-06-22 Android 13](https://github.com/Cho
 | Speaker / Mic             | Works                                                     |
 | Bluetooth                 | Works (and BT Audio works too)                            |
 | WiFi                      | Works                                                     |
-| SIM / Mobile Data / Voice | Untested                                                  |
+| SIM / Mobile Data / Voice | Works (Voice only works for SIM 1)***                                                  |
 | VoLTE                     | Not working, works in stock FW                            |
 | Fingerprint               | Works                                                     |
 | Offline Charging          | Untested                                                  |
@@ -88,6 +88,8 @@ GSI Tested: [Pixel Experience Plus 2025-06-22 Android 13](https://github.com/Cho
 
 **-Can be fixed using the solution in Android 13 info.
 
+***-Can be fixed using the Magisk module and the solution shown in Android 13 info.
+
 **Pretty much all notes of Android 13 apply to Android 14 too.**
 
 GSI tested: [android_14.0.0_r27 ci-20240226 TrebleDroid](https://github.com/TrebleDroid/treble_experimentations/releases/download/ci-20240226/system-td-arm64-ab-vndklite-vanilla.img.xz)
@@ -98,7 +100,7 @@ To boot Android 15 GSIs you need a modified kernel with a fix & permissive SELin
 
 | Component                 |      Works?                                                                                  |
 |---------------------------|----------------------------------------------------------------------------------------------|
-| SIM / Mobile Data / Voice / SMS | Yes                                                                                    |
+| SIM / Mobile Data / Voice / SMS | Yes (Voice only works for SIM 1)*                                                                                   |
 | VoLTE / VoWiFi            | No. Tried PHH's FLOSS IMS but didn't manage to get it to work                                |
 | WiFi / Hotspot            | Yes                                                                                          |
 | Bluetooth / BT Tethering  | Turns on, but didn't test it yet                                                             |
@@ -114,6 +116,8 @@ To boot Android 15 GSIs you need a modified kernel with a fix & permissive SELin
 
 GSI tested: [android_15.0.0_r9 ci-20250117](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250117) on an A207M/DS with permissive SELinux
 
+*-This bug can be fixed using the Magisk module and steps shown in Android 13 info.
+
 **Note:** r26 builds don't boot due to an issue.
 
 ---
@@ -122,7 +126,7 @@ To boot Android 16 GSIs you need a kernel with permissive SELinux, like [this on
 
 | Component                 |      Works?                                                                                  |
 |---------------------------|----------------------------------------------------------------------------------------------|
-| SIM / Mobile Data / Voice / SMS | Not tested                                                                             |
+| SIM / Mobile Data / Voice / SMS | Not tested (Voice only works for SIM 1)*                                                                             |
 | VoLTE / VoWiFi            | Not tested                                                                                   |
 | WiFi / Hotspot            | WiFi works. Hotspot not tested                                                               |
 | Bluetooth / BT Tethering  | Tried a BT speaker & BT Tethering. Both seem to work fine                                    |
@@ -136,4 +140,8 @@ To boot Android 16 GSIs you need a kernel with permissive SELinux, like [this on
 | ADB / MTP / PTP / MIDI    | ADB works. MTP and other modes don't.                                                        |
 | Offline Charging          | Yes
 
-GSI tested: [android_16.0.0_r1 ci-20250617](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250617) (`system-td-arm64-vanilla.img.xz`) on an A207M/DS with permissive SELinux
+*-This issue can be fixed using the Magisk module and steps shown in Android 13 info.
+
+GSI tested: [android_16.0.0_r1 ci-20250617](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250617) (`system-td-arm64-vanilla.img.xz`) on an A207M/DS with permissive SELinux 
+
+
