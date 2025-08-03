@@ -17,7 +17,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|30 Jul|Evolution X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-07-30)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64 - Binder|Jul 2025|
+|30 Jul|Evolution X|Tilt|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-07-30)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64 - Binder|Jul 2025|
 |30 Jul|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-07-30)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Jul 2025|
 |28 Jul|Clover|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Clover_treble/releases/tag/2025-07-28)|[GitHub](https://github.com/Doze-off/Clover_treble)|ARM64|Jul 2025|
 |27 Jul|YAAP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/YAAP_treble/releases/tag/2025-07-27)|[GitHub](https://github.com/Doze-off/YAAP_treble)|ARM64|Jul 2025|
