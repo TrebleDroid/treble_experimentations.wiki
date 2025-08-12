@@ -28,7 +28,7 @@ fastboot flash boot boot-stock.img
 
 Now go to "Start" to start boot GSI
 
-## Hardware Support (Android 14)
+## Hardware Support 
 
 | Component                 | Status | Comment                                           |
 |---------------------------|--------|---------------------------------------------------|
