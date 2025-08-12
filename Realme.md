@@ -12,6 +12,7 @@
 |[[Realme C11]]|RMX2185|✓|A/B|arm64|
 |[[Realme C12]]|RMX2189|✓|A/B|arm64|
 |[[Realme C15]]|RMX2180|✓|A/B|arm64|
+|[[Realme C15 Qualcomm Edition]]|RMX2195|✓|A/B|arm64|
 |[[Realme GT]]|RMX2202|✓|A/B|arm64|
 |[[Realme GT Master]]|RMX3360 / RMX3361 / RMX3363|✓|A/B|arm64|
 |[[Realme GT Master Explorer]]|RMX3366|✓|A/B|arm64|
