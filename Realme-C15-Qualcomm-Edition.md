@@ -56,9 +56,11 @@ Now go to "Start" to start boot GSI
 
 - Lock Screen Status bar padding has issues due of device overlay issue depends what you install GSI ROMs.
 
-- Android 10 until Android 14 GSIs only support.
+- Android 15? Not booted probably vendor issue.
 
-- Maxed out Android 14 as last booted. Why? Because Android 15 didn't boot either it remain stuck on Realme logo probably possibly VNDK29 or Vendor issue.
+- Android 10 until Android 16 GSIs only support.
+
+- Android 16 GSIs boot successfully, But other Android 16 based GSIs will cause baseband issues.
 
 ## About
 
