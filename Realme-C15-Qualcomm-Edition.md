@@ -2,7 +2,7 @@
 
 This device comes with Snapdragon 460 version of Realme C15 an upgrade from MediaTek variant. Realme UI 1.0 is a very recommended firmware to flash anywhere GSI also latest firmware won't work due of very small size system partitions due of oplus partitions. 
 
-**Compatible with: ARM64 | A/B only 
+**Compatible with ARM64 | A/B only 
 
 ## How to install
 
