@@ -107,6 +107,8 @@ If you've upgraded to an Android 14 GSI, you will encounter an issue where you w
 In case you encounter such an issue, you may want to downgrade to one Android 13 GSI. SMS sending works on Android 13 GSIs.
 
 ## GSI support
+Android 16 GSIs are supported, but requires a custom kernel such as [FloppyKernel](https://github.com/FlopKernel-Series/flop_s5e8825_kernel/releases) flashed after the system image for them to boot. UDFPS fingerprint is not functional.
+
 Android 15 GSIs are supported. UDFPS fingerprint is not functional.
 
 Android 14 GSIs are supported (only VNDK). Bootloops while running on VNDKlite vendor.
@@ -132,6 +134,8 @@ Android 12 GSIs are supported (both VNDK and VNDKlite).
 - [Evolution-X 8.3](https://github.com/ahnet-69/treble_evo/releases/tag/v8.3-20240207) - Booted successfully, tested extensively, no issues despite before-mentioned in hardware support section. Tested on 23. 2. 2024.
 - [Treble AOSP by Ponces](https://github.com/ponces/treble_aosp/releases/tag/v2024.02.06) - Booted successfully, tested extensively, no issues despite before-mentioned in hardware support section. Tested on 10. 2. 2024.
 
+#### Android 16
+- [Project Infinity X 3.1](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2025-08-12) - Booted sucessfully, tested extensively, OTA GSI updates are functional (updated from 2025-08-09 to 2025-08-12 via the phh treble app).
 ---
 
 Tested By: ItsLynix - SM-A536B(EUX), A536BXXU4BVL2 - 01/02/2023 - Template created by @zguithues and @hackintosh5
@@ -141,3 +145,5 @@ Tested By: mytja - SM-A536B(EUX), A536BZKNEEE - 18/05/2023 - LineageOS GSI 19.1
 Tested By: mytja - SM-A536B(EUX), A536BZKNEEE - 29/07/2023 - Pixel Experience Plus 13.0
 
 Tested By: mytja - SM-A536B(EUX), A536BZKNEEE - 23/02/2024 - Evolution-X 8.3 (Android 14)
+
+Tested By: Jose_Varela - SM-A536E(MXO), A536EOWODEXL2 - 12/08/2025 - ProjectInfinity-X 3.1 (Android 16)
