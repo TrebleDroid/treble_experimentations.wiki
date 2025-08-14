@@ -70,7 +70,11 @@
 ## Tested ROM
 
 Derpfest-16_GSI_treble_arm64-ab_MICROG-Official-20250801.img (Android 16)
+
 Infinity-X-3.1_GSI_treble_arm64-ab_VANILLA-Official-20250812.img (Android 16)
+
 crDroid-11.6_treble_arm64_bgN-ab.img  (Android 15)
+
 crDroid-12.0_GSI_treble_arm64-ab_MICROG-20250802.img (Android 16)
+
 LineageOS-22.2-20250728-GAPPS-EROFS-GSI.img (Android 15)
