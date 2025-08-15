@@ -41,6 +41,7 @@ those at least boot and have no fundamental issue, but see hw support table
 * CalyxOS-15-6.4.2-unofficial.img (unofficial, by Nullvalue, xda)
 * crDroid-10.13-arm64_bvN-Unofficial.img (unofficial, by naz664, github)
 * /e/OS 3.0.2-a15-20250706-microG-gsi.img (unofficial, by Colors, sforge)
+* /e/OS 3.1-a15-20250801-microG-gsi.img (unofficial, by Colors, sforge)
 
 ### Hardware support table
 
@@ -61,4 +62,34 @@ for /e/OS 3.0.2-a15-20250706-microG-gsi
 | SIM / Mobile Data         | Works                 |
 | VoLTE                     | Not functional*       |
 
-(* tested with phh ims-mtk-s.apk download) 
+(* tested with phh ims-mtk-s.apk download)
+
+## troubleshooting / rescue
+
+if you accidentally removed the system or vendor partition in a slot (adjust accordingly), the size to re-create it is
+```
+fastboot create-logical-partition system_a 2121382080
+fastboot create-logical-partition vendor_a 398480
+```
+see full fastbootd getvar log for partitions and sizes
+```
+(bootloader) partition-size:preloader_raw_b:0x3FF000
+(bootloader) partition-size:preloader_raw_a:0x3FF000
+(bootloader) partition-size:userdata:0x1AD1FF8000
+(bootloader) partition-size:metadata:0x2000000
+(bootloader) partition-size:misc:0x80000
+(bootloader) partition-size:boot_b:0x2000000
+(bootloader) partition-size:vendor_boot_a:0x4000000
+(bootloader) partition-size:vendor_boot_b:0x4000000
+(bootloader) partition-size:para:0x80000
+(bootloader) partition-size:sdc:0x1DCB000000
+(bootloader) partition-size:boot_a:0x2000000
+(bootloader) partition-size:super:0x2A8000000
+(bootloader) partition-size:md_udc:0x169A000
+(bootloader) partition-size:system_b:0x3CBA6000
+(bootloader) partition-size:system_ext_b:0x2F5EC000
+(bootloader) partition-size:vendor_b:0x2708B000
+(bootloader) partition-size:system_a:0xD48AD000
+(bootloader) partition-size:system_ext_a:0x2F5EE000
+(bootloader) partition-size:vendor_a:0x27083000
+```
