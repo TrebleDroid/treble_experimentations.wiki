@@ -7,7 +7,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|14 Aug|DerpFest|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-08-14)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64 -Binder|Aug 2025|
+|19 Aug|DerpFest|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-08-19)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64 -Binder|Aug 2025|
 |12 Aug|Infinity X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2025-08-12)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64 - Binder|Aug 2025|
 |10 Aug|WitAqua|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2025-08-10)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Aug 2025|
 |14 Aug|QPR1 Google GSI (Beta)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP31.250610.009-13905196-42e74792.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP31.250610.009-13905196-8bb75e37.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jul 2025|
