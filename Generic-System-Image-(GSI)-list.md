@@ -17,6 +17,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|19 Aug|VoltageOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases/tag/2025-08-19)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Aug 2025|
 |15 Aug|Evolution X|Tilt|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-08-15)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64 - Binder|Aug 2025|
 |11 Aug|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/tag/2025-08-11)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64 - Binder|Aug 2025|
 |10 Aug|CherishOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/CherishOS_gsi/releases/tag/2025-08-10)|[GitHub](https://github.com/Doze-off/CherishOS_gsi)|ARM64|Aug 2025|
@@ -25,7 +26,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |30 Jul|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-07-30)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Jul 2025|
 |28 Jul|Clover|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Clover_treble/releases/tag/2025-07-28)|[GitHub](https://github.com/Doze-off/Clover_treble)|ARM64|Jul 2025|
 |27 Jul|YAAP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/YAAP_treble/releases/tag/2025-07-27)|[GitHub](https://github.com/Doze-off/YAAP_treble)|ARM64|Jul 2025|
-|27 Jul|VoltageOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases/tag/2025-07-27)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Jul 2025|
 |19 Jul|MistOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/MistOS_treble/releases/tag/2025-07-19)|[GitHub](https://github.com/Doze-off/MistOS_treble)|ARM64|Jul 2025|
 |26 Jun|AOSP|ponces|[Telegram](https://t.me/phhtreble) / [Download](https://github.com/ponces/treble_aosp/releases/tag/v2025.06.25)|[GitHub](https://github.com/ponces/treble_aosp)|ARM64|Jun 2025|
 |20 Jun|LessAOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/lessAOSP_treble/releases/tag/2025-06-20)|[GitHub](https://github.com/Doze-off/lessAOSP_treble)|ARM64|Jun 2025|
