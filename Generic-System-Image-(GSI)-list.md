@@ -44,7 +44,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|21 Aug|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.08.21)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Aug 2025|
+|22 Aug|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.08.22)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Aug 2025|
 |17 Jul|VoltageOS (End of Life)|cawilliamson|[Download](https://github.com/cawilliamson/treble_voltage/releases/tag/4.5-20250717.114637)|[GitHub](https://github.com/cawilliamson/treble_voltage)|ARM64 - Binder|Jun 2025|
 |22 Jun|Komodo|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Komodo_treble/releases/tag/2025-06-22)|[GitHub](https://github.com/Doze-off/Komodo_treble)|ARM64|Apr 2025|
 |22 Jun|Matrixx|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Matrixx_treble/releases/tag/2025-06-22)|[GitHub](https://github.com/Doze-off/Matrixx_treble)|ARM64|Jun 2025|
