@@ -69,32 +69,19 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |21 Mar|Miku UI|yukineko2233|[Download](https://github.com/yukineko2233/treble_build_miku/releases)|[GitHub](https://github.com/yukineko2233/treble_build_miku)|ARM64|Mar 2025|
 |17 Nov|KLC OS|Kanagawa Yamada|[Telegram](https://t.me/KanagawaLabCom) / [Download](https://github.com/LoggingNewMemory/KLC_OS/releases)|[GitHub](https://github.com/LoggingNewMemory/KLC_OS/)|ARM64|Nov 2024|
 
-## Official Android 14	
-|Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|01 Apr|iodéOS|iodé.tech|[Download release](https://gitlab.iode.tech/ota/release/-/tree/master/gsi) / [Download beta](https://gitlab.iode.tech/ota/betas)|[GitLab](https://gitlab.iode.tech/os/public/manifests/android)|ARM64|Mar 2025|
-|14 Jun|Google GSI|Google|[Download](https://ci.android.com/builds/branches/aosp-android14-gsi/grid?) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jun 2024|
-|08 May|AOSP|TrebleDroid Builders|[Download](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20240508)|[GitHub](https://github.com/TrebleDroid)|ARM64 - Binder|Mar 2024|
 
-## Unofficial Android 14	
-|Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|19 Aug|LineageOS Light|AndyYan|[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-pre-qpr2-light/)|[Github](https://github.com/AndyCGYan/lineage_build_unified)|ARM64 - Binder|Aug 2025|
-|19 Aug|LineageOS TD-based|AndyYan|[XDA](https://xdaforums.com/t/gsi-14-lineageos-21-trebledroid-based.4654132/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-pre-qpr2-td/)|[Github](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-21-td)|ARM64 - Binder|Aug 2025|
-|22 Apr|Evolution X (End of Life)|mytja|[Download](https://github.com/mytja/treble_evo/releases/tag/20250422) / [Mirror 1](https://git.severkar.eu/mytja/treble_evo/releases)|[GitHub](https://git.severkar.eu/mytja/treble_evo/releases/tag/20250422)|ARM64|Apr 2025|
-|15 Mar|SuperiorOS (End Of Life)|ChonDoit|[Telegram](https://t.me/elranchodecornelio/271) / [Download](https://github.com/ChonDoit/treble_superior_patches/releases/tag/A14)|[Github](https://github.com/ChonDoit/treble_superior_patches)|ARM64|Dec 2024|
-|08 Mar|crDroid|Nazim|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/crDroid_gsi/releases)| [GitHub](https://github.com/naz664/crDroid_gsi)|ARM64 - Binder|Feb 2025|
-|11 Jan|Project Matrixx|ChonDoit|[Telegram](https://t.me/elranchodecornelio/279) / [Download](https://github.com/ChonDoit/treble_matrixx_patches/releases/tag/A14)|[Github](https://github.com/ChonDoit/treble_matrixx_patches)|ARM64|Dec 2024|
-
-
-## Latest Android 11, 12, 13 GSIs
+## Latest Android 12, 13, 14 GSIs
 |Updated|Version|Image|Maintainer|Links|Sources|Partition Style|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|01 Apr|14|iodéOS|iodé.tech|[Download release](https://gitlab.iode.tech/ota/release/-/tree/master/gsi) / [Download beta](https://gitlab.iode.tech/ota/betas)|[GitLab](https://gitlab.iode.tech/os/public/manifests/android)|ARM64|Mar 2025|
+|19 Aug|14|LineageOS Light|AndyYan|[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-pre-qpr2-light/)|[Github](https://github.com/AndyCGYan/lineage_build_unified)|ARM64 - Binder|Aug 2025|
+|19 Aug|14|LineageOS TD-based|AndyYan|[XDA](https://xdaforums.com/t/gsi-14-lineageos-21-trebledroid-based.4654132/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-pre-qpr2-td/)|[Github](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-21-td)|ARM64 - Binder|Aug 2025|
+|22 Apr|14|Evolution X (End of Life)|mytja|[Download](https://github.com/mytja/treble_evo/releases/tag/20250422) / [Mirror 1](https://git.severkar.eu/mytja/treble_evo/releases)|[GitHub](https://git.severkar.eu/mytja/treble_evo/releases/tag/20250422)|ARM64|Apr 2025|
 |July 13, 2025|13|Pixel Experience Plus|ChonDoit|[Telegram](https://t.me/elranchodecornelio/292) / [Download](https://github.com/ChonDoit/treble_peplus_patches/releases/latest)|[GitHub](https://github.com/ChonDoit/treble_peplus_patches)|ARM64|Jun 2025|
 |June|13|LineageOS<br>TD-based|AndyYan|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-trebledroid-based.4517345/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/)|[GitHub](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-20-td)|ARM64 - Binder|Feb 2025|
 |June|12|LineageOS 19.1|AndyYan|[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/)|[GitHub](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-19.1)|SAR|ARM64 - Binder|Jan 2025|
+|14 Jun|14|Google GSI|Google|[Download](https://ci.android.com/builds/branches/aosp-android14-gsi/grid?) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jun 2024|
 |August|13|Google GSI|Google|[Download](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|May 2024|
-|August|11|AOSP|Google|[Download](https://ci.android.com/builds/branches/aosp-android11-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)|non-SaR - SaR|ARM64 - X86|Apr 2024|
 |August|12|AOSP|Google|[Downloads](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)|SAR|ARM64 - X86|May 2024|
 
 
@@ -109,6 +96,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 14		
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|08 May 2024|AOSP|TrebleDroid Builders|[Download](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20240508)|[GitHub](https://github.com/TrebleDroid)|ARM64 - Binder|Mar 2024|
 |25 Sep|RisingOS (End of Life)|UniversalX|[Telegram](https://t.me/universalgsi) /[Download](https://sourceforge.net/projects/risingos-official/files/5.x/) |[GitHub](https://github.com/RisingOSS-devices/android_device_phh_treble)|ARM64|Sep 2024|
 |09 Sep|EverestOS (End of Life)|kaii-lb|[Telegram](https://t.me/kaiis_stuff/) / [Download](https://github.com/kaii-lb/treble_manifest/releases/tag/v1.3)|[GitHub](https://github.com/kaii-lb/treble_everest)|ARM64|Sep 2024|
 |15 Apr|Project Elixir|UniversalX|[XDA](https://xdaforums.com/t/gsi-14-0-gsi-project-elixir-official-stable-aosp.4650522/) / [Download](https://projectelixiros.com/device/gsi) / [Telegram](https://t.me/universalgsi)|[GitHub](https://github.com/projectelixir-devices/device_phh_treble/)|ARM64|Apr 2024|
@@ -116,6 +104,9 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 14	
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|15 Mar 2025|SuperiorOS (End Of Life)|ChonDoit|[Telegram](https://t.me/elranchodecornelio/271) / [Download](https://github.com/ChonDoit/treble_superior_patches/releases/tag/A14)|[Github](https://github.com/ChonDoit/treble_superior_patches)|ARM64|Dec 2024|
+|08 Mar 2025|crDroid|Nazim|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/crDroid_gsi/releases)| [GitHub](https://github.com/naz664/crDroid_gsi)|ARM64 - Binder|Feb 2025|
+|11 Jan 2025|Project Matrixx|ChonDoit|[Telegram](https://t.me/elranchodecornelio/279) / [Download](https://github.com/ChonDoit/treble_matrixx_patches/releases/tag/A14)|[Github](https://github.com/ChonDoit/treble_matrixx_patches)|ARM64|Dec 2024|
 |24 Nov|LineageOS "Light" (Discontinued)|AndyYan|[XDA](https://xdaforums.com/t/gsi-14-lineageos-21-light.4653433/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-light/)|[Github](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-21-light)|ARM64|Nov 2024|
 |21 May|Evolution XYZ|ngankbka|[Download](https://github.com/ngankbka/treble_evolution/releases/)|[GitHub](https://github.com/ngankbka/treble_evolution)|ARM64|May 2024|
 |07 Feb|Evolution X|Ahnet|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_evo/releases)|[GitHub](https://github.com/ahnet-69/treble_evo)|ARM64|Feb 2024|
@@ -224,6 +215,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 11
 |Last Updated|Image|Maintainer|Thread/Download|Partition Style|Architecture|
 |:-:|:-:|:-:|:-:|:-:|:-:|
+|2025|AOSP|Google|[Download](https://ci.android.com/builds/branches/aosp-android11-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)|non-SaR - SaR|ARM64 - X86|Apr 2024|
 |Mar 2022|CAOS|eremitein|[XDA](https://forum.xda-developers.com/t/official-aosp-r-mod-caos11.4265059/) / [Telegram](https://t.me/joinchat/CdHnpVThoZCgvPZx7ESNBA) / [Download](https://github.com/eremitein/treble-patches/wiki/CAOS11-Project)|non-SaR - SaR|arm - arm64 - binder|
 |Dec 2021|Corvus OS|TipzTeam1|[XDA](https://forum.xda-developers.com/t/gsi-alpha-11-phh-corvus-v12-5-xmas.4212765/) / [Telegram](https://t.me/CorvusGSI) / [Download](https://sourceforge.net/projects/tipzbuilds/files/GSIs/CorvusROM/)|non-SaR - SaR|arm - arm64 - binder|
 |Oct 2021|Dot OS|Community|[Website](https://www.droidontime.com/) / [Telegram](https://telegram.me/dotos) / [Download](https://www.droidontime.com/devices) |non-SaR - SaR|arm - arm64 - binder|
