@@ -114,5 +114,7 @@ Open Settings > Phh Treble Settings > My Device > Apply Presets
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [PixelOS April release](https://github.com/mytja/treble_pixelos/releases/tag/20250426)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 10.7 A15 QPR2](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-06-09)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [iode.tech GSI](https://gitlab.iode.tech/ota/release/-/tree/master/gsi)
+- [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Derpfest 16.0](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-08-19)
+
 
 **Note**: Unstable but tested GSIs aren't listed here. 
