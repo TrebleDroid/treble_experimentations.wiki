@@ -104,7 +104,3 @@
 |[[Samsung Galaxy Tab S8 5G]]|gts8|✓|A/B|arm64|
 |[[Samsung Galaxy Z Flip]]|bloom|✓|A/B|arm64|
 |[[Samsung Galaxy Z Fold 2]]|f2|✓|A/B|arm64|
-|[[Samsung Galaxy A12s (Exynos 850)]]|a127f|x|A/B|arm64|
-|[[Samsung Galaxy A13 (MediaTek Helio G80)]]|A137f|x|A/B|arm_binder64|
-|[[Samsung Galaxy A13 (Exynos 850)]]|A135f|x|A/B|arm_binder64|
-|[[Samsung Galaxy A16 4G (MediaTek Helio G99)]]|SM-A165F|✓|A/B|arm64|
