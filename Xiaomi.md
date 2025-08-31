@@ -62,7 +62,7 @@
 |[[Xiaomi 12X]]|psyche|✓|A/B|arm64|
 |[[Xiaomi 12]]|cupid|✓|A/B|arm64|
 |[[Xiaomi 12 Pro]]|zeus|✓|A/B|arm64|
-|[[Xiaomi 12t]]|plato|✓|A/B|arm64|
+|[[Xiaomi 12T]]|plato|✓|A/B|arm64|
 |[[Xiaomi 12S]]|mayfly|✓|A/B|arm64|
 |[[Xiaomi 12S Pro]]|unicorn|✓|A/B|arm64|
 |[[Xiaomi 12S Ultra]]|thor|✓|A/B|arm64|
@@ -128,7 +128,7 @@
 |[[Xiaomi Redmi Note 9 Pro]]|joyeuse|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 9 Pro 5G / Mi 10i / Mi 10T Lite]]|gauguin|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 9 Pro Max]]|excalibur|✓|A/B|arm64|
-|[[Xiaomi Redmi Note 9S/ 9 Pro (India)]]|curtana|✓|A/B|arm64|
+|[[Xiaomi Redmi Note 9S / 9 Pro (India)]]|curtana|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 9T / 9 5G]]|cannon|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 10]]|mojito|✓|A/B|arm64|
 |[[Xiaomi Redmi K70E (Poco X6 Pro))]]|duchamp|✓|A/B|arm64|
