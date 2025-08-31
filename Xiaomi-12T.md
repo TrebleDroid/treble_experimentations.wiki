@@ -1,6 +1,6 @@
 Unlock the bootloader
 
-**#Flashing Procedure**
+# Flashing Procedure
 
 fastboot reboot fastboot
 
