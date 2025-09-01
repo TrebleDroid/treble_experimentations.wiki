@@ -6,7 +6,7 @@
 3. Connect the device to a PC -> Restart to Download mode then long press the VOL+ button until shown the warning -> Press the VOL+ once again to verify
 
 ### Installing TWRP
-1. Get the file from this (https://drive.google.com/drive/u/0/mobile/my-drive?usp=drive_link&sort=13&direction=a&pli=1)
+1. Get the file from this (https://drive.google.com/file/d/1q4UVz49_HykYb2NJ_6FJvMCNXjm5-MRP/view?usp=drive_link) (pre-patched)
 2. Plug the device into the PC, then reboot to Download mode by hold POWER + VOL-, then VOL- + VOL+ + USB plug in
 3. On the PC, open Odin -> Select the TWRP file in the AP slot -> Go to Options, uncheck the Auto reboot option, then go back to start flashing
 
