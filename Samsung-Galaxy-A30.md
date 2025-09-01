@@ -30,4 +30,6 @@
 + Android 16
 -Works: Same as 2 upper ones
 
-+Not working or untested: VoLTE*, MTP/PTP
++Not working or untested: VoLTE*, MTP/PTP, GMS*
+
+*Some apps will not able to log in with a Google Account
