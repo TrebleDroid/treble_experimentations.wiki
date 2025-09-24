@@ -28,7 +28,7 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 ### Android 13
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
-| Camera                    | Works                                                     |
+| Camera                    | Works (but auxiliary cameras aren't exposed so apps can't use them)********                                                     |
 | Speaker / Mic             | Works                                                     |
 | Bluetooth                 | Works (and BT Audio works too)*                            |
 | Wi-Fi                     | Works (and Hotspot works too)                             |
@@ -60,6 +60,8 @@ The bootloader of this device has a bug where it refuses to load modified **boot
 
 *******-Screen Mirroring (Cast) feature can be enabled on AOSP-based GSIs by setting the prop `persist.debug.wfd.enable=1` in the `build.prop` file, but since Wi-Fi Direct doesn't work, this will only enable Cast but it will not make it work.
 
+********-Auxiliary cameras are hidden to the Android's Camera HAL by default on non-stock firmware, this is the default behavior of stock vendor, You need to set property `vendor.gsi.test` to `0` to force the vendor to expose them.
+
 Tested By: **InsertX2k** - On **SM-A207F/DS(EGY)**, Build Number - **A207FXXS5CWF1**
 
 GSI Tested: [Pixel Experience Plus 2025-06-22 Android 13](https://github.com/ChonDoit/treble_peplus_patches/releases/download/v20250621/PE-Plus_A13-RO-arm64-bgN-slim_20250621.img.xz) (arm64 A/B, Slim, No SuperUser, and with Gapps installed)
@@ -69,7 +71,7 @@ GSI Tested: [Pixel Experience Plus 2025-06-22 Android 13](https://github.com/Cho
 **Note**: Android 14 QPR2 and QPR3 GSIs don't boot. This is probably caused by the same issue preventing Android 15 from booting (more info below)
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
-| Camera                    | Works                                                     |
+| Camera                    | Works (but auxiliary cameras aren't exposed so apps can't use them)****                                                     |
 | Speaker / Mic             | Works                                                     |
 | Bluetooth                 | Works (and BT Audio works too)                            |
 | WiFi                      | Works                                                     |
@@ -90,6 +92,8 @@ GSI Tested: [Pixel Experience Plus 2025-06-22 Android 13](https://github.com/Cho
 
 ***-Can be fixed using the Magisk module and the solution shown in Android 13 info.
 
+****-Auxiliary cameras are hidden to the Android's Camera HAL by default on non-stock firmware, this is the default behavior of stock vendor, You need to set property `vendor.gsi.test` to `0` to force the vendor to expose them.
+
 **Pretty much all notes of Android 13 apply to Android 14 too.**
 
 GSI tested: [android_14.0.0_r27 ci-20240226 TrebleDroid](https://github.com/TrebleDroid/treble_experimentations/releases/download/ci-20240226/system-td-arm64-ab-vndklite-vanilla.img.xz)
@@ -106,7 +110,7 @@ To boot Android 15 GSIs you need a modified kernel with a fix & permissive SELin
 | Bluetooth / BT Tethering  | Turns on, but didn't test it yet                                                             |
 | USB Tethering             | Yes                                                                                          |
 | GPS                       | Yes                                                                                          |
-| Camera / Flashlight       | Yes, but ultrawide & depth cameras aren't exposed so apps can't detect them                  |
+| Camera / Flashlight       | Yes, but ultrawide & depth cameras aren't exposed so apps can't detect them**                  |
 | Speaker / Mic             | Yes                                                                                          |
 | Headphones                | Yes                                                                                          |
 | Fingerprint               | No                                                                                           |
@@ -116,7 +120,7 @@ To boot Android 15 GSIs you need a modified kernel with a fix & permissive SELin
 
 GSI tested: [android_15.0.0_r9 ci-20250117](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250117) on an A207M/DS with permissive SELinux
 
-*-This bug can be fixed using the Magisk module and steps shown in Android 13 info.
+*,**-These bugs can be fixed using the Magisk module and steps shown in Android 13 info.
 
 **Note:** r26 builds don't boot due to an issue.
 
@@ -132,7 +136,7 @@ To boot Android 16 GSIs you need a kernel with permissive SELinux, like [this on
 | Bluetooth / BT Tethering  | Tried a BT speaker & BT Tethering. Both seem to work fine                                    |
 | USB Tethering             | Yes                                                                                          |
 | GPS                       | Yes                                                                                          |
-| Camera / Flashlight       | Yes, but ultrawide & depth cameras aren't exposed so apps can't detect them                  |
+| Camera / Flashlight       | Yes, but ultrawide & depth cameras aren't exposed so apps can't detect them**                  |
 | Speaker / Mic             | Yes                                                                                          |
 | Headphones                | Yes                                                                                          |
 | Fingerprint               | No                                                                                           |
@@ -140,7 +144,7 @@ To boot Android 16 GSIs you need a kernel with permissive SELinux, like [this on
 | ADB / MTP / PTP / MIDI    | ADB works. MTP and other modes don't.                                                        |
 | Offline Charging          | Yes
 
-*-This issue can be fixed using the Magisk module and steps shown in Android 13 info.
+*,**-These issues can be fixed using the Magisk module and steps shown in Android 13 info.
 
 GSI tested: [android_16.0.0_r1 ci-20250617](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250617) (`system-td-arm64-vanilla.img.xz`) on an A207M/DS with permissive SELinux 
 
