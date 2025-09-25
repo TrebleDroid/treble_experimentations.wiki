@@ -1,18 +1,19 @@
 # Tecno Camon 20 Pro
-###### also known as TECNO CK7n
+###### also known as TECNO Camon 20 Pro 4G and TECNO CK7n
 
-Works fine as expected, however, there are some flaws when using custom ROMs:
+Most GSI ROMs work fine as expected.:
 - Project Elixir does not boot successfully when B slot is only flashed
 - SIM networks are unable to get coverage on some GSI builds (LineageOS)
 
-Tested with crDroid, EvoX, LineageOS, and Project Elixir (Android 13 & 14)
+Tested with crDroid (A13), Evolution X (A13/A14), LineageOS (A14), and Project Elixir (A13)
 
 ## Steps to install
 
 * Enable OEM unlock in Developer options then unlock the bootloader
-* Reboot into fastboot mode:
+    * *If your TECNO ID has been recently created, you may have to wait for 2 weeks.*
+* Reboot into bootloader mode:
     ```
-    $ adb reboot fastboot
+    $ adb reboot bootloader
     ```
 * Re-flash the stock `vbmeta.img` with verification disabled:
     ```
@@ -22,7 +23,11 @@ Tested with crDroid, EvoX, LineageOS, and Project Elixir (Android 13 & 14)
     ```
     $ fastboot --set-active=a
     ```
-* Delete logical partitions used by the stock ROM to free some space:
+* Reboot into fastboot mode:
+    ```
+    $ fastboot reboot fastboot
+    ```
+* Delete logical partitions used by the stock ROM to free space:
     ```
     $ fastboot delete-logical-partition product_a
     $ fastboot delete-logical-partition system_ext_a
@@ -42,9 +47,9 @@ Tested with crDroid, EvoX, LineageOS, and Project Elixir (Android 13 & 14)
 | Speaker / Mic             | Working                                                   |
 | Bluetooth                 | Working                                                   |
 | WiFi                      | Working                                                   |
-| SIM / Mobile Data / Voice | Partially Working                                         |
+| SIM / Mobile Data / Voice | Working (needs configuration during setup)                |
 | VoLTE                     | Working                                                   |
-| Fingerprint               | Not Working                                               |
+| Fingerprint               | Not working                                               |
 | NFC                       | Working                                                   |
 | Fast Charging             | Working                                                   |
 | Offline Charging          | Working                                                   |
@@ -55,4 +60,4 @@ Tested with crDroid, EvoX, LineageOS, and Project Elixir (Android 13 & 14)
 Go to Settings -> Phh Treble Settings -> Misc -> Install IMS APK for MediaTek S Vendor
 then reboot
 
-Tested By: [spir0th](https://github.com/spir0th) - TECNO Camon 20 Pro (CK7n-GL), CK7n-H894ABC-T-GL-240218V2320 - Last edited on 03/23/24 - Template created by @zguithues and @hackintosh5
+Tested By: [borfei](https://github.com/borfei) - TECNO Camon 20 Pro (CK7n-GL), CK7n-H894ABC-T-GL-240218V2320 - Last edited on 09/25/25 - Template created by @zguithues and @hackintosh5
