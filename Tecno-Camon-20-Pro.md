@@ -1,9 +1,11 @@
 # Tecno Camon 20 Pro
 ###### also known as TECNO Camon 20 Pro 4G and TECNO CK7n
 
-Most GSI ROMs work fine as expected.:
+Most GSI ROMs work fine as expected.
+
+There are certain ROMs that have issues with this device:
 - Project Elixir does not boot successfully when B slot is only flashed
-- SIM networks are unable to get coverage on some GSI builds (LineageOS)
+- Some LineageOS builds are unable to get coverage from SIM networks
 
 Tested with crDroid (A13), Evolution X (A13/A14), LineageOS (A14), and Project Elixir (A13)
 
