@@ -1,18 +1,14 @@
 # Tecno Camon 20 Pro
 ###### also known as TECNO Camon 20 Pro 4G and TECNO CK7n
 
-Most GSI ROMs work fine as expected.
-
-There are certain ROMs that have issues with this device:
-- Project Elixir does not boot successfully when B slot is only flashed
-- Some LineageOS builds are unable to get coverage from SIM networks
+Most GSIs work fine as expected.
 
 Tested with crDroid (A13), Evolution X (A13/A14), LineageOS (A14), and Project Elixir (A13)
 
 ## Steps to install
 
 * Enable OEM unlock in Developer options then unlock the bootloader
-    * *If your TECNO ID has been recently created, you may have to wait for 2 weeks.*
+    * *If your TECNO ID has been recently created, you may have to wait for a week to enable OEM unlock.*
 * Reboot into bootloader mode:
     ```
     $ adb reboot bootloader
@@ -49,8 +45,9 @@ Tested with crDroid (A13), Evolution X (A13/A14), LineageOS (A14), and Project E
 | Speaker / Mic             | Working                                                   |
 | Bluetooth                 | Working                                                   |
 | WiFi                      | Working                                                   |
-| SIM / Mobile Data / Voice | Working (needs configuration during setup)                |
-| VoLTE                     | Working                                                   |
+| SIM / Mobile Data / Voice | Working                                                   |
+| VoLTE                     | Working (requires extra setup; read tweaks for this)      |
+| Face Unlock               | Partially working                                         |
 | Fingerprint               | Not working                                               |
 | NFC                       | Working                                                   |
 | Fast Charging             | Working                                                   |
@@ -58,8 +55,21 @@ Tested with crDroid (A13), Evolution X (A13/A14), LineageOS (A14), and Project E
 ---
 
 ## Tweaks
-### Enable VoLTE
-Go to Settings -> Phh Treble Settings -> Misc -> Install IMS APK for MediaTek S Vendor
-then reboot
+### Enable VoLTE support
+Using VoLTE actually requires extra steps to be fully enabled:
+- Head over to **Phh Treble Settings**
+- Look for IMS-related options (they can be either inside the `Misc` or `IMS features` sections)
+- Once found, tap the `Install IMS APK for MediaTek R+ Vendor` option, install it as a normal user would
+- After installing the IMS APK, tap `Create IMS APN` and `Request IMS network` options
 
-Tested By: [borfei](https://github.com/borfei) - TECNO Camon 20 Pro (CK7n-GL), CK7n-H894ABC-T-GL-240218V2320 - Last edited on 09/25/25 - Template created by @zguithues and @hackintosh5
+That's it! Perform a system reboot then VoLTE would work.
+
+*If VoLTE still does not work, the last resort is to enable the last option, `Force the presence
+of 4G Calling setting`.*
+
+### GSI overlays
+Install this Magisk module to correct System UI configuration, power profile, and etc.
+
+- [overlays-gsi.zip](https://drive.google.com/file/d/151-vod883qPPJou1YLD_eCaTdBc7NmTg)
+
+Tested By: [borfei](https://github.com/borfei) - TECNO Camon 20 Pro (CK7n-GL), CK7n-H894ABC-T-GL-240218V2320 - Last edited on 10/3/25 - Template created by @zguithues and @hackintosh5
