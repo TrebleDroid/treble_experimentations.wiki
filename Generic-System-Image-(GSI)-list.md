@@ -7,6 +7,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|28 Sept|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/tag/2025-10-09)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64 - Binder|Oct 2025|
 |28 Sept|DerpFest|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-09-28)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64 -Binder|Sept 2025|
 |17 Sept|QPR2 Google GSI (Beta)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP41.250822.010-14082742-2bc164da.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP41.250822.010-14082742-ec7ed93f.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Sept 2025|
 |03 Sept|QPR1 Google GSI|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP3A.250905.014-13873947-346aad89.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP3A.250905.014-13873947-f9b599ff.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Sept 2025|
@@ -19,7 +20,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |29 Sept|VoltageOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases/tag/20250929)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Sept 2025|
-|28 Sept|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/tag/2025-08-11)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64 - Binder|Sept 2025|
 |06 Sept|LeanOS|chrisaw|[Download](https://github.com/LeOS-LeanOS/treble_leanos/releases/) / [Mirror](https://build.chrisaw.io/)|[GitHub](https://github.com/LeOS-LeanOS/treble_leanos)|ARM64 - Binder|Jun 2025|
 |02 Sept|Evolution X (Archived)|Doze-off / Tilt / Joaodoximi|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-09-02)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64 - Binder|Aug 2025|
 |10 Aug|CherishOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/CherishOS_gsi/releases/tag/2025-08-10)|[GitHub](https://github.com/Doze-off/CherishOS_gsi)|ARM64|Aug 2025|
