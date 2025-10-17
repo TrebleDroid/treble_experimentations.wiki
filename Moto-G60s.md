@@ -98,4 +98,5 @@ see full fastbootd getvar log for partitions and sizes
 
 1. pick the proper market region and latest version at the [lolinet mirror](https://mirrors-obs-1.lolinet.com/firmware/lenomola/2021/lisbon/official/). For the retail-europe region it is `XT2133-2_LISBON_RETEU_12_S3RLS32.114-25-13_subsidy-DEFAULT_regulatory-DEFAULT_CFC.xml.zip`
 2. unpack the zip, generate a flashing script with [motorola_flash_xml](https://gitlab.com/ThomasHastings/motorola_flash_xml) or [motoflash2sh](https://github.com/dlenski/motoflash2sh) from the servicefile.xml or use this [gist](https://gist.github.com/tcecyk/8e139391544079243f1384304956f59d)
-3. once the device successfully booted, return to the bootloader and run `fastboot oem lock`
+3. enter `fastboot` mode (the earliest bootloader mode - not `fastbootd`) and run the flashing script
+4. after the flash and once the device successfully booted, return to the bootloader and run `fastboot oem lock`
