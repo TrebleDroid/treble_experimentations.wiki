@@ -21,7 +21,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |28 Oct|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-10-28)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Oct 2025|
-|27 Oct|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.10.27)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Oct 2025|
+|27 Oct|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.10.27-lineage23.0)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Oct 2025|
 |27 Oct|VoltageOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases/tag/2025-10-27)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Oct 2025|
 |13 Oct|AlphaDroid (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Alphadroid_gsi/releases/tag/2025-10-13)|[GitHub](https://github.com/Doze-off/Alphadroid_gsi)|ARM64|Aug 2025|
 |30 Sept|RisingOS-Revived|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/rising_treble/releases/tag/2025-09-30)|[GitHub](https://github.com/Doze-off/rising_treble)|ARM64|Sept 2025|
