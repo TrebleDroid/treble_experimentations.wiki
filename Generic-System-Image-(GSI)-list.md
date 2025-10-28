@@ -7,11 +7,12 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|26 Oct|Infinity X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2025-10-26)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|Oct 2025|
 |20 Oct|QPR2 Google GSI (Beta)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP41.250916.010-14281857-e7d19388.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP41.250916.010-14281857-bd45699b.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Oct 2025|
 |15 Oct|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/tag/2025-10-15)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|Oct 2025|
 |12 Oct|DerpFest|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-10-12)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Oct 2025|
+|04 Oct|BreezeOS|Cotton Cloud Mods|[Telegram](https://t.me/CottonCloudMods) / [Download](https://t.me/CottonCloudFiles/3/21)|[GitHub]()|ARM64|Oct 2025|
 |03 Sept|QPR1 Google GSI|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP3A.250905.014-13873947-346aad89.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP3A.250905.014-13873947-f9b599ff.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Sept 2025|
-|12 Oct|Infinity X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2025-10-12)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|Oct 2025|
 |10 Aug|WitAqua|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2025-08-10)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Aug 2025|
 |17 Jun|AOSP|TrebleDroid Builders|[Download](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250617)|[GitHub](https://github.com/TrebleDroid)|ARM64 - Binder|Jun 2025|
 |03 Jun|Google GSI (Initial)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP2A.250605.031.A3-13578795-38e52cb0.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP2A.250605.031.A3-13578795-82277143.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jun 2025|
@@ -19,15 +20,16 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|28 Oct|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-10-28)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Oct 2025|
+|27 Oct|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.10.27)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Oct 2025|
+|27 Oct|VoltageOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases/tag/2025-10-27)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Oct 2025|
 |13 Oct|AlphaDroid (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Alphadroid_gsi/releases/tag/2025-10-13)|[GitHub](https://github.com/Doze-off/Alphadroid_gsi)|ARM64|Aug 2025|
 |30 Sept|RisingOS-Revived|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/rising_treble/releases/tag/2025-09-30)|[GitHub](https://github.com/Doze-off/rising_treble)|ARM64|Sept 2025|
-|29 Sept|VoltageOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases/tag/20250929)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Sept 2025|
 |06 Sept|LeanOS|chrisaw|[Download](https://github.com/LeOS-LeanOS/treble_leanos/releases/tag/16.0.0_r2-202509052330) / [Mirror](https://build.chrisaw.io/)|[GitHub](https://github.com/LeOS-LeanOS/treble_leanos)|ARM64 - Binder|Jun 2025|
 |02 Sept|Evolution X (End of Life)|Doze-off / Tilt / Joaodoximi|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-09-02)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|Aug 2025|
 |10 Aug|CherishOS (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/CherishOS_gsi/releases/tag/2025-08-10)|[GitHub](https://github.com/Doze-off/CherishOS_gsi)|ARM64|Aug 2025|
 |06 Aug|PixelOS|mytja|[Download](https://github.com/mytja/treble_pixelos/releases/tag/20250806)|[Github](https://github.com/mytja/treble_pixelos)|ARM64|Aug 2025|
 |02 Aug|crDroid (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/crdroid_gsi_treble)|ARM64 - Binder|Aug 2025|
-|30 Jul|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-07-30)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Jul 2025|
 |28 Jul|Clover (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Clover_treble/releases/tag/2025-07-28)|[GitHub](https://github.com/Doze-off/Clover_treble)|ARM64|Jul 2025|
 |27 Jul|YAAP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/YAAP_treble/releases/tag/2025-07-27)|[GitHub](https://github.com/Doze-off/YAAP_treble)|ARM64|Jul 2025|
 |19 Jul|MistOS (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/MistOS_treble/releases/tag/2025-07-19)|[GitHub](https://github.com/Doze-off/MistOS_treble)|ARM64|Jul 2025|
