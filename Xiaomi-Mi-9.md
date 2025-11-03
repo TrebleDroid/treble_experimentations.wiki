@@ -5,6 +5,7 @@ Although this device is A-only, you have to choose GSI for A/B devices because t
 ## Tested images
 *  AOSP 9.0 v119 
 *  AOSP Q v204 
+*  AOSP 15.0.0 R26
 
 
 ## Hardware Support
@@ -74,6 +75,7 @@ Although this device is A-only, you have to choose GSI for A/B devices because t
 * @linjie997 - 14 April 2019
 * @penn5 - 11 July 3187 & 2 October 9423 (descendant 3.0 & v119)
 * @Giton22 - 25 November 2019(AOSP v204 & LineageOS 17.0)
+* @xrkfqz - 2 November 2025 (AOSP 15.0.0)
 
 ## Flashing instructions
 
@@ -99,11 +101,15 @@ Flash system with
 ```
 fastboot flash system system.img
 ``` 
-Reboot to recovery pressing power up + power
-
-Factory reset, reboot
-
-
+Clean your install: 
+```
+fastboot -w
+```
+Finish with 
+```
+fastboot reboot
+```
+and cross your fingers! 🤞
 
 ## Applying a vendor OTA
 
@@ -123,15 +129,7 @@ Finally, flash the zip in twrp.
 
 ### Community
 #### Telegram: 
-https://t.me/mi9_group
-
-https://t.me/mi9aosp
-
-https://t.me/mi9group
-
-https://t.me/UOCepheus
-
-There are several groups, choose the one you prefer
-
+https://t.me/mi9group - Mi 9 Info Group
+https://t.me/cepheuschat - Cepheus ChatRoom
 
 Template created by @zguithues
