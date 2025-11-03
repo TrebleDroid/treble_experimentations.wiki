@@ -83,7 +83,7 @@ No need for magisk, nor no-verity, no-forceencrypt, etc... \
 
 You simply need to flash vbmeta then system. \
 
-Download vbmeta from https://github.com/TadiT7/xiaomi_cepheus_dump/raw/cepheus-user-9-PKQ1.181121.001-9.3.1-release-keys/firmware-update/vbmeta.img \
+Get vbmeta file from stock ROM \
 
 Download latest adb and fastboot drivers from [https://developer.android.com](https://developer.android.com/studio/releases/platform-tools) 
 
