@@ -74,3 +74,4 @@ If you are rooted with Magisk, you can flash [this hotfix module](https://t.me/p
 * Masterofobzene - camellian @ LineageOS-22.0-20241225-VANILLA-EXT4-GSI.7z (MisterZtr build) - NO INTERNET (wifi nor data)
 * Masterofobzene - camellian @ aosp-arm64-ab-vanilla-15.0-20241108.img.xz (Ponces build) - NO INTERNET (wifi nor data)
 * Masterofobzene - camellian @ system-td-arm64-ab-vanilla.img.xz (TrebleDroid Builders build) - NO INTERNET (wifi nor data)
+* chocoblocko9 - camellian @ Infinity-X-3.4_GSI_treble_arm64-ab_GAPPS-Official-20251105.img.xz (Doze-off build) - Sleep and wake is inconsistent, screen may not turn on when woken but seems to be mitigated completely by using AOD
