@@ -7,7 +7,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|04 Nov|MurasakiOS|AndroDumb|[Telegram](https://t.me/androdumbstuff) / [Download](https://t.me/GSILabFiles/36)|Closed|ARM64|Oct 2025|
 |02 Nov|BreezeOS|Cotton Cloud Mods|[Telegram](https://t.me/CottonCloudMods) / [Download](https://t.me/CottonCloudFiles/3/1196)|Closed|ARM64|Oct 2025|
 |01 Nov|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/tag/2025-11-01)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|Nov 2025|
 |31 Oct|DerpFest|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-10-31)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Oct 2025|
@@ -21,6 +20,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|04 Nov|MurasakiOS|AndroDumb|[Telegram](https://t.me/androdumbstuff) / [Download](https://t.me/GSILabFiles/36)|Closed|ARM64|Oct 2025|
 |29 Oct|LineageOS|Doze-off|[Download](https://github.com/Doze-off/lineage_treble/releases/tag/2025-10-29)|[GitHub](https://github.com/Doze-off/lineage_treble)|ARM64|Oct 2025|
 |28 Oct|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-10-28)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Oct 2025|
 |27 Oct|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.10.27-lineage23.0)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Oct 2025|
