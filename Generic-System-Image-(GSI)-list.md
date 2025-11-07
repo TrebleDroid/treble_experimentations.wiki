@@ -20,7 +20,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|? Nov|EuclidOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](#)|[GitHub](https://github.com/Doze-off/EuclidOS_gsi)|ARM64|N/A|
+|07 Nov|EuclidOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://t.me/ac_gsi/307)|[GitHub](https://github.com/Doze-off/EuclidOS_gsi)|ARM64|?|
 |06 Nov|AviumUI|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/AviumUI_gsi/releases/tag/2025-11-06)|[GitHub](https://github.com/Doze-off/AviumUI_gsi)|ARM64|Oct 2025|
 |04 Nov|MurasakiOS|AndroDumb|[Telegram](https://t.me/androdumbstuff) / [Download](https://t.me/GSILabFiles/36)|Closed|ARM64|Oct 2025|
 |29 Oct|LineageOS|Doze-off|[Download](https://github.com/Doze-off/lineage_treble/releases/tag/2025-10-29)|[GitHub](https://github.com/Doze-off/lineage_treble)|ARM64|Oct 2025|
