@@ -7,7 +7,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|05 Nov|Infinity X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2025-11-05)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|Oct 2025|
+|08 Nov|Infinity X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2025-11-08)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|Oct 2025|
 |02 Nov|BreezeOS|Cotton Cloud Mods|[Telegram](https://t.me/CottonCloudMods) / [Download](https://t.me/CottonCloudFiles/3/1196)|Closed|ARM64|Oct 2025|
 |01 Nov|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/tag/2025-11-01)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|Nov 2025|
 |31 Oct|DerpFest|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-10-31)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Oct 2025|
