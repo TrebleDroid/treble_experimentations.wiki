@@ -7,19 +7,20 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|10 Nov|BreezeOS|Cotton Cloud Mods|[Telegram](https://t.me/CottonCloudMods) / [Download](https://t.me/CottonCloudFiles/1613)|Closed|ARM64|Oct 2025|
+|09 Nov|WitAqua|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2025-11-09)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Nov 2025|
 |08 Nov|Infinity X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2025-11-08)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|Oct 2025|
-|02 Nov|BreezeOS|Cotton Cloud Mods|[Telegram](https://t.me/CottonCloudMods) / [Download](https://t.me/CottonCloudFiles/3/1196)|Closed|ARM64|Oct 2025|
 |01 Nov|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/tag/2025-11-01)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|Nov 2025|
 |31 Oct|DerpFest|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-10-31)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Oct 2025|
 |29 Oct|QPR2 Google GSI (Beta)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP41.250916.012.A1-14330953-45857949.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP41.250916.012.A1-14330953-171efa95.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Oct 2025|
 |03 Sept|QPR1 Google GSI|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP3A.250905.014-13873947-346aad89.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP3A.250905.014-13873947-f9b599ff.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Sept 2025|
-|10 Aug|WitAqua|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2025-08-10)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Aug 2025|
 |17 Jun|AOSP|TrebleDroid Builders|[Download](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250617)|[GitHub](https://github.com/TrebleDroid)|ARM64 - Binder|Jun 2025|
 |03 Jun|Google GSI (Initial)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP2A.250605.031.A3-13578795-38e52cb0.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP2A.250605.031.A3-13578795-82277143.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jun 2025|
 
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|10 Nov|Evolution X|*Anonymous*|[Download](https://t.me/GSILabFiles/57)|Closed|ARM64|? 2025|
 |08 Nov|SuperiorOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/SuperiorOS_treble/releases/tag/2025-11-08)|[GitHub](https://github.com/Doze-off/SuperiorOS_treble)|ARM64|Oct 2025|
 |07 Nov|EuclidOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://t.me/ac_gsi/307)|[GitHub](https://github.com/Doze-off/EuclidOS_gsi)|ARM64|?|
 |06 Nov|AviumUI|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/AviumUI_gsi/releases/tag/2025-11-06)|[GitHub](https://github.com/Doze-off/AviumUI_gsi)|ARM64|Oct 2025|
