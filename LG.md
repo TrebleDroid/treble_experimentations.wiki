@@ -5,6 +5,7 @@
 |[[LG G8S ThinQ]]|betalm|✓|A/B|arm64|
 |[[LG G8X ThinQ]]|mh2lm|✓|A/B|arm64|
 |[[LG K7]]|n/a||A|arm|
+|[[LG K61]]|n/a||A/B|arm64|
 |[[LG Stylo 7]]|n/a|✓|A/B|arm64|
 |[[LG V30]]|joan|✓|A|arm64|
 |[[LG V40 ThinQ]]|judypn|✓|A/B|arm64|
