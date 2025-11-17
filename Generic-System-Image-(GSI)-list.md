@@ -7,9 +7,9 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|16 Nov|BreezeOS|Cotton Cloud Mods|[Telegram](https://t.me/CottonCloudMods) / [Download](https://t.me/CottonCloudFiles/3/1613)|Closed|ARM64|Oct 2025|
 |10 Nov|QPR2 Google GSI (Beta)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP41.250916.015.A1-14394230-5778dd46.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP41.250916.015.A1-14394230-0d387c27.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Oct 2025|
 |10 Nov|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/tag/2025-11-10)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|Nov 2025|
-|10 Nov|BreezeOS|Cotton Cloud Mods|[Telegram](https://t.me/CottonCloudMods) / [Download](https://t.me/CottonCloudFiles/1613)|Closed|ARM64|Oct 2025|
 |09 Nov|DerpFest|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-11-09)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Nov 2025|
 |09 Nov|WitAqua|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2025-11-09)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Nov 2025|
 |08 Nov|Infinity X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2025-11-08)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|Oct 2025|
