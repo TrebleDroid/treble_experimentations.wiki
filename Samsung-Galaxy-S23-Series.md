@@ -53,9 +53,9 @@ Settings -> Phh Treble Settings -> Misc -> Force FPS
 | WiFi                             | Working                                                                                                      |
 | SIM / Mobile Data / Voice        | Depends on GSI                                                                                               |
 | VoLTE / VoNR                     | Not Working                                                                                                  |
-| Fingerprint                      | Not Working                                                                                                  |
+| Fingerprint                      | Depends on GSI                                                                                                  |
 | NFC                              | Working                                                                                                      |
-| Offline Charging                 | Not tested                                                                                                   |
+| Offline Charging                 | Working                                                                                                   |
 | 5G                               | Working                                                                                     |
 | 120Hz Refresh Rate               | Working                                                                                                      |
 | USB-C headphones and sound cards | Working with mitigations (Settings -> Phh Treble Settings -> Samsung features -> Use alternate audio policy) |
