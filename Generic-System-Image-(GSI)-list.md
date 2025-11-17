@@ -10,6 +10,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |16 Nov|BreezeOS|Cotton Cloud Mods|[Telegram](https://t.me/CottonCloudMods) / [Download](https://t.me/CottonCloudFiles/3/1613)|Closed|ARM64|Oct 2025|
 |10 Nov|QPR2 Google GSI (Beta)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP41.250916.015.A1-14394230-5778dd46.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP41.250916.015.A1-14394230-0d387c27.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Oct 2025|
 |10 Nov|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/tag/2025-11-10)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|Nov 2025|
+|04 Nov|MurasakiOS|AndroDumb|[Telegram](https://t.me/androdumbstuff) / [Download](https://t.me/GSILabFiles/36)|Closed|ARM64|Oct 2025|
 |09 Nov|DerpFest|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-11-09)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Nov 2025|
 |09 Nov|WitAqua|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2025-11-09)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Nov 2025|
 |08 Nov|Infinity X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2025-11-08)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|Oct 2025|
@@ -24,7 +25,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |08 Nov|SuperiorOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/SuperiorOS_treble/releases/tag/2025-11-08)|[GitHub](https://github.com/Doze-off/SuperiorOS_treble)|ARM64|Oct 2025|
 |07 Nov|EuclidOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://t.me/ac_gsi/307)|[GitHub](https://github.com/Doze-off/EuclidOS_gsi)|ARM64|?|
 |06 Nov|AviumUI|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/AviumUI_gsi/releases/tag/2025-11-06)|[GitHub](https://github.com/Doze-off/AviumUI_gsi)|ARM64|Oct 2025|
-|04 Nov|MurasakiOS|AndroDumb|[Telegram](https://t.me/androdumbstuff) / [Download](https://t.me/GSILabFiles/36)|Closed|ARM64|Oct 2025|
 |29 Oct|LineageOS|Doze-off|[Download](https://github.com/Doze-off/lineage_treble/releases/tag/2025-10-29)|[GitHub](https://github.com/Doze-off/lineage_treble)|ARM64|Oct 2025|
 |28 Oct|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-10-28)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Oct 2025|
 |27 Oct|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.10.27-lineage23.0)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Oct 2025|
