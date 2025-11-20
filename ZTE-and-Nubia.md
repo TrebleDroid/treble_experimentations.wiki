@@ -14,6 +14,7 @@
 |[[ZTE Blade V9 Vita]]|p840f03|✓|A|arm64|
 |[[ZTE Blade V10]]|p671f20|✓|A/B|arm64|
 |[[ZTE Blade V20]]|p671f60|✓|A/B|arm64|
+|[[ZTE ChangXing 60]]|p720s20|✓|A/B|arm64|
 |[[ZTE Nubia Mini 5G]]|tp1803|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic]]|nx609j|✓|A|arm64|
 |[[ZTE Nubia Red Magic 3 / 3S]]|nx629j|✓|A/B|arm64|
