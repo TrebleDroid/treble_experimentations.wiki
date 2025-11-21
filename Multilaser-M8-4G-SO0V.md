@@ -1,0 +1,77 @@
+# 📱 Multilaser M8 4G - ML_SO0V_M8_4G
+<!-- e.g. Google Pixel 6a - bluejay -->
+
+Quick Summary...
+
+## Treble Info
+
+| Property                   | Value                    |
+|----------------------------|--------------------------|
+| VNDK version               | 31.0   |
+| Linker namespace isolation | VNDK is not in lite mode |
+| CPU architecture           | ARM64                    |
+| System-as-root             | Yes    |
+| Dynamic partitions         | Yes    |
+
+## Device Info
+
+| Component                  | Value                    |
+|----------------------------|--------------------------|
+| SoC                        | MediaTek Helio P22        |
+| RAM Memory                 | 2 GB                              |
+| Internal storage           | 32 GB                    |
+| Screen resolution          | 1280 x 800              |
+<!--
+Hardware status summary or important caveats:
+
+- X doesn't work, but everything else does...
+- Y might not boot if...
+- Z breaks Y, so...
+
+If someone maintains presets for your device, you can tell people how to apply those. https://github.com/TrebleDroid/treble_presets
+-->
+
+## 📃 Steps to install
+
+* Go to fastbootd on your tablet using your computer's Terminal/Command Prompt/PowerShell:
+- From tablet's system (with USB debugging enabled): `adb reboot fastboot`
+- From tablet's bootloader: `fastboot reboot fastboot`
+* If there isn't enough space in super partition, delete product partition according to your active slot (A or B):
+- Slot A active: `fastboot delete-logical-partition product_a`
+- Slot B active: `fastboot delete-logical-partition product_b`
+* Flash GSI system: `fastboot flash system system-arm64_ab-gapps.img`
+* Go to recovery mode: `fastboot reboot recovery`
+* On your tablet screen: Select "Advanced options" and click Power button
+* Select "Restore factory settings" to delete data and metadata and click Power button.
+* On your computer, reboot the tablet's system: `fastboot reboot`
+
+## ⚙️ Hardware support
+
+| Component                 | Status |      Comment                                              |
+|---------------------------|--------|-----------------------------------------------------------|
+| FM radio                  | ❌    | There's no preinstalled app |
+| Correct Battery capacity  | ❌    | Kernel profile is 2946 mAh while the correct profile is 4000 mAh |
+| MicroSD card              | ❔    |                                             Untested |
+| Headphone jack            | ❔    | Untested |
+| GNSS                      | ✅    |                                            I'm not so sure |
+| Camera                    | ✅    |                                          |
+| Speaker / Microphone      | ✅    |                                           |
+| SIM                       | ✅    |                                             |
+| Mobile data               | ✅    |                                                |
+| VoLTE                     | ✅    |                                          Adjusting on TrebleDroid Settings is needed|
+| Bluetooth                 | ✅    |                                     |
+| Wi-Fi 5GHz                | ✅    |                                           |
+
+Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), Firmware Version @ 2025-10-20
+
+## ⚙️ Working GSIs
+
+| Maintainer      | System version |
+|---------------------------|------------------|
+| Doze-off                  | LineageOS 23.0 with GAPPS             |
+| Andy Yan                  | LineageOS 21.0 pre-QPR2 TD with GAPPS |
+| Andy Yan                  | LineageOS 21.0 with GAPPS |
+
+## ℹ️ Additional Notes
+
+- Expect a lot of lags and softwares shutdowns due to low SoC processing capacity and low RAM memory.
