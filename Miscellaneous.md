@@ -90,6 +90,7 @@
 |[[Micromax In 1]]|E6746|✓|A/B|arm64|
 |[[Microsoft Surface Duo]]|epsilon|✓|A/B|arm64|
 |[[Microsoft Surface Duo 2]]|zeta|✓|A/B|arm64|
+|[[Multilaser M8 4G SO0V]]|ML_SO0V_M8_4G|✓|A/B|arm64|
 |[[myPhone Hammer Energy 2 ECO]]|Energy_2_2022|✓|A/B|arm64|
 |[[NIO Phone]]|N2301|✓|A/B|arm64|
 |[[QRD750 and QRD765]]|lito|✓|A/B|arm64|
