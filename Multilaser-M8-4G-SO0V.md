@@ -69,6 +69,7 @@ Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0  (Andy Yan) and 23.0 (
 | Maintainer      | System version |
 |---------------------------|------------------|
 | Doze-off                  | LineageOS 23.0 with GAPPS             |
+| TrebleDroid Builders      | Android 15 (vanilla, no GAPPS) |
 | Andy Yan                  | LineageOS 21.0 pre-QPR2 TD with GAPPS |
 | Andy Yan                  | LineageOS 21.0 with GAPPS |
 
