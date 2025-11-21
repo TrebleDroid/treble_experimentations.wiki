@@ -81,4 +81,4 @@ LineageOS 23.0 (Doze-off) lockscreen
 ![1000060910](https://github.com/user-attachments/assets/0d7b474c-79ef-42ac-974e-20cee763ff1a)
 
 Device information on Settings screenshot
-<img width="800" height="1280" alt="1000060911" src="https://github.com/user-attachments/assets/93bea973-5d4d-4358-adcd-84f0a854257b" />
+<img alt="1000060911" src="https://github.com/user-attachments/assets/93bea973-5d4d-4358-adcd-84f0a854257b" />
