@@ -62,7 +62,7 @@ If someone maintains presets for your device, you can tell people how to apply t
 | Bluetooth                 | ✅    |                                     |
 | Wi-Fi 5GHz                | ✅    |                                           |
 
-Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), Firmware Version @ 2025-10-20
+Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0 and 23.0 @ 2025-10-20
 
 ## ⚙️ Working GSIs
 
