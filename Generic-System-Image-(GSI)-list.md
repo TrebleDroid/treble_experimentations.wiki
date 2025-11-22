@@ -21,6 +21,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|22 Nov|Clover|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download GMS](https://gofile.io/d/jNfmQc) / [Download No GMS](https://gofile.io/d/ptEhyV)|[GitHub](https://github.com/Doze-off/Clover_treble)|ARM64|Sept 2025|
 |10 Nov|Evolution X|*Anonymous*|[Download](https://t.me/GSILabFiles/57)|Closed|ARM64|? 2025|
 |08 Nov|SuperiorOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/SuperiorOS_treble/releases/tag/2025-11-08)|[GitHub](https://github.com/Doze-off/SuperiorOS_treble)|ARM64|Oct 2025|
 |07 Nov|EuclidOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://t.me/ac_gsi/307)|[GitHub](https://github.com/Doze-off/EuclidOS_gsi)|ARM64|?|
@@ -36,7 +37,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |10 Aug|CherishOS (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/CherishOS_gsi/releases/tag/2025-08-10)|[GitHub](https://github.com/Doze-off/CherishOS_gsi)|ARM64|Aug 2025|
 |06 Aug|PixelOS|mytja|[Download](https://github.com/mytja/treble_pixelos/releases/tag/20250806)|[Github](https://github.com/mytja/treble_pixelos)|ARM64|Aug 2025|
 |02 Aug|crDroid (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/crdroid_gsi_treble)|ARM64 - Binder|Aug 2025|
-|28 Jul|Clover (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Clover_treble/releases/tag/2025-07-28)|[GitHub](https://github.com/Doze-off/Clover_treble)|ARM64|Jul 2025|
 |27 Jul|YAAP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/YAAP_treble/releases/tag/2025-07-27)|[GitHub](https://github.com/Doze-off/YAAP_treble)|ARM64|Jul 2025|
 |19 Jul|MistOS (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/MistOS_treble/releases/tag/2025-07-19)|[GitHub](https://github.com/Doze-off/MistOS_treble)|ARM64|Jul 2025|
 |26 Jun|AOSP|ponces|[Telegram](https://t.me/phhtreble) / [Download](https://github.com/ponces/treble_aosp/releases/tag/v2025.06.25)|[GitHub](https://github.com/ponces/treble_aosp)|ARM64|Jun 2025|
