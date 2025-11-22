@@ -33,7 +33,7 @@
 * Go to recovery mode: `fastboot reboot recovery`
 * On your tablet screen: Select "Advanced options" and click Power button
 * Select "Restore factory settings" to delete data and metadata and click Power button.
-* On your computer, reboot the tablet's system: `fastboot reboot`
+* Reboot to the tablet's system: selecting "Advanced Options" and then "Restart to operating system".
 
 ## ⚙️ Hardware support
 
