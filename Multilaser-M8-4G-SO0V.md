@@ -43,7 +43,8 @@ Quick Summary...
 |---------------------------------|--------|-----------------------------------------------------------|
 | FM radio                        | ❌    | There's no preinstalled app |
 | Correct Battery capacity        | ❌    | Kernel profile is 2946 mAh while the correct profile is 4000 mAh |
-| MicroSD card                    | ❔    |                                             Untested |
+| RCS chats                       | ❌    | Google Messages says: "Not supported, your device does not meet security requirements" |
+| MicroSD card                    | ❔    | Untested |
 | Headphone jack                  | ❔    | Untested |
 | Sensors                         | ❔ | Untested |
 | Regular speaker                 | ✅    |         |
