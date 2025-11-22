@@ -1,8 +1,6 @@
 # 📱 Multilaser M8 4G - ML_SO0V_M8_4G
 <!-- e.g. Google Pixel 6a - bluejay -->
 
-Quick Summary...
-
 ## Treble Info
 
 | Property                   | Value                    |
