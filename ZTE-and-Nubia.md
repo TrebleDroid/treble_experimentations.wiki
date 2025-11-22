@@ -9,6 +9,7 @@
 |[[ZTE Blade A530]]|p639t10|✓|A|arm64|
 |[[ZTE Blade A7 (2020)]]|p662f02|✓|A/B|arm32_binder64|
 |[[ZTE Blade A73 5G]]|p720s16|✓|A/B|arm64|
+|[[ZTE Blade A75 5G and Nubia Focus 5G]]|N/A|✓|A/B|arm64|
 |[[ZTE Blade L8]]|p731f20|✓|A/B|arm32_binder64|
 |[[ZTE Blade V9]]|p450f10|✓|A|arm64|
 |[[ZTE Blade V9 Vita]]|p840f03|✓|A|arm64|
