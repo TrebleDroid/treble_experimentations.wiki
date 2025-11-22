@@ -21,15 +21,7 @@ Quick Summary...
 | RAM Memory                 | 2 GB                              |
 | Internal storage           | 32 GB                    |
 | Screen resolution          | 1280 x 800              |
-<!--
-Hardware status summary or important caveats:
-
-- X doesn't work, but everything else does...
-- Y might not boot if...
-- Z breaks Y, so...
-
-If someone maintains presets for your device, you can tell people how to apply those. https://github.com/TrebleDroid/treble_presets
--->
+| Screen size                | 108 mm x 172 mm           |
 
 ## 📃 Steps to install
 
@@ -47,20 +39,23 @@ If someone maintains presets for your device, you can tell people how to apply t
 
 ## ⚙️ Hardware support
 
-| Component                 | Status |      Comment                                              |
-|---------------------------|--------|-----------------------------------------------------------|
-| FM radio                  | ❌    | There's no preinstalled app |
-| Correct Battery capacity  | ❌    | Kernel profile is 2946 mAh while the correct profile is 4000 mAh |
-| MicroSD card              | ❔    |                                             Untested |
-| Headphone jack            | ❔    | Untested |
-| GNSS                      | ✅    |                                            I'm not so sure |
-| Camera                    | ✅    |                                          |
-| Speaker / Microphone      | ✅    |                                           |
-| SIM                       | ✅    |                                             |
-| Mobile data               | ✅    |                                                |
-| VoLTE                     | ✅    |                                          Adjusting on TrebleDroid Settings is needed|
-| Bluetooth                 | ✅    |                                     |
-| Wi-Fi 5GHz                | ✅    |                                           |
+| Component                       | Status |      Comment |
+|---------------------------------|--------|-----------------------------------------------------------|
+| FM radio                        | ❌    | There's no preinstalled app |
+| Correct Battery capacity        | ❌    | Kernel profile is 2946 mAh while the correct profile is 4000 mAh |
+| MicroSD card                    | ❔    |                                             Untested |
+| Headphone jack                  | ❔    | Untested |
+| Sensors                         | ❔ | Untested |
+| Regular speaker                 | ✅    |         |
+| Phone speaker                   | ✅    | Enable "Disable Voice Call in route" on Treble Settings to make calls work properly |
+| VoLTE                           | ✅    | Installing IMS APK for MediaTek on Treble Settings is necessary |
+| GNSS                            | ✅    | I'm not so sure |
+| Camera                          | ✅    |         |
+| Microphone                      | ✅    |         |
+| Single SIM                      | ✅    |         |
+| Mobile data                     | ✅    |         |
+| Bluetooth                       | ✅    |         |
+| Wi-Fi 2.4GHz, 5GHz and WPA3/SAE | ✅    |         |
 
 Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0  (Andy Yan) and 23.0 (Doze-off) @ 2025-10-20
 
@@ -76,10 +71,19 @@ Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0  (Andy Yan) and 23.0 (
 ## ℹ️ Additional Notes
 
 - Expect a lot of lags and softwares shutdowns due to low SoC processing capacity and low RAM memory.
-
+- To make VoLTE work, install IMS APK for MediaTek on Treble Settings.
+- Enable "Disable Voice Call in route" on Treble Settings to make calls work properly.
 
 LineageOS 23.0 (Doze-off) lockscreen
 ![1000060910](https://github.com/user-attachments/assets/0d7b474c-79ef-42ac-974e-20cee763ff1a)
 
-Device information on Settings screenshot
+## 📷 Screenshots
+
+#### Device information on Settings screenshot
 <img alt="1000060911" src="https://github.com/user-attachments/assets/93bea973-5d4d-4358-adcd-84f0a854257b" />
+
+#### SMS/MMS testing
+<img alt="1000061055" src="https://github.com/user-attachments/assets/38eddcf4-2968-4897-a1e4-431d35e0ef37" />
+
+
+![1000061053](https://github.com/user-attachments/assets/202c2aa9-134c-47b7-9613-e66cfd934037)
