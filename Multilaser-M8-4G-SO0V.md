@@ -47,8 +47,9 @@
 | Sensors                         | ❔ | Untested |
 | Regular speaker                 | ✅    |         |
 | Phone speaker                   | ✅    | Enable "Disable Voice Call in route" on Treble Settings to make calls work properly |
-| VoLTE                           | ✅    | Installing IMS APK for MediaTek on Treble Settings is necessary |
+| VoLTE                           | ✅    | To make VoLTE work, install IMS APK for MediaTek on Treble Settings, enable "Request IMS network", enable "Force the presence of 4G Calling setting" and restart your device. |
 | GNSS                            | ✅    | I'm not so sure |
+| SMS and MMS                     | ✅    |         |
 | Camera                          | ✅    |         |
 | Microphone                      | ✅    |         |
 | Single SIM                      | ✅    |         |
@@ -70,7 +71,7 @@ Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0  (Andy Yan) and 23.0 (
 ## ℹ️ Additional Notes
 
 - Expect a lot of lags and softwares shutdowns due to low SoC processing capacity and low RAM memory.
-- To make VoLTE work, install IMS APK for MediaTek on Treble Settings.
+- To make VoLTE work, install IMS APK for MediaTek on Treble Settings, enable "Request IMS network", enable "Force the presence of 4G Calling setting" and restart your device.
 - Enable "Disable Voice Call in route" on Treble Settings to make calls work properly.
 
 ## 📷 Screenshots
@@ -82,6 +83,5 @@ Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0  (Andy Yan) and 23.0 (
 
 #### SMS/MMS testing
 <img alt="1000061055" src="https://github.com/user-attachments/assets/38eddcf4-2968-4897-a1e4-431d35e0ef37" />
-
 
 ![1000061053](https://github.com/user-attachments/assets/202c2aa9-134c-47b7-9613-e66cfd934037)
