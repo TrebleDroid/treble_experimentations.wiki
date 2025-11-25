@@ -23,28 +23,45 @@
 
 ## 📃 Steps to install
 
-* Go to fastbootd on your tablet using your computer's Terminal/Command Prompt/PowerShell:
-- From tablet's system (with USB debugging enabled): `adb reboot fastboot`
-- From tablet's bootloader: `fastboot reboot fastboot`
-* If there isn't enough space in super partition, delete product partition according to your active slot (A or B):
-- Slot A active: `fastboot delete-logical-partition product_a`
-- Slot B active: `fastboot delete-logical-partition product_b`
-* Flash GSI system: `fastboot flash system system-arm64_ab-gapps.img`
-* Go to recovery mode: `fastboot reboot recovery`
-* On your tablet screen: Select "Advanced options" and click Power button
-* Select "Restore factory settings" to delete data and metadata and click Power button.
-* Reboot to the tablet's system: selecting "Advanced Options" and then "Restart to operating system".
+1. Your tablet's bootloader must be unlocked.
+2. Go to fastbootd on your tablet using your computer's Terminal/Command Prompt/PowerShell:
+
+2.1. From tablet's system (with USB debugging enabled): `adb reboot fastboot`
+
+2.2. From tablet's bootloader: `fastboot reboot fastboot`
+
+<img max-width="80%" alt="Multilaser M8 4G SO0V fastbootd" src="https://github.com/user-attachments/assets/28bafde6-41f3-4dc8-b530-4a1d24f5a8c0" />
+
+3. If there isn't enough space in super partition, delete product logical partition according to your active slot (A or B):
+
+3.1. Slot A active: `fastboot delete-logical-partition product_a`
+
+3.2. Slot B active: `fastboot delete-logical-partition product_b`
+
+4. Flash GSI system: `fastboot flash system system-arm64_ab-gapps.img`
+5. Go to recovery mode: `fastboot reboot recovery`
+
+<img max-width="80%" alt="Multilaser M8 4G SO0V recovery mode" src="https://github.com/user-attachments/assets/d5b3900b-10dc-425d-928e-79071e8f83ce" />
+
+6. On your tablet screen: Select "Advanced options" and click Power button
+
+<img max-width="80%" alt="Multilaser M8 4G SO0V advanced options on recovery mode" src="https://github.com/user-attachments/assets/e38c9b62-57eb-4da3-92a2-80280c76bd47" />
+
+7. Select "Restore factory settings" to delete data and metadata and click Power button. Messages of wiping data and metadata will appear at the bottom of the screen.
+8. Reboot to the tablet's system: selecting "Advanced Options" and then "Restart to operating system".
+
+<img max-width="80%" alt="Flashing GSI using ADB on Windows" src="https://github.com/user-attachments/assets/0486cd3c-53ea-42c4-92fe-96391ef3fe98" />
 
 ## ⚙️ Hardware support
 
 | Component                       | Status |      Comment |
 |---------------------------------|--------|-----------------------------------------------------------|
-| FM radio                        | ❌    | There's no preinstalled app |
 | Correct Battery capacity        | ❌    | Kernel profile is 2946 mAh while the correct profile is 4000 mAh |
 | RCS chats                       | ❌    | Google Messages says: "Not supported, your device does not meet security requirements" |
+| FM radio                        | ❔    | There's no preinstalled app |
 | MicroSD card                    | ❔    | Untested |
-| Headphone jack                  | ❔    | Untested |
 | Sensors                         | ❔ | Untested |
+| Headphone jack                  | ✅   | The headphones play simultaneously with the tablet's speaker |
 | Regular speaker                 | ✅    |         |
 | Phone speaker                   | ✅    | Enable "Disable Voice Call in route" on Treble Settings to make calls work properly |
 | VoLTE                           | ✅    | To make VoLTE work, install IMS APK for MediaTek on Treble Settings, enable "Request IMS network", enable "Force the presence of 4G Calling setting" and restart your device. |
@@ -61,27 +78,30 @@ Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0  (Andy Yan) and 23.0 (
 
 ## ⚙️ Working GSIs
 
-| Maintainer      | System version |
-|---------------------------|------------------|
-| Doze-off                  | LineageOS 23.0 with GAPPS             |
-| TrebleDroid Builders      | Android 15 (vanilla, no GAPPS) |
-| Andy Yan                  | LineageOS 21.0 pre-QPR2 TD with GAPPS |
-| Andy Yan                  | LineageOS 21.0 TD with GAPPS |
+| Maintainer           | System version |
+|----------------------|------------------|
+| Andy Yan             | [LineageOS 20.0 TD (TrebleDroid) with GApps](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/) |
+| Andy Yan             | [LineageOS 21.0 pre-QPR2 TD (TrebleDroid) with GApps](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-pre-qpr2-td/) |
+| Andy Yan             | [LineageOS 21.0 TD (TrebleDroid) with GApps](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-td/) |
+| TrebleDroid Builders | [Android 15 (vanilla, no GApps)](https://github.com/TrebleDroid/treble_experimentations) |
+| Doze-off             | [LineageOS 23.0 with GApps](https://github.com/Doze-off/lineage_treble) |
 
 ## ℹ️ Additional Notes
 
 - Expect a lot of lags and softwares shutdowns due to low SoC processing capacity and low RAM memory.
 - To make VoLTE work, install IMS APK for MediaTek on Treble Settings, enable "Request IMS network", enable "Force the presence of 4G Calling setting" and restart your device.
 - Enable "Disable Voice Call in route" on Treble Settings to make calls work properly.
+- The headphones play simultaneously with the tablet's speaker. 
 
 ## 📷 Screenshots
 #### LineageOS 23.0 (Doze-off) lockscreen
-![1000060910](https://github.com/user-attachments/assets/0d7b474c-79ef-42ac-974e-20cee763ff1a)
+<img max-height="80%" alt="LineageOS 23.0 GSI (Doze-off) running on a Multilaser tablet" src="https://github.com/user-attachments/assets/0d7b474c-79ef-42ac-974e-20cee763ff1a" />
 
 #### Device information on Settings screenshot
-<img alt="1000060911" src="https://github.com/user-attachments/assets/93bea973-5d4d-4358-adcd-84f0a854257b" />
+<img max-height="80%" alt="Using LineageOS 23.0 on a Multilaser tablet: Settings > About device > Android version" src="https://github.com/user-attachments/assets/b541e6aa-8221-4120-abc8-ac96f7676651" />
 
 #### SMS/MMS testing
-<img alt="1000061055" src="https://github.com/user-attachments/assets/38eddcf4-2968-4897-a1e4-431d35e0ef37" />
 
-![1000061053](https://github.com/user-attachments/assets/202c2aa9-134c-47b7-9613-e66cfd934037)
+| Sending SMS and MMS on a GSI | Normal phone receiving my messages |
+| ------- | ------- |
+| ![Sending SMS and MMS on a GSI](https://github.com/user-attachments/assets/38eddcf4-2968-4897-a1e4-431d35e0ef37) | ![Normal phone receiving my messages](https://github.com/user-attachments/assets/202c2aa9-134c-47b7-9613-e66cfd934037) |
