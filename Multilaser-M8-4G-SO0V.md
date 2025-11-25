@@ -30,7 +30,7 @@
 
 2.2. From tablet's bootloader: `fastboot reboot fastboot`
 
-<img max-width="80%" alt="Multilaser M8 4G SO0V fastbootd" src="https://github.com/user-attachments/assets/28bafde6-41f3-4dc8-b530-4a1d24f5a8c0" />
+<img max-width="80%" alt="Multilaser M8 4G SO0V fastbootd" src="https://github.com/user-attachments/assets/46deafb8-1154-40fe-9433-a01cb0d66b35" />
 
 3. If there isn't enough space in super partition, delete product logical partition according to your active slot (A or B):
 
@@ -41,11 +41,11 @@
 4. Flash GSI system: `fastboot flash system system-arm64_ab-gapps.img`
 5. Go to recovery mode: `fastboot reboot recovery`
 
-<img max-width="80%" alt="Multilaser M8 4G SO0V recovery mode" src="https://github.com/user-attachments/assets/d5b3900b-10dc-425d-928e-79071e8f83ce" />
+<img max-width="80%" alt="Multilaser M8 4G SO0V recovery mode" src="https://github.com/user-attachments/assets/b47e3675-7872-42c7-a0b0-f7d493614da1" />
 
 6. On your tablet screen: Select "Advanced options" and click Power button
 
-<img max-width="80%" alt="Multilaser M8 4G SO0V advanced options on recovery mode" src="https://github.com/user-attachments/assets/e38c9b62-57eb-4da3-92a2-80280c76bd47" />
+<img max-width="80%" alt="Multilaser M8 4G SO0V advanced options on recovery mode" src="https://github.com/user-attachments/assets/74640294-7765-477b-9b14-282748a02dd8" />
 
 7. Select "Restore factory settings" to delete data and metadata and click Power button. Messages of wiping data and metadata will appear at the bottom of the screen.
 8. Reboot to the tablet's system: selecting "Advanced Options" and then "Restart to operating system".
@@ -74,7 +74,7 @@
 | Bluetooth                       | ✅    |         |
 | Wi-Fi 2.4GHz, 5GHz and WPA3/SAE | ✅    |         |
 
-Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0  (Andy Yan) and 23.0 (Doze-off) @ 2025-10-20
+Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0  (Andy Yan) and 23.0 (Doze-off) @ 2025-10-25
 
 ## ⚙️ Working GSIs
 
@@ -95,7 +95,7 @@ Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0  (Andy Yan) and 23.0 (
 
 ## 📷 Screenshots
 #### LineageOS 23.0 (Doze-off) lockscreen
-<img max-height="80%" alt="LineageOS 23.0 GSI (Doze-off) running on a Multilaser tablet" src="https://github.com/user-attachments/assets/0d7b474c-79ef-42ac-974e-20cee763ff1a" />
+<img alt="LineageOS 23.0 GSI (Doze-off) running on a Multilaser tablet" src="https://github.com/user-attachments/assets/4ad60d8c-e1f5-4953-942e-452fce93aa0f" />
 
 #### Device information on Settings screenshot
 <img max-height="80%" alt="Using LineageOS 23.0 on a Multilaser tablet: Settings > About device > Android version" src="https://github.com/user-attachments/assets/b541e6aa-8221-4120-abc8-ac96f7676651" />
@@ -104,4 +104,4 @@ Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0  (Andy Yan) and 23.0 (
 
 | Sending SMS and MMS on a GSI | Normal phone receiving my messages |
 | ------- | ------- |
-| ![Sending SMS and MMS on a GSI](https://github.com/user-attachments/assets/38eddcf4-2968-4897-a1e4-431d35e0ef37) | ![Normal phone receiving my messages](https://github.com/user-attachments/assets/202c2aa9-134c-47b7-9613-e66cfd934037) |
+| ![Sending SMS and MMS on a GSI](https://github.com/user-attachments/assets/38eddcf4-2968-4897-a1e4-431d35e0ef37) | ![Normal phone receiving my messages](https://github.com/user-attachments/assets/9a1bec39-a731-4ec0-b6aa-8c5d4f3f7dcb) |
