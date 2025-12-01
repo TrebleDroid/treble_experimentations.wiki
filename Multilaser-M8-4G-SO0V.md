@@ -50,31 +50,32 @@
 7. Select "Restore factory settings" to delete data and metadata and click Power button. Messages of wiping data and metadata will appear at the bottom of the screen.
 8. Reboot to the tablet's system: selecting "Advanced Options" and then "Restart to operating system".
 
-<img max-width="80%" alt="Flashing GSI using ADB on Windows" src="https://github.com/user-attachments/assets/0486cd3c-53ea-42c4-92fe-96391ef3fe98" />
+<img max-width="80%" alt="Flashing GSI using fastboot on Windows 10" src="https://github.com/user-attachments/assets/0486cd3c-53ea-42c4-92fe-96391ef3fe98" />
+<img max-width="80%" alt="Flashing GSI using fastboot on Linux Mint XFCE" src="https://github.com/user-attachments/assets/95be4996-adb2-441e-a4c3-62a04356a4e1" />
 
 ## ⚙️ Hardware support
 
-| Component                       | Status |      Comment |
-|---------------------------------|--------|-----------------------------------------------------------|
-| Correct Battery capacity        | ❌    | Kernel profile is 2946 mAh while the correct profile is 4000 mAh |
-| RCS chats                       | ❌    | Google Messages says: "Not supported, your device does not meet security requirements" |
-| FM radio                        | ❔    | There's no preinstalled app |
-| MicroSD card                    | ❔    | Untested |
-| Sensors                         | ❔ | Untested |
-| Headphone jack                  | ✅   | The headphones play simultaneously with the tablet's speaker |
-| Regular speaker                 | ✅    |         |
-| Phone speaker                   | ✅    | Enable "Disable Voice Call in route" on Treble Settings to make calls work properly |
-| VoLTE                           | ✅    | To make VoLTE work, install IMS APK for MediaTek on Treble Settings, enable "Request IMS network", enable "Force the presence of 4G Calling setting" and restart your device. |
-| GNSS                            | ✅    | I'm not so sure |
-| SMS and MMS                     | ✅    |         |
-| Camera                          | ✅    |         |
-| Microphone                      | ✅    |         |
-| Single SIM                      | ✅    |         |
-| Mobile data                     | ✅    |         |
-| Bluetooth                       | ✅    |         |
-| Wi-Fi 2.4GHz, 5GHz and WPA3/SAE | ✅    |         |
+| Component                           | Status |      Comment |
+|-------------------------------------|--------|-----------------------------------------------------------|
+| Correct Battery capacity            | ❌    | Kernel profile is 2946 mAh while the correct profile is 4000 mAh |
+| RCS chats                           | ❌    | Google Messages says: "Not supported, your device does not meet security requirements" |
+| FM radio                            | ❔    | There's no preinstalled app |
+| MicroSD card                        | ❔    | Untested |
+| Headphone jack                      | ✅   | ⚠️The headphones play simultaneously with the tablet's speaker |
+| Regular speaker                     | ✅    |         |
+| Phone speaker                       | ✅    | Enable "Disable Voice Call in route" on Treble Settings to make calls work properly |
+| VoLTE                               | ✅    | To make VoLTE work, install IMS APK for MediaTek on Treble Settings, enable "Request IMS network", enable "Force the presence of 4G Calling setting" and restart your device. |
+| Accelerometer and Proximity sensors | ✅ | For me, they work like the same as stock OS |
+| GNSS                                | ✅    |         |
+| SMS and MMS                         | ✅    |         |
+| Camera                              | ✅    |         |
+| Microphone                          | ✅    |         |
+| Single SIM                          | ✅    |         |
+| Mobile data                         | ✅    |         |
+| Bluetooth                           | ✅    |         |
+| Wi-Fi 2.4GHz, 5GHz and WPA3/SAE     | ✅    |         |
 
-Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0  (Andy Yan) and 23.0 (Doze-off) @ 2025-10-25
+Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 20.0 (Andy Yan), 21.0 (Andy Yan) and 23.0 (Doze-off) @ 2025-11-30
 
 ## ⚙️ Working GSIs
 
@@ -91,7 +92,7 @@ Tested By: ruanv0 - ML_SO0V_M8_4G(Brazil), LineageOS 21.0  (Andy Yan) and 23.0 (
 - Expect a lot of lags and softwares shutdowns due to low SoC processing capacity and low RAM memory.
 - To make VoLTE work, install IMS APK for MediaTek on Treble Settings, enable "Request IMS network", enable "Force the presence of 4G Calling setting" and restart your device.
 - Enable "Disable Voice Call in route" on Treble Settings to make calls work properly.
-- The headphones play simultaneously with the tablet's speaker. 
+- The headphones play simultaneously with the tablet's speaker.
 
 ## 📷 Screenshots
 #### LineageOS 23.0 (Doze-off) lockscreen
