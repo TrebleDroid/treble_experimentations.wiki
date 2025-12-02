@@ -88,7 +88,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |Updated|Version|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |01 Dec|13|Pixel Experience Plus|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_peplus_patches/releases/latest)|[GitHub](https://github.com/ChonDoit/treble_peplus_patches)|ARM64|Nov 2025|
-|28 Nov|MurasakiOS [EOL]|AndroDumb|[Telegram](https://t.me/androdumbstuff) / [Download](https://t.me/GSILabFiles/64?single)|Closed|ARM64|?|
+|29 Nov|MurasakiOS [EOL]|AndroDumb|[Telegram](https://t.me/androdumbstuff) / [Download](https://t.me/GSILabFiles/64?single)|Closed|ARM64|?|
 |01 Oct|14|iodéOS|iodé.tech|[Download release](https://gitlab.iode.tech/ota/release/-/tree/master/gsi) / [Download beta](https://gitlab.iode.tech/ota/betas)|[GitLab](https://gitlab.iode.tech/os/public/manifests/android)|ARM64|Sep 2025|
 |19 Aug|14|LineageOS Light|AndyYan|[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-pre-qpr2-light/)|[Github](https://github.com/AndyCGYan/lineage_build_unified)|ARM64 - Binder|Aug 2025|
 |18 Aug|14|LineageOS TD-based|AndyYan|[XDA](https://xdaforums.com/t/gsi-14-lineageos-21-trebledroid-based.4654132/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-pre-qpr2-td/)|[Github](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-21-td)|ARM64 - Binder|Aug 2025|
