@@ -21,6 +21,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|08 Dec|Clover|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_clover_patches/releases/tag/v20251207)|[GitHub](https://github.com/ChonDoit/treble_clover_patches)|ARM64|Dec 2025|
 |23 Nov|SunDroid|Dtyaa|[Download](https://drive.google.com/file/d/1TyDXFXWlwP2zCDGKglQK8zWYy75YugSy/view?usp=sharing)|Closed|ARM64 (EROFS Only)|? 2025|
 |22 Nov|Clover|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download GMS](https://gofile.io/d/jNfmQc) / [Download No GMS](https://gofile.io/d/ptEhyV)|[GitHub](https://github.com/Doze-off/Clover_treble)|ARM64|Sept 2025|
 |10 Nov|Evolution X|*Anonymous*|[Download](https://t.me/GSILabFiles/57)|Closed|ARM64|? 2025|
