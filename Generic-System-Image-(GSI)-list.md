@@ -88,6 +88,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Latest Android 12, 13, 14 GSIs
 |Updated|Version|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|08 Dec|14|OxygenAOSP |imphantomxd| [Download](https://github.com/imphantomxd/treble_aosp/releases/tag/v2025.12.08)|[Github](https://github.com/imphantomxd/treble_aosp)|ARM64|?|
 |02 Dec|14|MurasakiOS [EOL]|AndroDumb|[Telegram](https://t.me/androdumbstuff) / [Download](https://t.me/bendygsichat/1285?single)|ARM64|Closed|?|
 |01 Dec|13|Pixel Experience Plus|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_peplus_patches/releases/latest)|[GitHub](https://github.com/ChonDoit/treble_peplus_patches)|ARM64|Nov 2025|
 |29 Nov|13|MurasakiOS [EOL]|AndroDumb|[Telegram](https://t.me/androdumbstuff) / [Download](https://t.me/bendygsichat/1131?single)|ARM64|Closed|?|
