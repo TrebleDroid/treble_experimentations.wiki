@@ -28,7 +28,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |22 Nov|Clover|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download GMS](https://gofile.io/d/jNfmQc) / [Download No GMS](https://gofile.io/d/ptEhyV)|[GitHub](https://github.com/Doze-off/Clover_treble)|ARM64|Sept 2025|
 |10 Nov|Evolution X|*Anonymous*|[Download](https://t.me/GSILabFiles/57)|Closed|ARM64|? 2025|
 |08 Nov|SuperiorOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/SuperiorOS_treble/releases/tag/2025-11-08)|[GitHub](https://github.com/Doze-off/SuperiorOS_treble)|ARM64|Oct 2025|
-|07 Nov|EuclidOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://t.me/ac_gsi/307)|[GitHub](https://github.com/Doze-off/EuclidOS_gsi)|ARM64|?|
 |06 Nov|AviumUI|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/AviumUI_gsi/releases/tag/2025-11-06)|[GitHub](https://github.com/Doze-off/AviumUI_gsi)|ARM64|Oct 2025|
 |29 Oct|LineageOS|Doze-off|[Download](https://github.com/Doze-off/lineage_treble/releases/tag/2025-10-29)|[GitHub](https://github.com/Doze-off/lineage_treble)|ARM64|Oct 2025|
 |28 Oct|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-10-28)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Oct 2025|
