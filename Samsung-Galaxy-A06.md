@@ -72,4 +72,4 @@ Since SMS reception is unreliable on early A16 builds:
 ---
 
 # updates
-* Issue confirmed on both SM-A065F and SM-A065M variants
+* Issue confirmed on both SM-A065F and SM-A065M variants (call & messages)
