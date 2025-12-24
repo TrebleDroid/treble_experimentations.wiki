@@ -67,9 +67,9 @@ Since SMS reception is unreliable on early A16 builds:
 
 ## 👥 Contributors & Testers
 * **Device:** SM-A065M (Mediatek Helio G85)
-* **Status:** In One UI 8 because it updated automatically
+* **Status:** In LineageOS 22 gsi
 
 ---
 
 # updates
-* Issue confirmed on both SM-A065F and SM-A065M variants (call & messages)
+* Issue confirmed on both SM-A065F and SM-A065M variants (call & messages) A16
