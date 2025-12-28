@@ -15,7 +15,7 @@ First, let's give the device information (same result for everyone);
 - Partitions: `A/B` (only one partition)
 - Arch: `arm-32 (32-bit)`
 - GSI Variant: `system-arm32-binder64-ab` (A64)
-- DM-Verity: `of course`
+- DM-Verity: `true`
 
 ### Some important notes (please read):
 - There is no `vbmeta` partition on this device. DM-Verity and AVB related stuff is in `seccfg` (`bootloader`).
@@ -62,4 +62,3 @@ I will not talk about the installation with TWRP, I am currently interested in d
 - You tell us, let's think.
 - I will have answers to most of them, because I have tried almost all compatible GSI images on the list.
 - In case of DM-Verity problems, flash the `seccfg` image you have backed up.
-- Contact: @YZBruh
