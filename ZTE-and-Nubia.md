@@ -17,6 +17,7 @@
 |[[ZTE Blade V20]]|p671f60|✓|A/B|arm64|
 |[[ZTE ChangXing 60]]|p720s20|✓|A/B|arm64|
 |[[ZTE Nubia Mini 5G]]|tp1803|✓|A/B|arm64|
+|[[ZTE Nubia Neo 3 GT 5G and ZTE ChangXing 60 Ultra]]|?|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic]]|nx609j|✓|A|arm64|
 |[[ZTE Nubia Red Magic 3 / 3S]]|nx629j|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic 5G]]|nx659j|✓|A/B|arm64|
