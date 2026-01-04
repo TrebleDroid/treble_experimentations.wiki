@@ -50,7 +50,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|01 Jan|PhantomAOSP|imphantomxd|[Download](https://github.com/imphantomxd/PhantomGSI/releases/tag/v2026.01.01)|Closed|ARM64|Dec 2025|
 |07 Dec|MurasakiOS (End of Life)|AndroDumb|[Telegram](https://t.me/bendygsichat/1422)|Closed|ARM64|Jun 2025|
 |15 Jul|DerpFest (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-07-15)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Jul 2025|
 |12 Jul|Infinity X (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-07-12)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|Jul 2025|
@@ -94,7 +93,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |Updated|Version|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |28 Dec|13|Pixel Experience Plus|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_peplus_patches/releases/latest)|[GitHub](https://github.com/ChonDoit/treble_peplus_patches)|ARM64|Dec 2025|
-|23 Dec|14|PhantomUI|imphantomxd| [Download](https://github.com/imphantomxd/PhantomGSI/releases/tag/v2025.12.23)|Closed|ARM64|?|
 |08 Dec|14|OxygenAOSP |imphantomxd| [Download](https://github.com/imphantomxd/treble_aosp/releases/tag/v2025.12.08)|[Github](https://github.com/imphantomxd/treble_aosp)|ARM64|?|
 |02 Dec|14|MurasakiOS [EOL]|AndroDumb|[Telegram](https://t.me/androdumbstuff) / [Download](https://t.me/bendygsichat/1285?single)|Closed|ARM64|?|
 |29 Nov|13|MurasakiOS [EOL]|AndroDumb|[Telegram](https://t.me/androdumbstuff) / [Download](https://t.me/bendygsichat/1131?single)|Closed|ARM64|?|
