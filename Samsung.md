@@ -1,18 +1,18 @@
 |Device Name|Codename|Support from OEM|Image Type|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
-|[[Samsung Galaxy A01]]|a01q|✓|A/B|arm_binder64|
-|[[Samsung Galaxy A01 Core]]|a013|✓|A/B|arm_binder64|
-|[[Samsung Galaxy A04e]]|a042x|✓|A|arm64|
-|[[Samsung Galaxy A03]]|a03nnxx|✓|A/B|arm64|
-|[[Samsung Galaxy A05s]]|a05s|✓|A/B|arm64|
 |[[Samsung Galaxy A6 (2018)]]|a6lte|✓|A/B|arm_binder64|
 |[[Samsung Galaxy A6 Plus (2018)]]|a6plte|✓|A (A/B after updated to One UI 2.0)|arm_binder64|
 |[[Samsung Galaxy A7 (2018)]]|a7y18lte|✓|A (A/B after updated to One UI 2.0)|arm64|
 |[[Samsung Galaxy A8 (2018)]]|jackpotlte|✓|A (A/B)|arm64|
 |[[Samsung Galaxy A8 Plus (2018)]]|jackpot2lte|✓|A (A/B)|arm64|
 |[[Samsung Galaxy A9 (2018)]]|a9y18qlte|✓|A (A/B after updated to One UI 2.0)|arm64|
-|[[Samsung Galaxy A02s]]|a02s|✓|A/B|arm_binder64|
+|[[Samsung Galaxy A01]]|a01q|✓|A/B|arm_binder64|
+|[[Samsung Galaxy A01 Core]]|a013|✓|A/B|arm_binder64|
 |[[Samsung Galaxy A02]]|a02|✓|A/B|arm_binder64|
+|[[Samsung Galaxy A02s]]|a02s|✓|A/B|arm_binder64|
+|[[Samsung Galaxy A03]]|a03nnxx|✓|A/B|arm64|
+|[[Samsung Galaxy A04e]]|a042x|✓|A|arm64|
+|[[Samsung Galaxy A05s]]|a05s|✓|A/B|arm64|
 |[[Samsung Galaxy A06]]|a06|✓|A/B|arm64|
 |[[Samsung Galaxy A10]]|a10|✓|A/B|arm_binder64 (arm64)|
 |[[Samsung Galaxy A10s]]|a10s|✓|A/B|arm_binder64|
