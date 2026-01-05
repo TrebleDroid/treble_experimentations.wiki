@@ -1,4 +1,4 @@
-# Galaxy A01Core SM-A013G
+# Galaxy A01 Core (SM-A013G)
 
 ## Steps to install
 
