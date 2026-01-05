@@ -1,4 +1,4 @@
-# Samsung Galaxy M30lte (SM-M305F)
+# Samsung Galaxy M30 (SM-M305F)
 
 # Flashing guide using TWRP:
 ### Flashing guide using TWRP recovery.
