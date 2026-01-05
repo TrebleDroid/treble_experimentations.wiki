@@ -1,4 +1,4 @@
-# 📱 Galaxy A01 - a01q
+# 📱 Samsung Galaxy A01 - a01q
 - System-as-root | arm_binder64
 - Version tested: SM‐A015M/DS
 - Please read this page in its entirety before attempting any of the steps
