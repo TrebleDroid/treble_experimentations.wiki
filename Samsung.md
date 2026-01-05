@@ -1,15 +1,15 @@
 |Device Name|Codename|Support from OEM|Image Type|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
-|[[Samsung Galaxy A6 (2018)]]|a6lte|✓|A/B|arm_binder64|
-|[Samsung Galaxy A01](https://github.com/TrebleDroid/treble_experimentations/wiki/Galaxy-A01)|a01q|✓|A/B|arm_binder64|
-|[Samsung Galaxy A01Core](https://github.com/phhusson/treble_experimentations/wiki/Galaxy-A01Core-SM%E2%80%90A013G)|a013|✓|A/B|arm_binder64|
+|[[Samsung Galaxy A01]]|a01q|✓|A/B|arm_binder64|
+|[[Samsung Galaxy A01 Core]]|a013|✓|A/B|arm_binder64|
 |[[Samsung Galaxy A04e]]|a042x|✓|A|arm64|
 |[[Samsung Galaxy A03]]|a03nnxx|✓|A/B|arm64|
 |[[Samsung Galaxy A05s]]|a05s|✓|A/B|arm64|
+|[[Samsung Galaxy A6 (2018)]]|a6lte|✓|A/B|arm_binder64|
 |[[Samsung Galaxy A6 Plus (2018)]]|a6plte|✓|A (A/B after updated to One UI 2.0)|arm_binder64|
 |[[Samsung Galaxy A7 (2018)]]|a7y18lte|✓|A (A/B after updated to One UI 2.0)|arm64|
-|[[Samsung Galaxy A8 (Exynos)]]|jackpotlte|✓|A (A/B)|arm64|
-|[[Samsung Galaxy A8 Plus (Exynos)]]|jackpot2lte|✓|A (A/B)|arm64|
+|[[Samsung Galaxy A8 (2018)]]|jackpotlte|✓|A (A/B)|arm64|
+|[[Samsung Galaxy A8 Plus (2018)]]|jackpot2lte|✓|A (A/B)|arm64|
 |[[Samsung Galaxy A9 (2018)]]|a9y18qlte|✓|A (A/B after updated to One UI 2.0)|arm64|
 |[[Samsung Galaxy A02s]]|a02s|✓|A/B|arm_binder64|
 |[[Samsung Galaxy A02]]|a02|✓|A/B|arm_binder64|
@@ -51,8 +51,8 @@
 |[[Samsung Galaxy M11]]|m11q|✓|A/B|arm_binder64|
 |[[Samsung Galaxy M20]]|m20lte|✓|A|arm64|
 |[[Samsung Galaxy M21 (2020)]]|m21|✓|A/B|arm64|
+|[[Samsung Galaxy M30]]|m30lte|✓|A/B|arm64|
 |[[Samsung Galaxy M30s]]|m30s|✓|A/B|arm64|
-|[[Samsung Galaxy M30LTE (SM-M305F)]]|m30lte|✓|A/B|arm64|
 |[[Samsung Galaxy M31]]|m31|✓|A/B|arm64|
 |[[Samsung Galaxy M31s]]|m31s|✓|A/B|arm64|
 |[[Samsung Galaxy M51]]|m51lte|✓|A/B|arm64|
@@ -104,4 +104,4 @@
 |[[Samsung Galaxy Tab S7 Plus]]|gts7xl and gts7xlwifi|✓|A/B|arm64|
 |[[Samsung Galaxy Tab S8 5G]]|gts8|✓|A/B|arm64|
 |[[Samsung Galaxy Z Flip]]|bloom|✓|A/B|arm64|
-|[[Samsung Galaxy Z Fold 2]]|f2|✓|A/B|arm64|
+|[[Samsung Galaxy Z Fold2]]|f2|✓|A/B|arm64|
