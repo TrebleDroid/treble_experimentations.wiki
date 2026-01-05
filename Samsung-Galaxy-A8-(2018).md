@@ -1,4 +1,4 @@
-# Samsung Galaxy A8 2018 - SM-A530F/W
+# Samsung Galaxy A8 (2018) - SM-A530F/W
 (A-only) Oreo Vendor:
 https://forum.xda-developers.com/galaxy-a8-2018/samsung-galaxy-a8-2018-roms-kernels-recoveries--other-development/vendor-samsung-galaxy-a8-a8-2018-t3899455
  ## Hardware Support
