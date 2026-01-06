@@ -63,7 +63,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |23 Dec|crDroidOS 11.12|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|Dec 2025|
 |23 Oct|/e/ OS|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/3.2-a15-20251023-microG-gsi.img.xz/download) / [e Forum](https://community.e.foundation/t/unofficial-gsi-android-15/71674)|Closed|ARM64|Oct 2025|
-|10 Oct|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.10.10)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Oct 2025|
+|10 Oct|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.10.10)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Dic 2025|
 |17 Jul|VoltageOS (End of Life)|chrisaw|[Download](https://github.com/cawilliamson/treble_voltage/releases/tag/4.5-20250717.114637)|[GitHub](https://github.com/cawilliamson/treble_voltage)|ARM64 - Binder|Jun 2025|
 |22 Jun|Komodo (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Komodo_treble/releases/tag/2025-06-22)|[GitHub](https://github.com/Doze-off/Komodo_treble)|ARM64|Apr 2025|
 |06 Mar|GrapheneOS (End of Life)|Nullvalue|[XDA](https://xdaforums.com/t/gsi-android15-grapheneos-unofficial-prototype.4723181) / [Download](https://mega.nz/file/qWAXlQDZ#sqNQ0BGNfOTIiDbNVXyXt58y-L8BwSmPStPsBfGcg64)|[XDA-MEGA (In Parts)](https://xdaforums.com/t/gsi-android15-grapheneos-unofficial-prototype.4723181/)|ARM64|Feb 2025|
