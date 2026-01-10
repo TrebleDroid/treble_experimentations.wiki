@@ -7,8 +7,8 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|10 Jan|Infinity X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|Jan 2026|
 |08 Jan|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|Jan 2026|
-|04 Jan|Infinity X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2026-01-04)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|Dec 2025|
 |24 Dec|QPR3 Google GSI (Beta)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-CP11.251114.007-14621658-2e2acf2d.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-CP11.251114.007-14621658-df7d4e76.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Dec 2025|
 |02 Dec|QPR2 Google GSI|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP4A.251205.006-14401865-f8760221.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP4A.251205.006-14401865-2171cf0e.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Dec 2025|
 |23 Nov|BreezeUI|Cotton Cloud Mods|[Telegram](https://t.me/CottonCloudMods) / [Download](https://t.me/CottonCloudFiles/355/1919)|Closed|ARM64|? 2025|
@@ -22,6 +22,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|10 Jan|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Jan 2026|
 |09 Jan|LineageOS 23|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.01.09-lineage23.0)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Jan 2026|
 |07 Jan|AviumUI|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/AviumUI_gsi/releases/tag/2025-11-06)|[GitHub](https://github.com/Doze-off/AviumUI_gsi)|ARM64|? 202?|
 |21 Dec|LineageOS 23|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/16/)|Closed|ARM64|Dec 2025|
@@ -33,7 +34,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |10 Nov|Evolution X|*Anonymous*|[Download](https://t.me/GSILabFiles/57)|Closed|ARM64|? 2025|
 |08 Nov|SuperiorOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/SuperiorOS_treble/releases/tag/2025-11-08)|[GitHub](https://github.com/Doze-off/SuperiorOS_treble)|ARM64|Oct 2025|
 |29 Oct|LineageOS|Doze-off|[Download](https://github.com/Doze-off/lineage_treble/releases/tag/2025-10-29)|[GitHub](https://github.com/Doze-off/lineage_treble)|ARM64|Oct 2025|
-|28 Oct|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2025-10-28)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Oct 2025|
 |27 Oct|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2025.10.27-lineage23.0)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Oct 2025|
 |27 Oct|VoltageOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases/tag/2025-10-27)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Oct 2025|
 |13 Oct|AlphaDroid (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Alphadroid_gsi/releases/tag/2025-10-13)|[GitHub](https://github.com/Doze-off/Alphadroid_gsi)|ARM64|Aug 2025|
