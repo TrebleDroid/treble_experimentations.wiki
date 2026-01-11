@@ -22,6 +22,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|10 Jan|eOS|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|ARM64|Jan 2026|
 |10 Jan|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Jan 2026|
 |09 Jan|LineageOS 23|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.01.09-lineage23.0)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Jan 2026|
 |07 Jan|AviumUI|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/AviumUI_gsi/releases/tag/2025-11-06)|[GitHub](https://github.com/Doze-off/AviumUI_gsi)|ARM64|? 202?|
