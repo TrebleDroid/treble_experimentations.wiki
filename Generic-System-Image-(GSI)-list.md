@@ -6,7 +6,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
-|10 Jan|eOS|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|ARM64|Jan 2026|
 |10 Jan|Infinity X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|Jan 2026|
 |08 Jan|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|Jan 2026|
 |24 Dec|QPR3 Google GSI (Beta)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-CP11.251114.007-14621658-2e2acf2d.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-CP11.251114.007-14621658-df7d4e76.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Dec 2025|
