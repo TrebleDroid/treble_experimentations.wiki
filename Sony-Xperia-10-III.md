@@ -1,5 +1,12 @@
+I recently tried following these instructions to flash this GSI on a Xperia 10 V `pdx235` device running SalifishOS. Unfortunately, after completing ste8, the device refused to boot. I then reflashed the stock Sony ROM, using 
+- `Xperifirm` from XDA  https://xdaforums.com/t/tool-xperifirm-xperia-firmware-downloader-v5-8-1.2834142/ to find and download the software;
+- `newflasher` from XDA  https://xdaforums.com/t/tool-newflasher-xperia-command-line-flasher.3619426/ to flash the software.
+
+I booted the stock ROM, and went through first-time setup, before flashing the GSI
+
+These are the steps to install GSI on a device running stock, with locked bootloader:
 1. Unlocked bootloader 
-2. Opposite to Sailfish OS here we need latest blobs.Im on Build 62.2.A.0.533.Simply update with EMMA to latest available version.If you dont update ,be prepared for not properly working or not working at all- notification LED,adaptive brightness,fingerprint etc.
+2. Opposite to Sailfish OS here we need latest blobs.I'm on Build 62.2.A.0.533.Simply update with EMMA to latest available version.If you dont update ,be prepared for not properly working or not working at all- notification LED,adaptive brightness,fingerprint etc.
 3. platform-tools installed on your computer: down load them from [here](https://developer.android.com/tools/releases/platform-tools#downloads). And if you are using windows, you need this driver https://developer.sony.com/file/download/xperia-10-iii-driver.
 4. To flash the `vbmeta` and GSI images, the device needs to be in `fastbootd` ***not*** in normal `fastboot` mode. To enter `fastbootd`
   1. boot to recovery - Hold `Vol-` _ `Power' until the device vibrates ;
