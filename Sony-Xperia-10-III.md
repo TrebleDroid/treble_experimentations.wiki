@@ -1,9 +1,3 @@
-I recently tried following these instructions to flash this GSI on a Xperia 10 V `pdx235` device running SalifishOS. Unfortunately, after completing ste8, the device refused to boot. I then reflashed the stock Sony ROM, using 
-- `Xperifirm` from XDA  https://xdaforums.com/t/tool-xperifirm-xperia-firmware-downloader-v5-8-1.2834142/ to find and download the software;
-- `newflasher` from XDA  https://xdaforums.com/t/tool-newflasher-xperia-command-line-flasher.3619426/ to flash the software.
-
-I booted the stock ROM, and went through first-time setup, before flashing the GSI
-
 These are the steps to install GSI on a device running stock, with locked bootloader:
 1. Unlocked bootloader 
 2. Opposite to Sailfish OS here we need latest blobs.I'm on Build 62.2.A.0.533.Simply update with EMMA to latest available version.If you dont update ,be prepared for not properly working or not working at all- notification LED,adaptive brightness,fingerprint etc.
@@ -22,5 +16,15 @@ These are the steps to install GSI on a device running stock, with locked bootlo
     - Using Recovery on the device: choose `Wipe data/factory reset`, then `Reboot system now`.
 9. When new version of your favorite GSI is available and you want to update,simply make "dirty" flash on top of the old one without erasing userdata. **fastboot flash system name_of_image.img**
 10. When you wanna test new gsi without loosing data or messing with your daily driver use DSU Sideloader for dual boot!
+
+------
+
+I recently tried following these instructions to flash this GSI on a Xperia 10 V `pdx235` device running SalifishOS. Unfortunately, after completing ste8, the device refused to boot. I then reflashed the stock Sony ROM, using 
+- `Xperifirm` from XDA  https://xdaforums.com/t/tool-xperifirm-xperia-firmware-downloader-v5-8-1.2834142/ to find and download the software;
+- `newflasher` from XDA  https://xdaforums.com/t/tool-newflasher-xperia-command-line-flasher.3619426/ to flash the software.
+
+I booted the stock ROM, and went through first-time setup, before flashing the GSI
+
+
 
 
