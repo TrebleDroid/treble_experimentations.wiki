@@ -29,6 +29,7 @@
 |[[Samsung Galaxy A30s]]|a30s|✓|A/B|arm64|
 |[[Samsung Galaxy A33 5G]]|a33x|✓|A/B|arm64|
 |[[Samsung Galaxy A40]]|a40|✓|A/B|arm64|
+|[[Samsung Galaxy A41]]|sma415f|✓|A/B|arm64|
 |[[Samsung Galaxy A50]]|a50|✓|A/B|arm64|
 |[[Samsung Galaxy A51]]|a51|✓|A/B|arm64|
 |[[Samsung Galaxy A51 5G]]|a51x|✓|A/B|arm64|
