@@ -27,8 +27,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |10 Jan|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Jan 2026|
 |09 Jan|LineageOS 23|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.01.09-lineage23.0)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Jan 2026|
 |07 Jan|AviumUI|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/AviumUI_gsi/releases/tag/2025-11-06)|[GitHub](https://github.com/Doze-off/AviumUI_gsi)|ARM64|? 202?|
-|21 Dec|LineageOS 23|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/16/)|Closed|ARM64|Dec 2025|
-|21 Dec|eOS 3.3|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/16/)|Closed|ARM64|Dec 2025|
 |19 Dec|VoltageOS|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/VoltageOS_GSI/releases/tag/voltageos-5.3-20251219)|[GitHub](https://github.com/itisFarzin/VoltageOS_GSI)|ARM64|Nov 2025|
 |08 Dec|Clover|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_clover_patches/releases/tag/v20251207)|[GitHub](https://github.com/ChonDoit/treble_clover_patches)|ARM64|Dec 2025|
 |23 Nov|SunDroid|Dtyaa|[Download](https://drive.google.com/file/d/1TyDXFXWlwP2zCDGKglQK8zWYy75YugSy/view?usp=sharing)|Closed|ARM64 (EROFS Only)|? 2025|
