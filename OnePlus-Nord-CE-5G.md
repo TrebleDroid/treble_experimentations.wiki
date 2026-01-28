@@ -9,3 +9,5 @@ Next wait your device to turn on and redo all the setup. Unlock developer option
 Make sure that the GSI file name is `system.img`, the Vbmeta file is named `vbmeta.img` and that the recovery file (I suggest LineageOS Recovery) is named `recovery.img`
 
 Happy modding.
+
+By [FeDeveloper95](https://github.com/FeDeveloper95)
