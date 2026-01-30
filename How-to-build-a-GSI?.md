@@ -79,7 +79,7 @@ You’ll need to set up your git identity in order to sync the source, run these
 
 ```
 git config --global user.name "your username"
-git config --global user.email yourmail@example.com
+git config --global user.email "yourmail@example.com"
 ```
 
 ### 5. Turn on caching to speed up build
