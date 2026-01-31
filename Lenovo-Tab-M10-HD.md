@@ -6,7 +6,7 @@
 
 Tested on: Lenovo Tab M10 HD (TB-X505X)
 
-Tested GSI: [LineageOS 23 (Android 16 QPR0](https://github.com/Doze-off/lineage_treble/releases/latest) and [LineageOS 20 (Android 13)](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/)
+Tested GSI: [LineageOS 23 (Android 16 QPR0) AB with no VNDKLite](https://github.com/Doze-off/lineage_treble/releases/latest) and [LineageOS 20 (Android 13) AB with no VNDKLite](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/)
 
 Base stock ROM build number: [TB-X505X_USR_S001149_221018_ROW](https://mirrors-obs-2.lolinet.com/firmware/lenowow/2019/Tab_M10_HD/TB-X505X/TB-X505X_USR_S001149_2210181725_Q00015_ROW.zip)
 
