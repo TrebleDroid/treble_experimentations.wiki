@@ -23,16 +23,16 @@
 |[[ZTE Nubia Red Magic 5G]]|nx659j|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic 5G Lite]]|nx651j|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic 5S]]|nx659s|✓|A/B|arm64|
-|[ZTE Nubia Red Magic 6 / 6 Pro](https://github.com/phhusson/treble_experimentations/wiki/ZTE-Nubia-Red-Magic-6---6-Pro-6s-6s-Pro)|nx669j|✓|A/B|arm64|
+|[ZTE Nubia Red Magic 6 / 6 Pro](https://github.com/TrebleDroid/treble_experimentations/wiki/ZTE-Nubia-Red-Magic-6---6-Pro-6s-6s-Pro)|nx669j|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic 6R, Axon 30 Pro and Axon 31 Pro]]|nx666j|✓|A/B|arm64|
-|[ZTE Nubia Red Magic 6S Pro](https://github.com/phhusson/treble_experimentations/wiki/ZTE-Nubia-Red-Magic-6---6-Pro-6s-6s-Pro)|nx666s|✓|A/B|arm64|
+|[ZTE Nubia Red Magic 6S Pro](https://github.com/TrebleDroid/treble_experimentations/wiki/ZTE-Nubia-Red-Magic-6---6-Pro-6s-6s-Pro)|nx666s|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic 7]]|nx679j|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic 7 Pro]]|nx709j|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic 7S]]|nx679s|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic 7S Pro]]|nx709s|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic Mars]]|nx619j|✓|A/B|arm64|
-|[ZTE Nubia Z17](https://github.com/phhusson/treble_experimentations/wiki/ZTE-Nubia-Z17-and-Z17s)|nx563j|✓|A|arm64|
-|[ZTE Nubia Z17S](https://github.com/phhusson/treble_experimentations/wiki/ZTE-Nubia-Z17-and-Z17s)|nx595j|✓|A|arm64|
+|[ZTE Nubia Z17](https://github.com/TrebleDroid/treble_experimentations/wiki/ZTE-Nubia-Z17-and-Z17s)|nx563j|✓|A|arm64|
+|[ZTE Nubia Z17S](https://github.com/TrebleDroid/treble_experimentations/wiki/ZTE-Nubia-Z17-and-Z17s)|nx595j|✓|A|arm64|
 |[[ZTE Nubia Z18]]|nx606j|✓|A|arm64|
 |[[ZTE Nubia Z18 Mini]]|nx611j|✓|A|arm64|
 |[[ZTE Nubia Z20]]|nx627j|✓|A/B|arm64|
