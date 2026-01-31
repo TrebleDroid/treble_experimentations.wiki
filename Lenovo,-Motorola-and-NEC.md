@@ -2,7 +2,7 @@ This page covered all supported Android devices under Lenovo brand, including Mo
 
 |Device Name|Codename|Support from OEM|Image Type|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
-|[Lenovo K5 Note](https://github.com/phhusson/treble_experimentations/wiki/Lenovo-K5-Note---K9-Note)|austin2018|✓|A|arm64|
+|[Lenovo K5 Note](https://github.com/TrebleDroid/treble_experimentations/wiki/Lenovo-K5-Note---K9-Note)|austin2018|✓|A|arm64|
 |[[Lenovo K5 Play]]|L38011|✓|A|arm64|
 |[[Lenovo K5 Pro]]|kunlun|✓|A (A/B when updated to Android 11)|arm64|
 |[[Lenovo K6 / K6 Power]]|karate|✓|A/B|arm64|
