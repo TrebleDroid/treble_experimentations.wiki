@@ -4,9 +4,9 @@
 |[[Alldocube iPlay50 Pro]]|T1030M|✓|A|arm64|
 |[[Alldocube M5]]|n/a|✓|A|arm64|
 |[[Alldocube Power M3]]|n/a|✓|A|arm64|
-|[AllView V3 Viper](https://github.com/phhusson/treble_experimentations/wiki/Casper-Via-M4-(AllView-V3-Viper))|V3_Viper|✓|A|arm64|
+|[AllView V3 Viper](https://github.com/TrebleDroid/treble_experimentations/wiki/Casper-Via-M4-(AllView-V3-Viper))|V3_Viper|✓|A|arm64|
 |[[Amazon Kindle Fire HD 10 2019]]|maverick|✓|A|arm_binder64|
-|[Barnes & Noble Nook Tablet 10.1" 2018 (BNTV650)](https://github.com/phhusson/treble_experimentations/wiki/Barnes-&-Noble-Nook-Tablet-10.1%22)|st18c10bnn|✓|A|arm64|
+|[Barnes & Noble Nook Tablet 10.1" 2018 (BNTV650)](https://github.com/TrebleDroid/treble_experimentations/wiki/Barnes-&-Noble-Nook-Tablet-10.1%22)|st18c10bnn|✓|A|arm64|
 |[[Barnes & Noble Nook Tablet 7" 2018 (BNTV460)]]|st18c7bnn|✓|A|arm|
 |[[Blackview A20]]|a20|✓|A|arm|
 |[[Blackview A60]]|a60|✓|A|arm|
@@ -70,7 +70,7 @@
 |[[General Mobile GM 20]]|G301|✓|A/B|arm64|
 |[[General Mobile GM 20 Pro]]|G501|✓|A/B|arm64|
 |[[General Mobile GM 22 Plus]]|G512|✓|A/B|arm64|
-|[General Mobile GM 24 Pro](https://github.com/phhusson/treble_experimentations/wiki/General-Mobile-GM-24-Pro)|G514|✓|A/B|arm64|
+|[General Mobile GM 24 Pro](https://github.com/TrebleDroid/treble_experimentations/wiki/General-Mobile-GM-24-Pro)|G514|✓|A/B|arm64|
 |[[GOME U9]]|n/a|✓|A|arm64|
 |[[Hot Pepper Serrano]]|HPP-L55B|not sure|A/B|arm_binder64|
 |[[HP Bridge]]|HSP|✓|A/B|arm64|
