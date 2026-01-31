@@ -34,7 +34,7 @@ This page covers all smartphones released by HMD Global Oy under either HMD or N
 |[[Nokia 8]]|NB1||A/B|arm64|
 |[[Nokia 8 Sirocco]]|A1N|✓|A/B|arm64|
 |[[Nokia 8.1 (X7)]]|PNX|✓|A/B|arm64|
-|[Nokia 8.3 5G and 8V 5G UW](https://github.com/phhusson/treble_experimentations/wiki/Nokia-8.3-5G)|BabyGroot / BGT and RiseAgainst / RAV|✓|A/B|arm64|
+|[Nokia 8.3 5G and 8V 5G UW](https://github.com/TrebleDroid/treble_experimentations/wiki/Nokia-8.3-5G)|BabyGroot / BGT and RiseAgainst / RAV|✓|A/B|arm64|
 |[[Nokia 9 PureView]]|AOP|✓|A/B|arm64|
 |[[Nokia 2780 Flip]]|WND|✓|A/B|arm32-binder64|
 |[[Nokia C1]]|rocket / RKU|✓|A/B|arm|
