@@ -140,5 +140,5 @@
 |[[Xiaomi Redmi Note 11 Pro 4G]]|viva / vida|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 11 5G(China) / Redmi Note 11T 5G(India)]]|evergo|✓|A/B|arm64|
 |[[Xiaomi Redmi Note 12S]]|ocean/sea|✓|A/B|arm64|
-|[Xiaomi Redmi Pad SE / Tablet](https://github.com/phhusson/treble_experimentations/wiki/Xiaomi-Redmi-Pad-SE)|xun|✓|A/B|arm64|
+|[Xiaomi Redmi Pad SE / Tablet](https://github.com/TrebleDroid/treble_experimentations/wiki/Xiaomi-Redmi-Pad-SE)|xun|✓|A/B|arm64|
 |[[Xiaomi Redmi S2 / Y2 (India)]]|ysl|✓|A|arm|
