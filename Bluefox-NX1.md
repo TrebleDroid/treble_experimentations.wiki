@@ -8,6 +8,7 @@ Installation instructions and test results including some fixes.
 - VNDK not in Lite mode.
 - Manifest location: Modern.
 - CPU architecture: arm64
+- Kernel version: 6.6.x-android15
 
 ## 📃 Steps to install
 
