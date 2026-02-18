@@ -44,5 +44,7 @@ Or you may directly apply [magisk module](https://github.com/user-attachments/fi
 It can be used as daily driver on [misterztr/LineageOS_gsi's LineageOS22.2](https://github.com/MisterZtr/LineageOS_gsi/) after applying the patch in Note 1.
 - Note 3:
 Cellular data and VoLTE calling seems to be a bit broken after Android 16 QPR2 GSIs, although it can be temprarily fixed after a reboot.(2026.02)
+- Note 4:
+The tested image does not support OMAPI function which means it is not possible to write profile to portable eSIM using EasyEUICC.You will need to find one that supports this feature by yourself if you need it.
 
 Template created by @zguithues and @hackintosh5
