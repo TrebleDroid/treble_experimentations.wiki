@@ -43,6 +43,6 @@ Or you may directly apply [magisk module](https://github.com/user-attachments/fi
 - Note 2:
 It can be used as daily driver on [misterztr/LineageOS_gsi's LineageOS22.2](https://github.com/MisterZtr/LineageOS_gsi/) after applying the patch in Note 1.
 - Note 3:
-Cellular data and VoLTE calling seems to be a bit broken after Android 16 QPR2 GSIs.(2026.02)
+Cellular data and VoLTE calling seems to be a bit broken after Android 16 QPR2 GSIs, although it can be temprarily fixed after a reboot.(2026.02)
 
 Template created by @zguithues and @hackintosh5
