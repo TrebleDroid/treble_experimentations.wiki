@@ -37,7 +37,7 @@ Tested By: razuritta - T69_S39_BLUEFOX_NX1_C1EEA_20260113 base, [[LineageOS 22.2
 ## ℹ️ Additional Notes
 
 - Note 1:  
-For the patch, see [here](https://github.com/MisterZtr/LineageOS_gsi/discussions/23).([credits](https://github.com/ma0shu))    
+For the patch which prevents crash of the audio server when making calls, see [here](https://github.com/MisterZtr/LineageOS_gsi/discussions/23).([credits](https://github.com/ma0shu))    
 You will need to either add [this patch](https://github.com/user-attachments/files/24331103/01-Fix-audioserver-crash-when-calling.patch) after applying other's patch, then proceed to build.  
 Or you may directly apply [magisk module](https://github.com/user-attachments/files/24331100/01B_For_Patched_LineageOS_VolteAudio_Fixup_NX1.zip), which changes the file `/system/lib64/libaudiopolicymanagerdefault.so`  
 - Note 2:
