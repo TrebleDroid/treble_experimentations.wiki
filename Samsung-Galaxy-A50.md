@@ -16,7 +16,7 @@
 ## Downloads:
 - [ **Odin** ](https://odindownload.com/download/Odin3_v3.14.1.zip)
 - [ **TWRP** ](https://drive.google.com/drive/folders/1Kn3_2Kjt-lc3553VF230qY5Wwlhs-crE)
-- [ **Ovarlay + Build.prop** ](https://github.com/RandomAJL/A50-GSI-BugFixes/releases/tag/1.0)
+- [ **Overlay + Build.prop** ](https://github.com/RandomAJL/A50-GSI-BugFixes/releases/tag/1.0)
 - [ **Quantum Kernal for GSI's** ](https://github.com/prashantpaddune/android_kernel_samsung_a50dd/releases/download/v1.1/Quantum_A505F_GSI_V1.1-Magisk-Patched.zip)
 - [ **G-APPs** ](https://opengapps.org/)
 - [ **PHH-Magisk** ](https://t.me/a50_offl/117)
