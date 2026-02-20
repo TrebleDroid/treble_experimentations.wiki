@@ -46,5 +46,8 @@ It can be used as daily driver on [misterztr/LineageOS_gsi's LineageOS22.2](http
 Cellular data and VoLTE calling seems to be a bit broken after Android 16 QPR2 GSIs, although it can be temprarily fixed after a reboot.(2026.02)
 - Note 4:
 The tested image cannot detect any portable eSIMs on this device, which means it is not possible to write profile to portable eSIM on the GSI above using EasyEUICC.You will need to find the ROM that supports this feature by yourself if you need to.
+- Note 5(extra):
+Flashing GKI kernels provided by Google seems to break WiFi functionality of this device.
+By the way you may use KernelSU to patch init_boot image file and flash into this machine to get root access.
 
 Template created by @zguithues and @hackintosh5
