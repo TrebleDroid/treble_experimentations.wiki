@@ -4,7 +4,6 @@ Installation instructions and test results including some fixes.
 
 
 ## Device Info (arch, VNDK support):
-- VNDK version: 202404.0
 - VNDK not in Lite mode.
 - Manifest location: Modern.
 - CPU architecture: arm64
