@@ -20,7 +20,7 @@ Custom recovery - TWRP, OFOX etc...
 
 ## Tools, custom recoveries, kernels & other
 
-- [TeamWin Recovery Project (Unofficial)(Discontinued)](https://t.me/galaxy_a02s/13051)
+- [TeamWin Recovery Project (Unofficial)(DISCONTINUED)](https://t.me/galaxy_a02s/13051)
   
   - The developer has stopped updating it or abandoned it. However, It still functions as expected and has no bugs.
   - You can flash it through Odin, Heimdall or if you already have a custom recovery installed on the device, you can just flash the recovery.img file found inside of the .tar file as a recovery image.
@@ -32,7 +32,7 @@ Custom recovery - TWRP, OFOX etc...
   
   - This needs to be flashed through ODIN before installing a custom recovery and a patched recovery in order for the recovery to be able to run and also, to be able to run custom roms on your phone.
   - You can flash it only through Odin or Heimdall.
-- [Smiley's ARM32(Binder)/ARM64 Custom vendor](https://t.me/samsung_galaxy_m01_a01_m11_a11)
+- [Smiley's ARM32(Binder)/ARM64 Custom Vendor (DISCONTINUED)](https://t.me/samsung_galaxy_m01_a01_m11_a11)
   
   - The vendors have watchdog completely disabled and **allows GSIs that hasn't been updated at June 2023 or later**(or has been abandoned) to work on the device. See notes for Running GSIs below for more info.
     
