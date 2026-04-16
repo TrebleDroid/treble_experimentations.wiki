@@ -19,6 +19,8 @@
 
 ---
 
+Tested By: isaaccoder13 - SM-A146(M), A146MUBSCDZB2 @ 4/14/2026
+
 ## 📦 GSI Requirements
 
 * Requires **ARM64 A/B (arm64-ab)** GSIs
@@ -34,8 +36,8 @@ system-arm64-ab.img.xz
 ## ⚙️ Prerequisites
 
 * 🔓 Bootloader unlocked
-* 🛠️ Custom recovery installed (**TWRP recommended**)
-* 🚫 vbmeta disabled
+* 🛠️ Custom recovery installed (**TWRP recommended**, as it has a custom fastboot.)
+* 🚫 vbmeta disabled for the custom recovery and GSI (in most cases, in LineageOS you can use with vbmeta stock.)
 * 📶 Not carrier locked *(recommended)*
 
 ### 🧰 Tools
