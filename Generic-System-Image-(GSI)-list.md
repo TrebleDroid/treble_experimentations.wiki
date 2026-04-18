@@ -33,6 +33,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|18 Apr|LineageOS 23|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.04.18-lineage23.2)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Apr 2026|
 |05 Mar|LineageOS|Doze-off|[Download](https://github.com/Doze-off/lineage_treble/releases)|[GitHub](https://github.com/Doze-off/lineage_treble)|ARM64|Mar 2026|
 |05 Mar|LumineDroid (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/luminedroid_gsi/releases)|[GitHub](https://github.com/Doze-off/luminedroid_gsi)|ARM64|Mar 2026|
 |05 Mar|AlphaDroid (End of Life)|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Alphadroid_gsi/releases)|[GitHub](https://github.com/Doze-off/Alphadroid_gsi)|ARM64|Mar 2026|
@@ -42,7 +43,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |18 Mar|eOS3.6|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|Mar 2026|
 |18 Feb|AICP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/AICP_treble/releases)|[GitHub](https://github.com/Doze-off/AICP_treble)|ARM64|Feb 2026|
 |10 Jan|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Jan 2026|
-|09 Jan|LineageOS 23|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.01.09-lineage23.0)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Jan 2026|
 |07 Jan|AviumUI|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/AviumUI_gsi/releases/tag/2025-11-06)|[GitHub](https://github.com/Doze-off/AviumUI_gsi)|ARM64|? 202?|
 |19 Dec|VoltageOS|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/VoltageOS_GSI/releases/tag/voltageos-5.3-20251219)|[GitHub](https://github.com/itisFarzin/VoltageOS_GSI)|ARM64|Nov 2025|
 |08 Dec|Clover|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_clover_patches/releases/tag/v20251207)|[GitHub](https://github.com/ChonDoit/treble_clover_patches)|ARM64|Dec 2025|
