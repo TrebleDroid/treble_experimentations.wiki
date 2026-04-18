@@ -107,7 +107,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Latest Android 12, 13, 14 GSIs
 |Updated|Version|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|13 Mar|14|eOS3.6|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/)|Closed|ARM64|Mar 2026|
+|17 Apr|14|eOS3.7|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/)|Closed|ARM64|Apr 2026|
 |04 Jan|14|PhantomAOSP |imphantomxd| [Download](https://github.com/imphantomxd/PhantomAOSP/releases/tag/v2026.01.04)|Closed|ARM64|?|
 |28 Dec|13|Pixel Experience Plus|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_peplus_patches/releases/latest)|[GitHub](https://github.com/ChonDoit/treble_peplus_patches)|ARM64|Dec 2025|
 |08 Dec|14|OxygenAOSP |imphantomxd| [Download](https://github.com/imphantomxd/treble_aosp/releases/tag/v2025.12.08)|[Github](https://github.com/imphantomxd/treble_aosp)|ARM64|?|
