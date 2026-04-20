@@ -11,6 +11,7 @@
 |[[Tecno Spark 6]]|KE7|✓|A/B|arm64|
 |[[Tecno Spark 10 Pro]]|KI7|✓|A/B|arm64|
 |[[Tecno Spark 20]]|KJ5|✓|A/B|arm64|
+|[[Tecno Spark 20 Pro]]|KJ6|✓|A/B|arm64|
 |[[Tecno Spark 7P]]|V8's KF7j|✓|A/B|arm64|
 |[[Infinix Hot 7 ]]|X624B|?|A only |arm32
 |[[Infinix Hot 8]]|X650|✓|A/B|arm_binder64|
