@@ -2,7 +2,7 @@ This page covered all supported Android devices under Lenovo brand, including Mo
 
 |Device Name|Codename|Support from OEM|Image Type|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
-|[Lenovo Idea Tab, XiaoXin Pad 11 2025, Moto Tab 60 Neo and NEC LavieTab 10FHD4](https://github.com/TrebleDroid/treble_experimentations/wiki/Lenovo-Idea-Tab)|sycamore|✓|A/B|arm64|
+|[Lenovo Idea Tab, XiaoXin Pad 11 2025, Moto Tab 60 Neo and NEC LavieTab T11N](https://github.com/TrebleDroid/treble_experimentations/wiki/Lenovo-Idea-Tab)|sycamore|✓|A/B|arm64|
 |[Lenovo K5 Note](https://github.com/TrebleDroid/treble_experimentations/wiki/Lenovo-K5-Note---K9-Note)|austin2018|✓|A|arm64|
 |[[Lenovo K5 Play]]|L38011|✓|A|arm64|
 |[[Lenovo K5 Pro]]|kunlun|✓|A (A/B when updated to Android 11)|arm64|
