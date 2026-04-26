@@ -22,6 +22,7 @@ Everything works as normal with full functionality from the stock firmware excep
 - Bluetooth (if it doesn't work, select Mediatek in Misc features, Bluetooth workarounds)
 - Offline charging (depends on the GSI)
 - Touch (doesn't work after turning off the screen)
+- Light sensor (doesn't show auto-brightness in settings)
 - Proximity (if it doesn't work, enable extra sensors in Samsung features)
 - Brightness (sometimes jumps or stuck)
 - Macro camera (depends on the GSI)
