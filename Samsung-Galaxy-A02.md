@@ -3,7 +3,7 @@
 - VNDK version: 30.0
 - VNDK is not in lite mode
 - System as Root: enabled
-- A- only
+- A only
 - Dynamic Partitions: Enabled
 - arm32/binder64
 
