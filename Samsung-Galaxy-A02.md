@@ -28,7 +28,8 @@ Everything works as normal with full functionality from the stock firmware excep
 - MTP 
 - GPU (CPU rendering by default even after enabling Mediatek rendering fixes)
 - MTK spamming power 6 in logcat
-Untested: Jack
+
+Untested: Jack, PTP, USB tethering
 
 Tested by: arimotofu - SM-A022F, Android 11, 21/4/2026
 
@@ -37,7 +38,7 @@ GSIs tested:
 - [lineage-19.1-20250606-UNOFFICIAL-a64_bgN-vndklite-signed](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/lineage-19.1-20250606-UNOFFICIAL-a64_bgN-vndklite-signed.img.gz/download)
 - [lineage-19.1-20250606-UNOFFICIAL-a64_bvN](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/lineage-19.1-20250606-UNOFFICIAL-a64_bvN.img.gz/download)
 - [lineage-20.0-20251021-UNOFFICIAL-a64_bvN](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20251021-UNOFFICIAL-a64_bvN.img.gz/download)
-- [ineage-21.0-20250621-UNOFFICIAL-a64_bvN](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-td/lineage-21.0-20250621-UNOFFICIAL-a64_bvN.img.gz/download)
+- [lineage-21.0-20250621-UNOFFICIAL-a64_bvN](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-td/lineage-21.0-20250621-UNOFFICIAL-a64_bvN.img.gz/download)
 - [lineage-21.0-20260324-UNOFFICIAL-a64_bvN](https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-pre-qpr2-td/lineage-21.0-20260412-UNOFFICIAL-a64_bvN.img.gz/download)
 - [crDroid-10.13-a64_bvN-Unofficial](https://github.com/naz664/crDroid_gsi/releases/download/v2025.03.08/crDroid-10.13-a64_bvN-Unofficial.img.xz)
 - [crDroid-12.0_GSI_treble_arm32_binder64-ab_MICROG-20250802](https://github.com/Doze-off/crdroid_gsi_treble/releases/download/2025-08-02/crDroid-12.0_GSI_treble_arm32_binder64-ab_MICROG-20250802.img.xz)
