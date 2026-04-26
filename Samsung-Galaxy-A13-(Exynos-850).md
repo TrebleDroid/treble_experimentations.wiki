@@ -53,12 +53,12 @@ With that out of the way, here are the steps, pretty straightforward.
 8. Wipe -> Advanced wipe -> data -> repair or change FS -> Change to F2FS then reboot back to recovery
 9. Read step 9.1 if you want gapps, otherwise, flash multidisabler, go to wipe menu -> advanced wipe -> select dalvik and cache, then wipe, reboot to system and enjoy your GSI!
 
-9.1 Do the steps from step 9, then in the system, for Gapps on vanilla versions, get microG.
+9.1 Do the steps from step 9, then in the system, for Gapps on vanilla versions, get microG. It is not complete, but will do the job mostly on systems without GAPPs bundled. Please, do not flash gapps as it will break stuff, fast.
 
 __**10. ENJOY!!!**__
 
 ### NOTE: Experimental - some features like calling do not work, I am currently looking for a fix to all mobile data/calling related features. 
-Update: Calling/VOLTE shows up but is broken with flossims. I don't reccomend using flossims, just use whatsapp or data to call/text. Messaging works though (even though it shows up as not sent).
+Update: Calling/VOLTE shows up but is broken with flossims. I don't recommend using flossims, just use whatsapp or data to call/text. Messaging works though (even though it shows up as not sent).
 
 # **Credits where it is due**
 
