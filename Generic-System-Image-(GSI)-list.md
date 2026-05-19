@@ -17,7 +17,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|19 Apr|Infinity X v3.10 QPR2|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|May 2026|
+|10 May|Infinity X v3.10 QPR2|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|May 2026|
 |14 Apr|DerpFest|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Derpfest_treble/releases)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Apr 2026|
 |04 Mar|Miku UI	A2/B3/B4|Miku UI Team|[Download](https://sourceforge.net/projects/divarelease/files/)|Closed|ARM64|Feb 2026|
 |30 Jan|WitAqua|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2026-01-30)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Nov 2025|
