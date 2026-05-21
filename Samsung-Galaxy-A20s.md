@@ -70,7 +70,7 @@ GSI Tested: [Pixel Experience Plus 2025-06-22 Android 13](https://github.com/Cho
 
 ----
 ### Android 14
-**Note**: Android 14 QPR2 and QPR3 GSIs don't boot. This is probably caused by the same issue preventing Android 15 from booting (more info below)
+**Note**: Android 14 QPR2 and QPR3 GSIs require a permissive kernel, **OR** Modifying the Platform SEPolicy of the GSI image to be able to boot it with the enforcing modified kernel image, [click here for more information](https://github.com/InsertX2k/a14gsifixesa20s/tree/main/a20s_gsi_root_patches).
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
 | Camera                    | Works (but auxiliary cameras aren't exposed so apps can't use them)[1]                                                     |
@@ -90,7 +90,7 @@ GSI Tested: [Pixel Experience Plus 2025-06-22 Android 13](https://github.com/Cho
 | Other feature             | To be tested                                              |
 
 [1]-Fixes to these issues and other notes are available on the Android 13 notes.
-[2]-Fast Charging on most GSIs require the SELinux mode of the kernel to be Permissive to work properly.
+[2]-Fast Charging on most GSIs require the SELinux mode of the kernel to be Permissive to work properly **OR** You can flash this [magisk module](https://github.com/InsertX2k/a14gsifixesa20s/releases/latest) that fixes the SELinux denials responsible for this issue.
 
 
 **Pretty much all notes of Android 13 apply to Android 14 too.**
@@ -99,7 +99,7 @@ GSI tested: [android_14.0.0_r27 ci-20240226 TrebleDroid](https://github.com/Treb
 
 ---
 ## Android 15
-To boot Android 15 GSIs you need a modified kernel with a fix & permissive SELinux, like [this one](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/releases).
+To boot Android 15 GSIs you need a modified kernel with a fix & permissive SELinux, like [this one](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/releases) **OR** Modify the Platform SEPolicy of the GSI image to be able to boot it with the enforcing modified kernel image, [click here for more information](https://github.com/InsertX2k/a14gsifixesa20s/tree/main/a20s_gsi_root_patches).
 
 | Component                 |      Works?                                                                                  |
 |---------------------------|----------------------------------------------------------------------------------------------|
@@ -126,25 +126,26 @@ GSI tested: [android_15.0.0_r9 ci-20250117](https://github.com/TrebleDroid/trebl
 ---
 ## Android 16
 To boot Android 16 GSIs you need a kernel with permissive SELinux, like [this one](https://github.com/GalaxyA20s/android_kernel_samsung_a20s/releases).
+**OR** Modify the Platform SEPolicy of the GSI image to be able to boot it with the enforcing modified kernel image, [click here for more information](https://github.com/InsertX2k/a14gsifixesa20s/tree/main/a20s_gsi_root_patches).
 
 | Component                 |      Works?                                                                                  |
 |---------------------------|----------------------------------------------------------------------------------------------|
 | SIM / Mobile Data / Voice / SMS | Not tested (Voice only works for SIM 1)[1]                                                                             |
-| VoLTE / VoWiFi            | Not tested                                                                                   |
+| VoLTE / VoWiFi            | Works (Depending on the GSI)                                                                 |
 | WiFi / Hotspot            | WiFi works. Hotspot not tested                                                               |
+| Wi-Fi Direct              | Not working[1]                                                                               |
 | Bluetooth / BT Tethering  | Tried a BT speaker & BT Tethering. Both seem to work fine                                    |
 | USB Tethering             | Yes                                                                                          |
 | GPS                       | Yes                                                                                          |
 | Camera / Flashlight       | Yes, but ultrawide & depth cameras aren't exposed so apps can't detect them[1]                  |
 | Speaker / Mic             | Yes                                                                                          |
 | Headphones                | Yes                                                                                          |
-| Fingerprint               | No                                                                                           |
+| Fingerprint               | No (It works on some GSIs without any other workarounds)                                                                                           |
 | SD Card                   | Yes                                                                                          |
 | ADB / MTP / PTP / MIDI    | ADB works. MTP and other modes don't.                                                        |
-| Offline Charging          | Yes
+| Offline Charging          | Yes |
 
 [1]-These issues can be fixed using the Magisk module and steps shown in Android 13 info.
 
-GSI tested: [android_16.0.0_r1 ci-20250617](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250617) (`system-td-arm64-vanilla.img.xz`) on an A207M/DS with permissive SELinux 
-
-
+GSI tested: [android_16.0.0_r1 ci-20250617](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20250617) (`system-td-arm64-vanilla.img.xz`) on an A207M/DS with permissive SELinux by [TBM13](https://github.com/TBM13)
+* Another testing took place by [Insertx2k](https://github.com/insertx2k) on 21th of May 2026 on SM-A207F/DS (EGY Variant) - Build number: A207FXXS5CWF1
