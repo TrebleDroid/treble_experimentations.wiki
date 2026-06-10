@@ -81,9 +81,9 @@ Open Settings > Phh Treble Settings > My Device > Apply Presets
 | USB OTG                   | Untested                                                 |
 | GPS                       | Works                                                    |
 | Bluetooth                 | Works                                                    |
-| NFC                       | Works (Does not work on Android 16)   |
+| NFC                       | Works (Does not work on Android 16)                      |
 | WiFi                      | Works                                                    |
-| SIM / Mobile Data / Voice | Works (mobile data doesn't work on Android 16)           |
+| SIM / Mobile Data / Voice | Works                                                    |
 | Tethering                 | Works                                                    |
 | Proximity Sensor          | Works                                                    |
 | Accelerometer / Gyroscope | Works                                                    |
@@ -115,6 +115,7 @@ Open Settings > Phh Treble Settings > My Device > Apply Presets
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Evolution X 10.7 A15 QPR2](https://github.com/Doze-off/EvoX_treble/releases/tag/2025-06-09)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [iode.tech GSI](https://gitlab.iode.tech/ota/release/-/tree/master/gsi)
 - [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Derpfest 16.0](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-08-19)
+- [fluentmoheshwar](https://github.com/fluentmoheshwar) - Infinix Hot 30 (X6831) - [Derpfest 16.2](https://github.com/Doze-off/Derpfest_treble/releases/tag/2026-06-10)
 
 
 **Note**: Unstable but tested GSIs aren't listed here. 
