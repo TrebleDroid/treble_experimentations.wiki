@@ -53,7 +53,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |02 June|RestlessOS|cawilliamson|[Download](https://github.com/cawilliamson/treble_grapheneos/releases/latest)|[Github](https://github.com/cawilliamson/treble_grapheneos)|ARM64|May 2026|
 |29 Jan|VoltageOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases/tag/2026-01-29)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Oct 2025|
 |19 Feb|Lineage23-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Feb 2026|
-|18 Mar|eOS3.6|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|Mar 2026|
+|12 May|eOS3.7|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|May 2026|
 |19 Dec|VoltageOS|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/VoltageOS_GSI/releases/tag/voltageos-5.3-20251219)|[GitHub](https://github.com/itisFarzin/VoltageOS_GSI)|ARM64|Nov 2025|
 |08 Dec|Clover|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_clover_patches/releases/tag/v20251207)|[GitHub](https://github.com/ChonDoit/treble_clover_patches)|ARM64|Dec 2025|
 |23 Nov|SunDroid|Dtyaa|[Download](https://drive.google.com/file/d/1TyDXFXWlwP2zCDGKglQK8zWYy75YugSy/view?usp=sharing)|Closed|ARM64 (EROFS Only)|? 2025|
