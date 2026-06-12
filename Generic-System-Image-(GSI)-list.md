@@ -32,7 +32,8 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |03 Jun|Google GSI (Initial)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP2A.250605.031.A3-13578795-38e52cb0.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP2A.250605.031.A3-13578795-82277143.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jun 2025|
 
 ## Unofficial Android 16
-|Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
+|Updated|Image|Maintainer|Links|Sources|Architecture|Security|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|		
 |12 June|RestlessOS|cawilliamson|[Download](https://github.com/cawilliamson/treble_grapheneos/releases/latest)|[Github](https://github.com/cawilliamson/treble_grapheneos)|ARM64|June 2026|
 |31 May|LineageOS|Doze-off|[Download](https://github.com/Doze-off/lineage_treble/releases)|[GitHub](https://github.com/Doze-off/lineage_treble)|ARM64|May 2026|
 |31 May|Matrixx|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Matrixx_treble/releases)|[GitHub](https://github.com/Doze-off/Matrixx_treble)|ARM64|May 2026|
