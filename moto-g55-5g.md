@@ -30,7 +30,7 @@ fastboot oem unlock <key>
 # Enter fastbootd
 fastboot reboot fastboot  # If this does not work: boot system and `adb reboot fastboot`
 
-# Flasb vbmeta
+# Flash vbmeta
 wget https://dl.google.com/developers/android/qt/images/gsi/vbmeta.img
 fastboot flash vbmeta vbmeta.img
 
