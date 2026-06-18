@@ -26,6 +26,8 @@ fastboot oem get_unlock_data
 fastboot oem unlock <key>
 ```
 
+Flash:
+
 ```
 # Flash vbmeta
 wget https://dl.google.com/developers/android/qt/images/gsi/vbmeta.img
