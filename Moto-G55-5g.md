@@ -1,0 +1,52 @@
+# Tested images
+
+- [MisterZtr's unnoficial LineageOS 23.2 2026.05.24 (EROFS version)](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.05.24-lineage23.2)
+
+# Preparation
+
+Download the [SDK Platform Tools](https://developer.android.com/tools/releases/platform-tools).
+
+Download and uncompress the image file:
+
+```
+# For `.gz` compressed files
+gzip -d your_gsi_rom_of_choice.gz
+
+# For `.xz` compressed files
+unxz your_gsi_rom_of_choice.img.xz
+```
+
+# Steps to install
+
+Unlock bootloader:
+
+```
+fastboot oem get_unlock_data
+# https://en-us.support.motorola.com/app/standalone/bootloader/unlock-your-device-c
+fastboot oem unlock <key>
+```
+
+```
+# Enter fastbootd
+fastboot reboot fastboot  # If this does not work: boot system and `adb reboot fastboot`
+
+# Flasb vbmeta
+wget https://dl.google.com/developers/android/qt/images/gsi/vbmeta.img
+fastboot flash vbmeta vbmeta.img
+
+# Flash system and wipe userdata
+fastboot flash system your_gsi_rom_of_choice.img
+fastboot -w  # Wipe userdata
+fastboot reboot
+```
+
+# Steps to update (if OTA is not working)
+
+```
+# Enter fastbootd
+fastboot reboot fastboot  # If this does not work: boot system and `adb reboot fastboot`
+
+# Flash system
+fastboot flash system your_gsi_rom_of_choice.img
+fastboot reboot
+```
