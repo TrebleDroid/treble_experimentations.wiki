@@ -1,4 +1,4 @@
-# Tested images
+# Tested working images
 
 - [MisterZtr's unnoficial LineageOS 23.2 2026.05.24 (EROFS version)](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.05.24-lineage23.2)
 
