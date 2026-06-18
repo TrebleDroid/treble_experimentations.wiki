@@ -58,7 +58,7 @@ This page covered all supported Android devices under Lenovo brand, including Mo
 |[[Moto g50 5G XT2137]]|ibiza|✓|A/B|arm64|
 |[[Moto g50 5G XT2149]]|saipan|✓|A/B|arm64|
 |[[Moto G52]]|rhode|✓|A/B|arm64|
-|[[Moto G55 5G]]|taipei|✓|A/B|arm64|
+|[[Moto g55 5G]]|taipei|✓|A/B|arm64|
 |[[Moto G60s]]|lisbon|✓|A/B|arm64|
 |[[Moto G62 5G]]|rhodei|✓|A/B|arm64|
 |[[Moto G71s / G82]]|rhodep|✓|A/B|arm64|
