@@ -29,16 +29,23 @@ fastboot oem unlock <key>
 Flash:
 
 ```
+# Enter fastbootd
+fastboot reboot fastboot  # If this does not work: boot system and `adb reboot fastboot`
+
+# Flash system
+fastboot flash system your_gsi_rom_of_choice.img
+
+# Enter bootloader
+fastboot reboot bootloader
+
 # Flash vbmeta
 wget https://dl.google.com/developers/android/qt/images/gsi/vbmeta.img
 fastboot flash vbmeta vbmeta.img
 
-# Enter fastbootd
-fastboot reboot fastboot  # If this does not work: boot system and `adb reboot fastboot`
+# Wipe userdata and metadata
+fastboot -w
 
-# Flash system and wipe userdata
-fastboot flash system your_gsi_rom_of_choice.img
-fastboot -w  # Wipe userdata
+# Reboot
 fastboot reboot
 ```
 
