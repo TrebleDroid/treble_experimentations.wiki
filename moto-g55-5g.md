@@ -4,6 +4,11 @@
 
 # Preparation
 
+First, in order to avoid issues during initial setup:
+
+- Remove screen lock protection.
+- Remove your Google accounts.
+
 Download the [SDK Platform Tools](https://developer.android.com/tools/releases/platform-tools).
 
 Download and uncompress the image file:
@@ -16,10 +21,10 @@ gzip -d your_gsi_rom_of_choice.gz
 unxz your_gsi_rom_of_choice.img.xz
 ```
 
-Enable Developer Options:
+Enable Development settings:
 
 - Go to Settings > About device.
-- Tap Build number rapidly until you see "You are now a developer!".
+- Tap Build number rapidly until you see "You have enabled development settings!".
 
 Enable OEM Unlocking:
 
