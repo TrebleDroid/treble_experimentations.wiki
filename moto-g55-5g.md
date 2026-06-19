@@ -16,6 +16,17 @@ gzip -d your_gsi_rom_of_choice.gz
 unxz your_gsi_rom_of_choice.img.xz
 ```
 
+Enable Developer Options:
+
+- Go to Settings > About device.
+- Tap Build number rapidly until you see "You are now a developer!".
+
+Enable OEM Unlocking:
+
+- Go back to the main menu.
+- Select System > Developer options.
+- Toggle on OEM unlocking.
+
 # Steps to install
 
 Unlock bootloader:
