@@ -41,7 +41,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |09 June|crDroid|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/crdroid_gsi_treble)|ARM64|June 2026|
 |07 June|Evolution X|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/EvoX_treble/releases)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|June 2026|
 |29 May|GenesisOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Genesis_treble/releases)|[GitHub](https://github.com/Doze-off/Genesis_treble)|ARM64|May 2026|
-|24 May|LineageOS 23|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.05.24-lineage23.2)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|May 2026|
+|24 May|LineageOS 23.2|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.05.24-lineage23.2)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|May 2026|
 |11 June|Clover|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/Clover_treble/releases)|[GitHub](https://github.com/Doze-off/Clover_treble)|ARM64|June 2026|
 |17 May|YAAP|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/YAAP_treble/releases/latest)|[GitHub](https://github.com/Doze-off/YAAP_treble)|ARM64|May 2026|
 |03 June|AxionOS|Doze-off|[Telegram](https://t.me/acgsi_chat) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Apr 2026|
