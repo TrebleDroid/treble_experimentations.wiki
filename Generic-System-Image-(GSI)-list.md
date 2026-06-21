@@ -44,7 +44,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |24 May|LineageOS 23.2|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.05.24-lineage23.2)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|May 2026|
 |11 June|Clover|Doze-off|[Download](https://github.com/Doze-off/Clover_treble/releases)|[GitHub](https://github.com/Doze-off/Clover_treble)|ARM64|June 2026|
 |17 May|YAAP|Doze-off|[Download](https://github.com/Doze-off/YAAP_treble/releases/latest)|[GitHub](https://github.com/Doze-off/YAAP_treble)|ARM64|May 2026|
-|03 June|AxionOS|Doze-off[Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Apr 2026|
+|03 June|AxionOS|Doze-off|[Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Apr 2026|
 |02 May|PixelOS|Doze-off|[Download](https://github.com/Doze-off/PixelOS_GSI_treble/releases)|[GitHub](https://github.com/Doze-off/PixelOS_GSI_treble)|ARM64|May 2026|
 |02 May|AviumUI|Doze-off|[Download](https://github.com/Doze-off/AviumUI_gsi/releases)|[GitHub](https://github.com/Doze-off/AviumUI_gsi)|ARM64|May 2026|
 |01 May|BlissOS|Doze-off|[Download](https://github.com/Doze-off/blissOS_treble/releases)|[GitHub](https://github.com/Doze-off/blissOS_treble)|ARM64|May 2026|
