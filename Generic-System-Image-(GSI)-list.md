@@ -410,7 +410,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |XenonHD|yshalsager|[Here](https://forum.xda-developers.com/project-treble/trebleenabled-device-development/8-1-0-xenonhd-t3800543)|non-SaR - SaR|arm - arm64|
 
 </details>
-****
+
 <details>
 <summary><i><b>List Maintainence Practices</b></i></summary>
 
