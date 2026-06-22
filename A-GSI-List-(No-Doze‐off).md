@@ -1,5 +1,5 @@
 ### This alternative page is made to clean the Generic System Image list from this wiki.
-Doze-off is a highly controversial android packager who ruins the Treble compatibility in many devices, without allegating these issues.
+Doze-off is a highly controversial android packager who ruins the Treble compatibility in many devices, without allegating these issues. (this is flase btw)
 
 Here's a collection of available GSIs, in order to keep it easy to choose what you want.
 
