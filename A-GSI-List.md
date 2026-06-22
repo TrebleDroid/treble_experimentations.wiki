@@ -1,4 +1,7 @@
-### This alternative page is made to clean the Generic System Image list from this wiki. This k98max. Bro
+Bro, you have to be responsible for any damage to this page, whoever does this, this is shared property, bro, don't edit it as you please, whoever does something that is not right. That's really embarrassing, bro, right? You insulted one of the developers, bro, because you were jealous and envious of him. It doesn't mean that this page was created as if it was cornering him, bro. You are really stupid.
+- fxx tch/98k
+
+### This alternative page is made to clean the Generic System Image list from this wiki. This Bro
 
 Here's a collection of available GSIs, in order to keep it easy to choose what you want.
 
