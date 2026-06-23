@@ -381,9 +381,11 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 6. Do not add any Telegram channels to the Wiki.
 </details>
 
-<details>
-<summary><i><b>List deletion history by doze-off due to his hate for other talented and hard working devs</b></i></summary>
+**List deletion history by doze-off due to his hate for other talented and hard working devs**
+
 1.doze off deleted it.
+
 2.doze off deleted it.
-3.his gay bottom partner named zaed @kyros70 deleted it.
-</details>
+
+3.his romantic gay bottom partner named zaed @kyros70 deleted it.
+
