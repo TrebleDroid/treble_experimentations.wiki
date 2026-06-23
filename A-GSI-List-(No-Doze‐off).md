@@ -2,7 +2,6 @@ A GSI List (No Doze‐off)
 
 ### This alternative page is made to clean the Generic System Image list from this wiki.
 Doze-off is a highly controversial android packager who ruins the Treble compatibility in many devices, without allegating these issues.
-
 Note: Initial list was created by Thanks to @eyedream857. Which doze off got his people to delete. This list support other devs. Doze off ships in large quantity and his builds are taking up all the list space, so other devs individual builds get lost in list and get zero visibility.
 
 Here's a collection of available GSIs, in order to keep it easy to choose what you want.
