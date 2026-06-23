@@ -35,6 +35,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|22 June|Lineage23.2-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|June 2026|
 |12 June|eOS4.0|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|June 2026|
 |03 June|LineageOS|Doze-off|[Download](https://github.com/Doze-off/lineage_treble/releases)|[GitHub](https://github.com/Doze-off/lineage_treble)|ARM64|May 2026|
 |31 May|Matrixx|Doze-off|[Download](https://github.com/Doze-off/Matrixx_treble/releases)|[GitHub](https://github.com/Doze-off/Matrixx_treble)|ARM64|May 2026|
@@ -53,7 +54,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |05 Mar|LumineDroid|Doze-off|[Download](https://github.com/Doze-off/luminedroid_gsi/releases)|[GitHub](https://github.com/Doze-off/luminedroid_gsi)|ARM64|Mar 2026|
 |31 May|AlphaDroid|Doze-off|[Download](https://github.com/Doze-off/Alphadroid_gsi/releases)|[GitHub](https://github.com/Doze-off/Alphadroid_gsi)|ARM64|May 2026|
 |29 Jan|VoltageOS|Doze-off|[Download](https://github.com/Doze-off/voltage_a16_treble/releases/tag/2026-01-29)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Oct 2025|
-|19 Feb|Lineage23-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Feb 2026|
 |19 Dec|VoltageOS|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/VoltageOS_GSI/releases/tag/voltageos-5.3-20251219)|[GitHub](https://github.com/itisFarzin/VoltageOS_GSI)|ARM64|Nov 2025|
 |07 May|Clover|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_clover_patches/releases/tag/v20260507)|[GitHub](https://github.com/ChonDoit/treble_clover_patches)|ARM64|Apr 2025|
 |23 Nov|SunDroid|Dtyaa|[Download](https://drive.google.com/file/d/1TyDXFXWlwP2zCDGKglQK8zWYy75YugSy/view?usp=sharing)|Closed|ARM64 (EROFS Only)|? 2025|
