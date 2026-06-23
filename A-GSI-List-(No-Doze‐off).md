@@ -387,6 +387,4 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 
 2.doze off deleted it.
 
-3.@kyros70 on doze off instrcutions deleted it.
-
-4.
+3,4.@kyros70 on doze off instructions deleted it.
