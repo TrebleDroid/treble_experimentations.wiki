@@ -15,3 +15,5 @@ hating on people with down syndrome is hilarious, doze off illetrate people.
 sybau bro
 
 Knicks in 5 baby
+
+If having down syndrome is your power, what are you without it? -Suckrates
