@@ -6,4 +6,4 @@ This is for you whoever you are that keeps spreading this BS.
 
 Telegram users: 
 @kyros70 @its_dysprosium
-Made with love by intelligent people to educate the retarded ones
+Made with love by retard people to educate the intelligent ones
