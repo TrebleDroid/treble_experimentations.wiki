@@ -6,7 +6,7 @@ This is for you whoever you are that keeps spreading this BS.
 
 Telegram users: 
 @kyros70 @its_dysprosium
-Made with love by retard people to educate the intelligent ones
+Made with love by intelligent people to educate the retard ones
 
 
 hating on people with down syndrome is hilarious, doze off illetrate people.
