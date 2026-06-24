@@ -10,3 +10,6 @@ Made with love by retard people to educate the intelligent ones
 
 
 hating on people with down syndrome is hilarious, doze off illetrate people.
+
+
+sybau bro
