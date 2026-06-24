@@ -12,4 +12,4 @@ Telegram users:
 
 @kyros70 @its_dysprosium
 
-bootlicking at peak, don't you both?
+What's a bootlicker to an ass kisser?
