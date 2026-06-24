@@ -12,6 +12,4 @@ Telegram users:
 
 @kyros70 @its_dysprosium
 
-
-
-you kids new here, you were never here when treble community used to be peaceful, doze came and fked everyone and everything up
+bootlicking at peak, don't you both?
