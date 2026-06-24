@@ -1,3 +1,9 @@
-"doze came and fked everything up" does that include your mom?  maybe he is your real daddy, so acting like his son
+A GSI list with "no doze off" is basically like a person with down syndrome flexing that he has an extra chromosome.
+Hating on others doesn't fill the void that your incompetence leaves in you. And jealousy will only make you look more like a child who learned to swear off a comment section and wants to try them out on someone he hates for no reason.
+When you're out here putting dirt on doze's name you should at least provide evidence of your cheap claims.
 
-And yours as well my kiddo, get diapers next time, still i smell shit from you.
+This is for you whoever you are that keeps spreading this BS.
+
+Telegram users: 
+@kyros70 @its_dysprosium
+Made with love by intelligent people to educate the retard ones
