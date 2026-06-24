@@ -1,7 +1,3 @@
-to the owner/editor:
-
-im not editing this any further. trebledroid team will take action against y'all.
-
 ### This alternative page is made to clean the Generic System Image list from this wiki.
 **This list support other devs. Doze off do quantity over quality and ship in numbers without addressing user issues,so other devs hard-worked builds get lost in list and get zero visibility.** **doze-off deletes this everytime. He doesn't like other devs.**
 
