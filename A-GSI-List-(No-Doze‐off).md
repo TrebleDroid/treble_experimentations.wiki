@@ -2,7 +2,7 @@
 **This list support other devs. Doze off do quantity over quality and ship in numbers without addressing user issues,so other devs hard-worked builds get lost in list and get zero visibility.** **doze-off deletes this everytime. He doesn't like other devs.**
 
 Doze-off is a highly controversial android packager who ruins the Treble compatibility in many devices, without allegating these issues.
-Note: first list was created by Thanks to [@eyedream857](https://github.com/eyedream857) which doze off deleted too.
+Note: first list was created by Thanks to [@eyedream857](https://github.com/eyedream857) which doze off deleted too. I am maintaining his list.
 
 Here's a collection of available GSIs, in order to keep it easy to choose what you want.
 
