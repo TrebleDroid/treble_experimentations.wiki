@@ -4,7 +4,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 - *If your device uses VNDKLite, only use VNDKLite GSIs. To verify what image is right for your device, check the "Required Image" section of the [Treble Info](https://github.com/TrebleDroid/treble_experimentations/wiki/Frequently-Asked-Questions-(FAQ)#how-can-i-check-if-my-device-is-treble-enabled) app.*
 - *All images here **require a System-as-Root ("A/B") partition style**, unless otherwise specified through a column.*
 
-(PS. Our best maintainer: Doze-Off decided to quit the gsi scene due to hate. As due to this. All of Doze-off's GSIs are no longer available to download)
+
 
 ## Official Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
