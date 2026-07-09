@@ -3,7 +3,6 @@
 
 Doze-off is a highly controversial android packager who ruins the Treble compatibility in many devices, without allegating these issues.
 Note: first list was created by Thanks to [@eyedream857](https://github.com/eyedream857) which doze off deleted too.
-
 Here's a collection of available GSIs, in order to keep it easy to choose what you want.
 
 - *Only use GSI images with an Android version that's higher or equal to the version of Android that came with your device. Or expert term, Only use GSI images with an Android API level that's higher or equal to the version of VNDK that came with your device (also apply for updated VNDK on certain devices).*
@@ -31,6 +30,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|03 July|BaiKalOS V16.2|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|June 2026|
 |23 June|crDroid (MisterZtr based)|Lost-Entrepreneur439|[Download](https://github.com/Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based/releases/latest)|[GitHub](https://github.com/Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based)|ARM64 - Binder|June 2026|
 |20 June|Lineage23.2 (MisterZtr based)|Lost-Entrepreneur439|[Download](https://github.com/Lost-Entrepreneur439/LineageOS-a64_gsi/releases/tag/2026-06-20)|[GitHub](https://github.com/Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based)|arm32/binder64|June 2026|
 |22 June|Lineage23.2-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|June 2026|
