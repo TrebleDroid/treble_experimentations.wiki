@@ -1,9 +1,8 @@
 ### This alternative page is made to clean the Generic System Image list from this wiki.
-**This list support other devs. Doze off do quantity over quality and ship in numbers without addressing user issues,so other devs hard-worked builds get lost in list and get zero visibility.** **doze-off deletes this everytime. He doesn't like other devs.**
-
-Doze-off is a highly controversial android packager who ruins the Treble compatibility in many devices, without allegating these issues.
-Note: first list was created by Thanks to [@eyedream857](https://github.com/eyedream857) which doze off deleted too.
-Here's a collection of available GSIs, in order to keep it easy to choose what you want.
+* This alternative GSI list (building on [@eyedream857](https://github.com/eyedream857)'s original work) highlights hardworking developers whose builds get buried, explicitly excluding "Doze-off" due to his toxic and controversial practices.
+* He prioritizes quantity over quality, ignores user issues, breaks Treble compatibility, and maintains unorganized code.
+* Furthermore, he engages in sabotage and plagiarism by refusing to credit original authors and repeatedly deleting this GSI list to monopolize visibility.
+* Ultimately, his impulsive, attention-seeking behavior coupled with an inability to handle criticism and a habit of deleting his own repositories leaves users with dead links and a damaged community.
 
 - *Only use GSI images with an Android version that's higher or equal to the version of Android that came with your device. Or expert term, Only use GSI images with an Android API level that's higher or equal to the version of VNDK that came with your device (also apply for updated VNDK on certain devices).*
 - *If your device uses VNDKLite, only use VNDKLite GSIs. To verify what image is right for your device, check the "Required Image" section of the [Treble Info](https://github.com/TrebleDroid/treble_experimentations/wiki/Frequently-Asked-Questions-(FAQ)#how-can-i-check-if-my-device-is-treble-enabled) app.*
