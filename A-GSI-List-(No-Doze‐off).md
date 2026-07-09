@@ -4,8 +4,6 @@
 * Furthermore, he engages in sabotage and plagiarism by refusing to credit original authors and repeatedly deleting this GSI list to monopolize visibility.
 * Ultimately, his impulsive, attention-seeking behavior coupled with an inability to handle criticism and a habit of deleting his own repositories leaves users with dead links and a damaged community.
 
-<details>
-<summary><i><b>GSI Compatibility Requirements</b></i></summary>
 - *Only use GSI images with an Android version that's higher or equal to the version of Android that came with your device. Or expert term, Only use GSI images with an Android API level that's higher or equal to the version of VNDK that came with your device (also apply for updated VNDK on certain devices).*
 - *If your device uses VNDKLite, only use VNDKLite GSIs. To verify what image is right for your device, check the "Required Image" section of the [Treble Info](https://github.com/TrebleDroid/treble_experimentations/wiki/Frequently-Asked-Questions-(FAQ)#how-can-i-check-if-my-device-is-treble-enabled) app.*
 - *All images here **require a System-as-Root ("A/B") partition style**, unless otherwise specified through a column.*
