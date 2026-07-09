@@ -1,5 +1,5 @@
 ### This alternative page is made to clean the Generic System Image list from this wiki.
-* This alternative GSI list (building on [@eyedream857](https://github.com/eyedream857)'s original work) highlights hardworking developers whose builds get buried, explicitly excluding "Doze-off" due to his toxic and controversial practices making gsi patches private, so essentially giving users closed-source builds in name of open-source.
+* This alternative GSI list (building on [@eyedream857](https://github.com/eyedream857)'s original work) highlights hardworking developers whose builds get buried, explicitly excluding "Doze-off" due to his toxic and controversial practice of keeping GSI patches private. Forcing closed-source builds onto users under the pretense of open source completely breaks trust and raises serious red flags about unverified code and potential viruses.
 * He prioritizes quantity over quality, ignores user issues, breaks Treble compatibility, and maintains unorganized code.
 * Furthermore, he engages in sabotage and plagiarism by refusing to credit original authors and repeatedly deleting this GSI list to monopolize visibility.
 * Ultimately, his impulsive, attention-seeking behavior coupled with an inability to handle criticism and a habit of deleting his own repositories leaves users with dead links and a damaged community.
