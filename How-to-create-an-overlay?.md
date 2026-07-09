@@ -4,7 +4,7 @@ This guide is only for Treble-enabled devices with **stock firmware**. For devic
 
 You should also have your stock firmware on hand and a method to extract system files from it or have the stock firmware installed on your device. You can use [7-Zip ZS](https://github.com/mcmilk/7-Zip-zstd/releases/latest) to extract system files inside your firmware file.
 
-This procedure assumes that you use an Ubuntu or Linux Mint machine. If you are on another Linux distro, you can use [Distrobox](https://github.com/89luca89/distrobox). If you are on Windows, you can use [WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
+This procedure assumes that you use a Debian, Ubuntu or Linux Mint machine. If you are on another Linux distro, you can use [Distrobox](https://github.com/89luca89/distrobox). If you are on Windows, you can use [WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
 
 ### Setting up the necessary tools
 
