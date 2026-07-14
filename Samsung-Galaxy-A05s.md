@@ -27,7 +27,7 @@ Tested by:
 - [@yuztra](https://github.com/yuztra), SM-A057F (XID), A057FXXS7CXJ2, on 2024-12-17
 - [@kkgarfin](https://kkgarfin.carrd.co), SM-A057F (XTC), A057FXXS5CXH9, on 2024-12-21
 - [@v3ndable](https://github.com/v3ndable), SM-A057G (EUX), A057GXXS5CYA1, on 2026-05-13
-- [@lucaserie](https://github.com/lucaserie), SM-A057G (EUX), A057GXXUADZB6, on 2026-07-14 _Rom :[LineageOS 22.2](https://sourceforge.net/projects/misterztr-gsi/files/LineageOS/Android%2015/LineageOS-22.2-20260105-GAPPS-EXT4-GSI.7z/download)_
+- [@lucaserie](https://github.com/lucaserie), SM-A057G (EUX), A057GXXUADZB6, on 2026-07-14 _Rom : [LineageOS 22.2](https://sourceforge.net/projects/misterztr-gsi/files/LineageOS/Android%2015/LineageOS-22.2-20260105-GAPPS-EXT4-GSI.7z/download)_
 ## ℹ️ Additional Notes
 
 - The status bar is terribly misaligned. On Evolution X GSIs from November 2024 or later, go to Phh Treble Settings -> Misc features and set the status bar start padding to 55 to fix the alignment. Use [Iconify](https://github.com/Mahmud0808/Iconify) to fix status bar alignment on other GSIs.
