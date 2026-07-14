@@ -36,4 +36,3 @@ Tested by:
 - A version of the open-source Qualcomm IMS is available as a Magisk [module](https://github.com/yuztra/yuztra/raw/cecdac78cba78abd9ae52cc01c008011ba9727b2/A05s_VoLTE_Fix_GSI.zip), however it doesn't work on certain GSIs.
 - GSIs can only be flashed using fastboot/fastbootd to the system partition inside the super partition. (to verify)
 - If in fastboot mode your phone isn't detected, try to install the Android USB Drivers with this [Tutorial](https://youtu.be/SmtXNn4Q5Jo) and this [website](https://developer.android.com/studio/run/win-usb?hl=en)
-- 
