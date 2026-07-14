@@ -24,6 +24,7 @@ Tested by:
 - [@yuztra](https://github.com/yuztra), SM-A057F (XID), A057FXXS7CXJ2, on 2024-12-17
 - [@kkgarfin](https://kkgarfin.carrd.co), SM-A057F (XTC), A057FXXS5CXH9, on 2024-12-21
 - [@v3ndable](https://github.com/v3ndable), SM-A057G (EUX), A057GXXS5CYA1, on 2026-05-13
+- [@lucaserie](https://github.com/lucaserie), SM-A057G (EUX), A057GXXUADZB6, on 2026-07-14
 
 ## ℹ️ Additional Notes
 
