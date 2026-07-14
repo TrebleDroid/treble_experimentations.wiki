@@ -5,6 +5,9 @@ Refer to [this](https://t.me/a05s_updates/3). For the A057F model, if it's on bi
 
 On other models (A057G and A057M), you might need to use a mouse hooked up to a USB-C OTG adapter to navigate through the TWRP interface if the touch screen doesn't work on your phone. Once you're in fastboot mode, you can unplug the mouse from your phone and plug your phone into a PC.
 
+You could also try this [Official Build of TWRP](https://twrp.me/samsung/a05s.html).
+
+
 ## ⚙️ Hardware support
 
 | Component                 | Status  | Comment                                                   |
@@ -31,4 +34,6 @@ Tested by:
 - The status bar is terribly misaligned. On Evolution X GSIs from November 2024 or later, go to Phh Treble Settings -> Misc features and set the status bar start padding to 55 to fix the alignment. Use [Iconify](https://github.com/Mahmud0808/Iconify) to fix status bar alignment on other GSIs.
 - While mobile data does work out of the box, you have to install FLOSS IMS to get voice calling and incoming SMS working. You won't get audio when voice calling on SIM2. Earpiece/Speakerphone audio might also not work out of the box during voice calls.
 - A version of the open-source Qualcomm IMS is available as a Magisk [module](https://github.com/yuztra/yuztra/raw/cecdac78cba78abd9ae52cc01c008011ba9727b2/A05s_VoLTE_Fix_GSI.zip), however it doesn't work on certain GSIs.
+- GSIs can only be flashed using fastboot/fastbootd to the system partition inside the super partition. (to verify)
 - If in fastboot mode your phone isn't detected, try to install the Android USB Drivers with this [Tutorial](https://youtu.be/SmtXNn4Q5Jo) and this [website](https://developer.android.com/studio/run/win-usb?hl=en)
+- 
