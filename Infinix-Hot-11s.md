@@ -2,9 +2,9 @@
 
 *Prerequsite:
 
--Unlocked Bootloader
--Common Sense
--Latest Update Installed
+*Unlocked Bootloader
+*Common Sense
+*Latest Update Installed
 
 *Instruction:
 
