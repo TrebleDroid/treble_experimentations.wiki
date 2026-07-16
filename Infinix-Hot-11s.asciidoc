@@ -17,7 +17,7 @@
 2. Disable Verification And Avb Using Google's Vbmeta
 https://dl.google.com/developers/android/qt/images/gsi/vbmeta.img or A Stock Vbmeta image
 
-3. Enter Fastbootd Using fastboot
+3. Enter Fastbootd Using *fastboot
 reboot fastboot
 
 4. Flash Product Image
