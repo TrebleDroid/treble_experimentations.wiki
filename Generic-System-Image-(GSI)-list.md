@@ -48,7 +48,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |23 June|crDroid (MisterZtr based)|Lost-Entrepreneur439|[Download](https://github.com/Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based/releases/latest)|[GitHub](https://github.com/Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based)|ARM64 - Binder|June 2026|
 |20 June|Lineage23.2 (MisterZtr based)|Lost-Entrepreneur439|[Download](https://github.com/Lost-Entrepreneur439/LineageOS-a64_gsi/releases/tag/2026-06-20)|[GitHub](https://github.com/Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based)|arm32/binder64|June 2026|
 |22 June|Lineage23.2-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|June 2026|
-|12 June|eOS4.0|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|June 2026|
 |03 June|LineageOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/lineage_treble/releases)|[GitHub](https://github.com/Doze-off/lineage_treble)|ARM64|May 2026|
 |09 June|crDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/crdroid_gsi_treble)|ARM64|June 2026|
 |07 June|Evolution X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|June 2026|
