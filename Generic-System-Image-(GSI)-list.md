@@ -38,7 +38,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|17 July|eOS4.1|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|July 2026|
+|19 July|eOS4.1|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|July 2026|
 |13 July|AxionOS 2.7|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/AxionOS_GSI/releases/tag/AxionOS-2.7-20260711)|[GitHub](https://github.com/itisFarzin/AxionOS_GSI)|ARM64|July 2026|
 |11 July|AxionOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|july 2026|
 |11 July|VoltageOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|july 2026|
