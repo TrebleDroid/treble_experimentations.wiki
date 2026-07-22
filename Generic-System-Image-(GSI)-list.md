@@ -39,6 +39,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|20 July|Evolution X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|July 2026|
 |19 July|eOS4.1|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|July 2026|
 |13 July|AxionOS 2.7|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/AxionOS_GSI/releases/tag/AxionOS-2.7-20260711)|[GitHub](https://github.com/itisFarzin/AxionOS_GSI)|ARM64|July 2026|
 |11 July|AxionOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|july 2026|
@@ -52,7 +53,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |22 June|Lineage23.2-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|June 2026|
 |03 June|LineageOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/lineage_treble/releases)|[GitHub](https://github.com/Doze-off/lineage_treble)|ARM64|May 2026|
 |09 June|crDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/crdroid_gsi_treble)|ARM64|June 2026|
-|07 June|Evolution X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|June 2026|
 |29 May|GenesisOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Genesis_treble/releases)|[GitHub](https://github.com/Doze-off/Genesis_treble)|ARM64|May 2026|
 |24 May|LineageOS 23.2|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.05.24-lineage23.2)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|May 2026|
 |11 June|Clover|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Clover_treble/releases)|[GitHub](https://github.com/Doze-off/Clover_treble)|ARM64|June 2026|
