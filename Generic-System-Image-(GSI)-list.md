@@ -49,7 +49,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |09 july|RisingOS-Revived|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Rising-revived_treble/releases/tag/2026-07-09)|[GitHub](https://github.com/Doze-off/rising_treble)|ARM64|july 2026|
 |03 July|BaiKalOS V16.2|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|June 2026|
 |23 June|crDroid (MisterZtr based)|Lost-Entrepreneur439|[Download](https://github.com/Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based/releases/latest)|[GitHub](https://github.com/Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based)|ARM64 - Binder|June 2026|
-|20 June|Lineage23.2 (MisterZtr based)|Lost-Entrepreneur439|[Download](https://github.com/Lost-Entrepreneur439/LineageOS-a64_gsi/releases/tag/2026-06-20)|[GitHub](https://github.com/Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based)|arm32/binder64|June 2026|
+|20 June|Lineage23.2 (MisterZtr based)|Lost-Entrepreneur439|[Download](https://github.com/Lost-Entrepreneur439/LineageOS-a64_gsi/releases/tag/2026-06-20)|[GitHub](https://github.com/Lost-Entrepreneur439/LineageOS-a64_gsi)|arm32/binder64|June 2026|
 |22 June|Lineage23.2-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|June 2026|
 |03 June|LineageOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/lineage_treble/releases)|[GitHub](https://github.com/Doze-off/lineage_treble)|ARM64|May 2026|
 |09 June|crDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/crdroid_gsi_treble)|ARM64|June 2026|
