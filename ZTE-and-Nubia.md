@@ -31,8 +31,8 @@
 |[[ZTE Nubia Red Magic 7S]]|nx679s|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic 7S Pro]]|nx709s|✓|A/B|arm64|
 |[[ZTE Nubia Red Magic Mars]]|nx619j|✓|A/B|arm64|
-|[ZTE Nubia Z17](https://github.com/TrebleDroid/treble_experimentations/wiki/ZTE-Nubia-Z17-and-Z17s)|nx563j|✓|A|arm64|
-|[ZTE Nubia Z17S](https://github.com/TrebleDroid/treble_experimentations/wiki/ZTE-Nubia-Z17-and-Z17s)|nx595j|✓|A|arm64|
+|[ZTE Nubia Z17](https://github.com/TrebleDroid/treble_experimentations/wiki/ZTE-Nubia-Z17-and-Z17s)|nx563j|X|A/B|arm64|
+|[ZTE Nubia Z17S](https://github.com/TrebleDroid/treble_experimentations/wiki/ZTE-Nubia-Z17-and-Z17s)|nx595j|X|A/B|arm64|
 |[[ZTE Nubia Z18]]|nx606j|✓|A|arm64|
 |[[ZTE Nubia Z18 Mini]]|nx611j|✓|A|arm64|
 |[[ZTE Nubia Z20]]|nx627j|✓|A/B|arm64|
