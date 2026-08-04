@@ -81,6 +81,6 @@ A: Flash **ZUI 3.5 Oreo** and after that **unlock bootloader** and **flash a TWR
 * **Subhajeet** - Z2_plus - 23/03/2018
 * **Devabhi** - Z2_plus - 22/07/2018
 
-XDA Thread：
+**XDA Thread**
 
 https://xdaforums.com/t/zuk-z2-pro-project-treble-android-10-11-12-13-14-15-16-gsi-ab.4197355/
