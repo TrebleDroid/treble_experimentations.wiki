@@ -22,7 +22,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |02 Aug|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64 - Binder|July 2026|
 |21 July|BestGSI-Core|Amintum|[Telegram](https://t.me/amintumgsi) / [Download](https://github.com/amintum/BestGSI-Core/releases/latest)|[GitHub](https://github.com/amintum/BestGSI-Core)|ARM64|June 2026|
-|20 July|BestGSI|Amintum|[Telegram](https://t.me/amintumgsi) / [Download](https://github.com/amintum/BestGSI/releases/latest)|[GitHub](https://github.com/amintum/BestGSI)|ARM64|June 2026|
 |05 July|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|July 2026|
 |20 July|DerpFest|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Derpfest_treble/releases)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|July 2026|
 |23 June|RestlessOS|cawilliamson|[Download](https://github.com/cawilliamson/treble_grapheneos/releases/latest)|[Github](https://github.com/cawilliamson/treble_grapheneos)|ARM64|June 2026|
