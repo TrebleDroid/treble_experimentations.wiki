@@ -39,7 +39,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|24 Aug|AxionOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|July 2026|
+|04 Sept|AxionOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|July 2026|
 |16 Aug|Project CiRCLE|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Project-CiRCLE_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/Project-CiRCLE_gsi)|ARM64|July 2026|
 |16 Aug|AyakaUI|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/AyakaUI_GSI/releases/latest)|[GitHub](https://github.com/Doze-off/AyakaUI_GSI)|ARM64|July 2026|
 |21 Aug|eOS4.3|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|Aug 2026|
