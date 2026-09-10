@@ -20,12 +20,12 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|07 Sept|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|July 2026|
+|07 Sept|MistOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Mist-OS_gsi/releases)|[GitHub](https://github.com/Doze-off/Mist-OS_gsi/releases)|ARM64|May 2026|
+|07 Sept|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|July 2026|
 |02 Sep|BestGSI|Amintum|[Telegram](https://t.me/amintumgsibuilds) / [Download](https://github.com/amintum/BestGSI/releases/latest)|[GitHub](https://github.com/amintum/BestGSI)|ARM64|June 2026|
-|14 Aug|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|July 2026|
-|14 Aug|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|July 2026|
 |20 July|DerpFest|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Derpfest_treble/releases)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|July 2026|
 |23 June|RestlessOS|cawilliamson|[Download](https://github.com/cawilliamson/treble_grapheneos/releases/latest)|[Github](https://github.com/cawilliamson/treble_grapheneos)|ARM64|June 2026|
-|24 May|MistOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Mist-OS_gsi/releases)|[GitHub](https://github.com/Doze-off/Mist-OS_gsi/releases)|ARM64|May 2026|
 |04 Mar|Miku UI	A2/B3/B4|Miku UI Team|[Download](https://sourceforge.net/projects/divarelease/files/)|Closed|ARM64|Feb 2026|
 |30 Jan|WitAqua|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2026-01-30)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Nov 2025|
 |14 Jan|QPR3 Google GSI (Beta)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-CP11.251209.007.A1-14691868-7d7ce804.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-CP11.251209.007.A1-14691868-bc2d02c1.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jan 2026|
