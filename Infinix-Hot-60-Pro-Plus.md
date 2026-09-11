@@ -26,11 +26,10 @@
 | **NFC** | *Untested* |
 | **Fingerprint**| *Broken* |
 | **USB Networking** | ![](https://img.shields.io/badge/Works-success) |
-| **Battery** | ![](https://img.shields.io/badge/Works-success) |
 | **Touchscreen**| ![](https://img.shields.io/badge/Works-success) |
 | **Speaker** | ![](https://img.shields.io/badge/Works-success) |
 | **Camera** | ![](https://img.shields.io/badge/Works-success) |
-| **WiFi** | ![](https://img.shields.io/badge/Works-success) |
+| **WiFi/Hostpot** | ![](https://img.shields.io/badge/Works-success) |
 | **Bluetooth** | ![](https://img.shields.io/badge/Works-success) |
 | **GPS** | ![](https://img.shields.io/badge/Works-success) |
 | **Calls** | *Untested* |
