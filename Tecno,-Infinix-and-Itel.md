@@ -28,11 +28,11 @@
 |[[Infinix Note 12 Turbo]]|X670|✓|A/B|arm64|
 |[[Infinix Note 30 / 30 Pro]]|X6833B/X678B|✓|A/B|arm64|
 |[[Infinix Hot 30]]|X6831|✓|A/B|arm64|
-|[[Infinix SMART 5]] or [[Infinix Hot 10 Lite]]|X657B|✓|A/B|arm_binder64
+|[[Infinix SMART 5]] or [[Infinix Hot 10 Lite]]|X657B|✓|A/B|arm_binder64|
 |[[Infinix Zero 6]]|X620|✓|A/B|arm64|
 |[[Infinix Zero 8]]|X687|✓|A/B|arm64|
 |[[Infinix Zero X Pro]]|X6811|✓|A/B|arm64|
 |[[Infinix SMART 8 Plus]]|X6526|?|A/B|arm_binder64|
 |[[Infinix SMART 6 HD]]|X6512|?|A/B|arm_binder64|
-|[[Infinix SMART 8 PRO]]|X6525B|?|A/B|arm32_binder|
+|[[Infinix SMART 8 PRO]]|X6525B|?|A/B|arm32_binder64|
 |[[Itel A32F]]|f8007|✓|A|arm|
