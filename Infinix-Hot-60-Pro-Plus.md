@@ -5,7 +5,7 @@
 | **Manufacturer** | Infinix |
 | **Name** | Infinix Hot 60 Pro+|
 | **Codename** | `Infinix-X6886` |
-| **Released** | 2025, July 10 |
+| **Released** | 2025, July 13 |
 
 ### Hardware
 | | |
