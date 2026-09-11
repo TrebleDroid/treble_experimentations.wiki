@@ -17,6 +17,7 @@
 |[[Infinix Hot 8]]|X650|✓|A/B|arm_binder64|
 |[[Infinix Hot 10]]|x682b|✓|A|arm64|
 |[[Infinix Hot 11s ]]|X6812|✓|A/B|arm64|
+|[[Infinix Hot 60 Pro Plus]]|X6886|✓|A/B|arm64|
 |[[Infinix Note 5]]|X604|✓|A/B|arm64|
 |[[Infinix Note 6]]|X610|✓|A/B|arm64|
 |[[Infinix Note 7]]|X690|✓|A/B|arm64|
