@@ -25,6 +25,7 @@
 | :--- | :--- | 
 | **Fingerprint**| ![](https://img.shields.io/badge/Works-success) |
 | **USB Networking** | ![](https://img.shields.io/badge/Works-success) |
+| **USB OTG** | ![](https://img.shields.io/badge/Works-success) |
 | **Touchscreen**| ![](https://img.shields.io/badge/Works-success) |
 | **Audio/Speaker** | ![](https://img.shields.io/badge/Works-success) |
 | **Camera** | ![](https://img.shields.io/badge/Works-success) |
@@ -34,7 +35,6 @@
 | **Calls** | *Untested* |
 | **SMS** | ![](https://img.shields.io/badge/Works-success) |
 | **Mobile data**| ![](https://img.shields.io/badge/Works-success) |
-| **USB OTG** | ![](https://img.shields.io/badge/Works-success) |
 | **Accelerometer** | ![](https://img.shields.io/badge/Works-success) |
 | **Proximity sensor** | ![](https://img.shields.io/badge/Works-success) |
 | **Light sensor** | ![](https://img.shields.io/badge/Works-success) |
