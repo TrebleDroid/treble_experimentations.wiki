@@ -17,6 +17,7 @@
 |[[Infinix Hot 8]]|X650|✓|A/B|arm_binder64|
 |[[Infinix Hot 10]]|x682b|✓|A|arm64|
 |[[Infinix Hot 11s ]]|X6812|✓|A/B|arm64|
+|[[Infinix Note 30 / 30 Pro]]|X6833B/X678B|✓|A/B|arm64|
 |[[Infinix Hot 50i ]]|X6531/X6531B|?|A/B|arm64|
 |[[Infinix Hot 60 Pro Plus]]|X6886|✓|A/B|arm64|
 |[[Infinix Note 5]]|X604|✓|A/B|arm64|
@@ -26,7 +27,6 @@
 |[[Infinix Note 8]]|X692|✓|A/B|arm64|
 |[[Infinix Note 10 Pro]]|X695C|✓|A/B|arm64|
 |[[Infinix Note 12 Turbo]]|X670|✓|A/B|arm64|
-|[[Infinix Note 30 / 30 Pro]]|X6833B/X678B|✓|A/B|arm64|
 |[[Infinix Hot 30]]|X6831|✓|A/B|arm64|
 |[[Infinix SMART 5]] or [[Infinix Hot 10 Lite]]|X657B|✓|A/B|arm_binder64|
 |[[Infinix Zero 6]]|X620|✓|A/B|arm64|
