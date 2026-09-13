@@ -3,6 +3,9 @@
 ## Tested images
 [LineageOS 23.2 (2026-08-06)](https://mega.nz/file/cVR1xYpS#AKD8IuyQi43H5xxbcjPm-duTP0zcRXKvQzAgvU3IK8Y) (EROFS + GAPPS, self-compiled (MisterZtr's repo))
 
+[LineageOS 23.2 (2026-09-12)](https://mega.nz/file/8dhjgQCY#aZM_-lObPjHg209QGPGj5JLLjxpPb8Ngn4beFsSFP2E) (EROFS + GAPPS, self-compiled (MisterZtr's repo))
+
+
 Working fine, but there are some MAJOR bugs.
 
 KernelSU Next root and Vector xposed works.
