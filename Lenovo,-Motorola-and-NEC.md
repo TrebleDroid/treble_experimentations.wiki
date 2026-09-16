@@ -25,6 +25,7 @@ This page covered all supported Android devices under Lenovo brand, including Mo
 |[[Lenovo Tab P10]]|TB-X705|✓|A|arm64|
 |[[Lenovo Tab P11]]|TB-J606|✓|A/B|arm64|
 |[[Lenovo Tab P11 Pro]]|TB-J706|✓|A/B|arm64|
+|[[Lenovo Tab P11 (2nd Gen)]]|TB350FU|✓|A/B|arm64|
 |[[Lenovo Tab P11 Pro (2nd Gen)]]|TB132FU|✓|A/B|arm64|
 |[[Lenovo Tab V7]]|PB-6505|✓|A/B|arm64|
 |[[Lenovo ThinkPhone by Motorola]]|bronco|✓|A/B|arm64|
