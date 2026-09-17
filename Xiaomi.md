@@ -100,6 +100,7 @@
 |[[Xiaomi Redmi 12C]]|earth|✓|A/B|arm64|
 |[[Xiaomi Redmi 13C]]|gale / gust|n/a|A/B|arm64|
 |[[Xiaomi Redmi 13C/R 5G]]|air|✓|A/B|arm64|
+|[[Xiaomi Redmi 15 5G]]|spring|✓|A/B|arm64|
 |[[Xiaomi Redmi Go]]|tiare|✓|A|arm|
 |[[Xiaomi Redmi K20 / Mi 9T]]|davinci|✓|A/B|arm64|
 |[[Xiaomi Redmi K20 Pro / Mi 9T Pro]]|raphael|✓|A/B|arm64|
