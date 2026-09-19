@@ -39,6 +39,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|8 Sep|PresenceOS-Pilot|Paul|[Download](https://mega.nz/file/OQ00DDgY#cM7G__zifGbSg8Vqo9UwlnFYg2LA9ZuqajL2-LbA3Ck)|Closed|ARM64|Jun 2026|
 |18 Sep|BaiKalOS V16.2|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|Aug 2026|
 |18 Sep|Lineage23.2-SU-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Sep 2026|
 |16 Sep|Lineage23.2-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Sep 2026|
