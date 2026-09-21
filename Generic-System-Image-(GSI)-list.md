@@ -20,14 +20,14 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|17 Sept|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|July 2026|
-|17 Sept|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|July 2026|
+|20 Sept|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|July 2026|
+|20 Sept|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|July 2026|
+|20 Sept|WitAqua|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2026-01-30)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Nov 2025|
 |16 Sept|BestGSI|Amintum|[Download](https://github.com/amintum/BestGSI/releases/latest)|[GitHub](https://github.com/amintum/BestGSI)|ARM64|June 2026|
 |07 Sept|MistOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Mist-OS_gsi/releases)|[GitHub](https://github.com/Doze-off/Mist-OS_gsi/releases)|ARM64|May 2026|
 |20 July|DerpFest|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Derpfest_treble/releases)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|July 2026|
 |23 June|RestlessOS|cawilliamson|[Download](https://github.com/cawilliamson/treble_grapheneos/releases/latest)|[Github](https://github.com/cawilliamson/treble_grapheneos)|ARM64|June 2026|
 |04 Mar|Miku UI	A2/B3/B4|Miku UI Team|[Download](https://sourceforge.net/projects/divarelease/files/)|Closed|ARM64|Feb 2026|
-|30 Jan|WitAqua|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2026-01-30)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Nov 2025|
 |14 Jan|QPR3 Google GSI (Beta)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-CP11.251209.007.A1-14691868-7d7ce804.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-CP11.251209.007.A1-14691868-bc2d02c1.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jan 2026|
 |02 Dec|QPR2 Google GSI|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP4A.251205.006-14401865-f8760221.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP4A.251205.006-14401865-2171cf0e.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Dec 2025|
 |23 Nov|BreezeUI|Cotton Cloud Mods|[Telegram](https://t.me/CottonCloudMods) / [Download](https://t.me/CottonCloudFiles/355/1919)|Closed|ARM64|? 2025|
@@ -40,9 +40,9 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |20 Sept|AxionOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|July 2026|
+|20 Sept|Evolution X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|July 2026|
 |18 Sept|BaiKalOS V16.2|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|Aug 2026|
 |18 Sept|Lineage23.2-SU-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Sep 2026|
-|16 Sept|Evolution X (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|July 2026|
 |16 Sept|Lineage23.2-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Sep 2026|
 |8 Sept|PresenceOS-Pilot|Paul|[Download](https://mega.nz/file/OQ00DDgY#cM7G__zifGbSg8Vqo9UwlnFYg2LA9ZuqajL2-LbA3Ck)|Closed|ARM64|Jun 2026|
 |16 Aug|Project CiRCLE|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Project-CiRCLE_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/Project-CiRCLE_gsi)|ARM64|July 2026|
