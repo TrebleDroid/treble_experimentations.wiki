@@ -16,7 +16,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|22 Sep|RestlessOS|cawilliamson|[Release](https://github.com/cawilliamson/treble_restlessos/releases/tag/17.0.0-202609222215)|[GitHub](https://github.com/cawilliamson/treble_restlessos)|ARM64|1 Sep 2026|
+|22 Sep|RestlessOS (QPR0)|cawilliamson|[Release](https://github.com/cawilliamson/treble_restlessos/releases/tag/17.0.0-202609222215)|[GitHub](https://github.com/cawilliamson/treble_restlessos)|ARM64|1 Sep 2026|
 
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
