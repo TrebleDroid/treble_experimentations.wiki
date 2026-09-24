@@ -40,6 +40,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|15 Sep|Lineage23.2|ohotnik.88|[Download](https://mega.nz/folder/aGQ0BB7S#rYetdegc5CCV6r_fUzYL9g)|Closed|a64/ARM64|Aug 2026|
 |23 Sept|BaiKalOS V16.2|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|Sep 2026|
 |22 Sept|crDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/crdroid_gsi_treble)|ARM64|June 2026|
 |20 Sept|AxionOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|July 2026|
