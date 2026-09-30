@@ -23,7 +23,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |20 Sept|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/ProjectInfinity-X_gsi)|ARM64|Sept 2026|
 |20 Sept|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/Lunaris-AOSP_gsi)|ARM64|Sept 2026|
-|20 Sept|WitAqua|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2026-01-30)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Nov 2025|
+|20 Sept|WitAqua|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2026-01-30)|[GitHub](https://github.com/Doze-off/WitAqua_treble)|ARM64|Sept 2026|
 |16 Sept|BestGSI|Amintum|[Download](https://github.com/amintum/BestGSI/releases/latest)|[GitHub](https://github.com/amintum/BestGSI)|ARM64|Jun 2026|
 |07 Sept|MistOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Mist-OS_gsi/releases)|[GitHub](https://github.com/Doze-off/Mist-OS_gsi/releases)|ARM64|May 2026|
 |20 Jul|DerpFest|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Derpfest_treble/releases)|[GitHub](https://github.com/Doze-off/Derpfest_treble)|ARM64|Jul 2026|
@@ -42,9 +42,9 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |01 Oct|eOS4.4|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|Sept 2026|
 |23 Sept|BaiKalOS V16.2|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|Sept 2026|
-|22 Sept|crDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/crdroid_gsi_treble)|ARM64|Jun 2026|
-|20 Sept|AxionOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Jul 2026|
-|20 Sept|Evolution X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|Jul 2026|
+|22 Sept|crDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/crdroid_gsi_treble)|ARM64|Sept 2026|
+|20 Sept|AxionOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Sept 2026|
+|20 Sept|Evolution X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases)|[GitHub](https://github.com/Doze-off/EvoX_treble)|ARM64|Sept 2026|
 |18 Sept|Lineage23.2-SU-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Sept 2026|
 |16 Sept|Lineage23.2-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Sept 2026|
 |15 Sept|Lineage23.2|ohotnik.88|[Download](https://mega.nz/folder/aGQ0BB7S#rYetdegc5CCV6r_fUzYL9g)|Closed|a64/ARM64|Aug 2026|
