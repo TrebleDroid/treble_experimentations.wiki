@@ -53,6 +53,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |8 Sept|PresenceOS-Pilot|Paul|[Download](https://mega.nz/file/OQ00DDgY#cM7G__zifGbSg8Vqo9UwlnFYg2LA9ZuqajL2-LbA3Ck)|Closed|ARM64|Jun 2026|
 |16 Aug|Project CiRCLE|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Project-CiRCLE_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/Project-CiRCLE_gsi)|ARM64|Jul 2026|
 |16 Aug|AyakaUI|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/AyakaUI_GSI/releases/latest)|[GitHub](https://github.com/Doze-off/AyakaUI_GSI)|ARM64|Jul 2026|
+|12 Aug|Project Sakura|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectSakura_gsi/releases)|[GitHub](https://github.com/Doze-off/ProjectSakura_gsi)|ARM64|May 2026|
 |13 Jul|AxionOS 2.7|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/AxionOS_GSI/releases/tag/AxionOS-2.7-20260711)|[GitHub](https://github.com/itisFarzin/AxionOS_GSI)|ARM64|Jul 2026|
 |11 Jul|VoltageOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases)|[GitHub](https://github.com/Doze-off/voltage_a16_treble)|ARM64|Jul 2026|
 |10 Jul|Matrixx|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Matrixx_treble/releases)|[GitHub](https://github.com/Doze-off/Matrixx_treble)|ARM64|Jul 2026|
@@ -69,7 +70,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |02 May|AviumUI|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/AviumUI_gsi/releases)|[GitHub](https://github.com/Doze-off/AviumUI_gsi)|ARM64|May 2026|
 |01 May|BlissOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/blissOS_treble/releases)|[GitHub](https://github.com/Doze-off/blissOS_treble)|ARM64|May 2026|
 |01 May|AICP|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/AICP_treble/releases)|[GitHub](https://github.com/Doze-off/AICP_treble)|ARM64|May 2026|
-|12 Aug|Project Sakura|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectSakura_gsi/releases)|[GitHub](https://github.com/Doze-off/ProjectSakura_gsi)|ARM64|May 2026|
 |05 Mar|LumineDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/luminedroid_gsi/releases)|[GitHub](https://github.com/Doze-off/luminedroid_gsi)|ARM64|Mar 2026|
 |12 Jan|EuclidOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EuclidOS_gsi/releases/tag/2026-01-11)|[GitHub](https://github.com/Doze-off/EuclidOS_gsi)|ARM64|Sept 2025|
 |19 Dec|VoltageOS|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/VoltageOS_GSI/releases/tag/voltageos-5.3-20251219)|[GitHub](https://github.com/itisFarzin/VoltageOS_GSI)|ARM64|Nov 2025|
