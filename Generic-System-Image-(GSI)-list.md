@@ -71,6 +71,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |01 May|AICP|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/AICP_treble/releases)|[GitHub](https://github.com/Doze-off/AICP_treble)|ARM64|May 2026|
 |12 Aug|Project Sakura|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectSakura_gsi/releases)|[GitHub](https://github.com/Doze-off/ProjectSakura_gsi)|ARM64|May 2026|
 |05 Mar|LumineDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/luminedroid_gsi/releases)|[GitHub](https://github.com/Doze-off/luminedroid_gsi)|ARM64|Mar 2026|
+|12 Jan|EuclidOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EuclidOS_gsi/releases/tag/2026-01-11)|[GitHub](https://github.com/Doze-off/EuclidOS_gsi)|ARM64|Sept 2025|
 |19 Dec|VoltageOS|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/VoltageOS_GSI/releases/tag/voltageos-5.3-20251219)|[GitHub](https://github.com/itisFarzin/VoltageOS_GSI)|ARM64|Nov 2025|
 |07 May|Clover|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_clover_patches/releases/tag/v20260507)|[GitHub](https://github.com/ChonDoit/treble_clover_patches)|ARM64|Apr 2025|
 |23 Nov|SunDroid|Dtyaa|[Download](https://drive.google.com/file/d/1TyDXFXWlwP2zCDGKglQK8zWYy75YugSy/view?usp=sharing)|Closed|ARM64 (EROFS Only)|? 2025|
