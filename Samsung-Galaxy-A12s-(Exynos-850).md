@@ -113,7 +113,7 @@ If you have issues, talk to us: https://t.me/a12schat
 
 ## GSIs that are supported for A12 Exynos
 
-Table Updated: `October 2, 2026 09:40 PM : GMT +8`
+Table Updated: `October 2, 2026 03:30 AM : GMT +8`
 
 | GSI | Maintainer | Suitable for daily use | Root-friendly | Download | Kernel Recommendations |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -122,7 +122,7 @@ Table Updated: `October 2, 2026 09:40 PM : GMT +8`
 |[Evolution X (Android 16)](https://github.com/Doze-off/EvoX_treble) | Doze-off |✔️ | ✔️ | [Download](https://github.com/Doze-off/EvoX_treble/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/
 |[crDroid (Android 14)](https://github.com/naz664/crDroid_gsi)| Nazim | ✔️ | ✔️ | [Download](https://github.com/naz664/crDroid_gsi/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/
 |[crDroid (Android 16)](https://github.com/Doze-off/crdroid_gsi_treble)| Doze-off | ✔️ | ✔️ | [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
-|[Project Infinity X (Android 15/16)](https://github.com/Doze-off/ProjectInfinity-X_gsi)| Doze-off | ✔️ | ✔️ | [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
+|[Project Infinity X (Android 15/16)](https://github.com/Doze-off/ProjectInfinity-X_gsi)| Doze-off | ✔️ | ✔️ | [Download A15](https://github.com/Doze-off/manifest/releases/latest) [Download A16](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
 |[Lunaris-AOSP (Android 16)](https://github.com/Doze-off/Lunaris-AOSP_gsi)| Doze-off | ✔️ | ✔️ | [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/latest) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
 |[AlphaDroid (Android 16)](https://github.com/Doze-off/Alphadroid_gsi)| Doze-off | ✔️ | ✔️ | [Download](https://github.com/Doze-off/Alphadroid_gsi/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
 |[AviumUI](https://github.com/Doze-off/AviumUI_gsi)| Doze-off | ✔️ | ✔️ | [Download](https://github.com/Doze-off/AviumUI_gsi/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
