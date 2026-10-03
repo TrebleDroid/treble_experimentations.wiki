@@ -42,6 +42,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |01 Oct|eOS4.4|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|Sept 2026|
+|30 Sept|AxionOS 2.8|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/AxionOS_GSI/releases/tag/AxionOS-2.8-20260930)|[GitHub](https://github.com/itisFarzin/AxionOS_GSI)|ARM64|Sept 2026|
 |23 Sept|BaiKalOS V16.2|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|Sept 2026|
 |22 Sept|crDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/crdroid_gsi_treble)|ARM64|Sept 2026|
 |20 Sept|AxionOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/axion_aosp)|ARM64|Sept 2026|
