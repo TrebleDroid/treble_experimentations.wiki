@@ -142,7 +142,8 @@ Table Updated: `October 8, 2026 01:35 AM : GMT +8`
 - Evolution X (Android 13)
 - LineageOS (Android 14/15)
 - Project Elixir
-- EverestOS<br>
+- EverestOS
+- Project Shinkai (large image problem)<br>
 ...and more (to be specified here)
 
 ### Reminders:
