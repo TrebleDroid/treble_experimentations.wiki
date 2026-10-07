@@ -9,7 +9,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|07 Oct|Infinity X|Kyros70|[Download](https://github.com/Kyros70/InfinityX_treble/releases)|[GitHub](https://github.com/Kyros70/InfinityX_treble)|ARM64|Oct 2026|
 |05 Oct|RestlessOS (QPR0)|cawilliamson|[Telegram](https://t.me/restlessos) / [Download](https://github.com/cawilliamson/treble_restlessos/releases/) / [Mirror](https://build.chrisaw.io/)|[GitHub](https://github.com/cawilliamson/treble_restlessos)|ARM64|Oct 2026|
 |17 Sept|Google GSI (QPR1)|Google|[Download GMS](https://googledownloads.cn/developers/android/cinnamonbun/images/gsi/gsi_gms_arm64-exp-CP3A.260905.010-16176746-d55d64aa.zip) / [Download NO GMS](https://googledownloads.cn/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-CP3A.260905.010-16176746-4a869a69.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Sept 2026|
 |16 Jul|Google GSI (QPR2 beta)|Google|[Download GMS](https://dl.google.com/developers/android/cinnamonbun/images/gsi/gsi_gms_arm64-exp-CP41.260701.005-15834971-d6664f6a.zip) / [Download NO GMS](https://dl.google.com/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-CP41.260701.005-15834971-eaf198c8.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jul 2026|
@@ -19,6 +18,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|07 Oct|Infinity X|Kyros70|[Download](https://github.com/Kyros70/InfinityX_treble/releases)|[GitHub](https://github.com/Kyros70/InfinityX_treble)|ARM64|Oct 2026|
 |06 Oct|Evolution X|Kyros70|[Download](https://github.com/Kyros70/Evolution_treble/releases)|[GitHub](https://github.com/Kyros70/Evolution_treble)|ARM64|Sept 2026|
 
 ## Official Android 16
