@@ -113,7 +113,7 @@ If you have issues, talk to us: https://t.me/a12schat
 
 ## GSIs that are supported for A12 Exynos
 
-Table Updated: `October 8, 2026 01:30 AM : GMT +8`
+Table Updated: `October 8, 2026 01:35 AM : GMT +8`
 
 | GSI | Maintainer | Suitable for daily use | Root-friendly | Download | Kernel Recommendations |
 |:-:|:-:|:-:|:-:|:-:|:-:|
