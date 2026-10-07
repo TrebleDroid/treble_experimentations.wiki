@@ -18,7 +18,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|07 Oct|Infinity X|Kyros70|[Download](https://github.com/Kyros70/InfinityX_treble/releases)|[GitHub](https://github.com/Kyros70/InfinityX_treble)|ARM64|Oct 2026|
+|07 Oct|Infinity X|Kyros70|[Download](https://github.com/Kyros70/InfinityX_treble/releases)|[GitHub](https://github.com/Kyros70/InfinityX_treble)|ARM64|Sept 2026|
 |06 Oct|Evolution X|Kyros70|[Download](https://github.com/Kyros70/Evolution_treble/releases)|[GitHub](https://github.com/Kyros70/Evolution_treble)|ARM64|Sept 2026|
 
 ## Official Android 16
