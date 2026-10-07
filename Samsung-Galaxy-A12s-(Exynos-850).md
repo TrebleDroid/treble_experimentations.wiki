@@ -113,7 +113,7 @@ If you have issues, talk to us: https://t.me/a12schat
 
 ## GSIs that are supported for A12 Exynos
 
-Table Updated: `October 8, 2026 01:35 AM : GMT +8`
+Table Updated: `October 8, 2026 02:50 AM : GMT +8`
 
 | GSI | Maintainer | Suitable for daily use | Root-friendly | Download | Kernel Recommendations |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -130,6 +130,7 @@ Table Updated: `October 8, 2026 01:35 AM : GMT +8`
 |[AviumUI](https://github.com/Doze-off/AviumUI_gsi)| Doze-off | ✔️ | ✔️ | [Download](https://github.com/Doze-off/AviumUI_gsi/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
 |[Project CiRCLE](https://github.com/Doze-off/Project-CiRCLE_gsi)| Doze-off | ✔️ | ✔️ | [Download](https://github.com/Doze-off/Project-CiRCLE_gsi/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
 |[RestlessOS](https://github.com/cawilliamson/treble_restlessos)| cawilliamson | ✔️ | ✔️ | [Download](https://github.com/cawilliamson/treble_restlessos/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
+|[BestGSI](https://github.com/amintum/BestGSI)| Amintum | ✔️ | ✔️ | [Download](https://github.com/amintum/BestGSI/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
 |[Pixel Experience](https://forum.xda-developers.com/t/gsi-unofficial-12-pixel-experience.4354695/)| ponces | ✔️ | ❌ (bootlooping) | [Non-Plus](https://github.com/ponces/treble_build_pe/releases/#release-v2023.09.14) / [Plus](https://github.com/ponces/treble_build_pe/releases/#release-v2023.09.14-plus) | [Physwizz Kernel](https://t.me/a127f_res/445)
 |[PixelOS (Android 14)](https://github.com/MisterZtr/PixelOS_gsi)| MisterZtr | ✔️ | ✔️ | [Download](https://github.com/MisterZtr/PixelOS_gsi/releases) | [Physwizz Kernel](https://t.me/a127f_res/445)
 |[Miku UI (Android 14)](https://github.com/xiaoleGun/treble_build_miku)| xiaoleGun | ✔️ | ✔️ | [Download](https://github.com/xiaoleGun/treble_build_miku/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)
@@ -143,7 +144,7 @@ Table Updated: `October 8, 2026 01:35 AM : GMT +8`
 - LineageOS (Android 14/15)
 - Project Elixir
 - EverestOS
-- Project Shinkai (large image problem)<br>
+- Project Shinkai<br>
 ...and more (to be specified here)
 
 ### Reminders:
