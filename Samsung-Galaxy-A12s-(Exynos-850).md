@@ -120,6 +120,7 @@ Table Updated: `October 8, 2026 02:50 AM : GMT +8`
 |[LineageOS 20 (Light/TD)](https://sourceforge.net/projects/andyyan-gsi/files/) | AndyYan | ✔️ | ✔️ | [Light Build](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/) / [TD Build](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/) | [Physwizz Kernel](https://t.me/a127f_res/445)
 |[Evolution X (Android 14/15)](https://github.com/mytja/treble_evo) | mytja |✔️ | ✔️ | [Download](https://github.com/mytja/treble_evo/releases/tag/20250422) / [Mirror](https://git.severkar.eu/mytja/treble_evo/releases) | [Physwizz Kernel](https://t.me/a127f_res/445)
 |[Evolution X (Android 16)](https://github.com/Doze-off/EvoX_treble) | Doze-off |✔️ | ✔️ | [Download](https://github.com/Doze-off/EvoX_treble/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)
+|[Evolution X (Android 17)](https://github.com/Kyros70/Evolution_treble)| Kyros75 | ✔️ | ✔️ | [Download](https://github.com/Kyros70/Evolution_treble/releases/latest) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
 |[crDroid (Android 14)](https://github.com/naz664/crDroid_gsi)| Nazim | ✔️ | ✔️ | [Download](https://github.com/naz664/crDroid_gsi/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)
 |[crDroid (Android 15)](https://github.com/Doze-off/android_crdroid)| Doze-off | ✔️ | ✔️ | [Download](https://github.com/Doze-off/android_crdroid/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
 |[crDroid (Android 16)](https://github.com/Doze-off/crdroid_gsi_treble)| Doze-off | ✔️ | ✔️ | [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases) | Stock/[Physwizz Kernel](https://t.me/a127f_res/445)/[Maowzza](https://t.me/daidozbombdiscussions/282)
@@ -150,6 +151,7 @@ Table Updated: `October 8, 2026 02:50 AM : GMT +8`
 ### Reminders:
 
 - Android 15 GSIs would probably bootloop (in my case)
+- Some Android 17 GSIs have no GMS (Vanilla build)
 - Most GSIs may not work (unlike other android devices)
 - If you did the steps right and still not booted, it's a GSI problem
 - There may be split archives in the host link, download all 7z files to extract super tarfile<br>
