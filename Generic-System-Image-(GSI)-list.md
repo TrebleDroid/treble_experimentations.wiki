@@ -19,6 +19,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| 29 Oct | LineageOS 24.0 | [Aizner](https://github.com/eyzner) | [Download](https://github.com/eyzner/LineageOS-GSI/releases/tag/lineage-24.0-20261029) | Not published yet | ARM64 | Oct 2026 |
 
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
