@@ -103,7 +103,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|30 Sept|eOS4.4|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/15/) / [e Forum](https://community.e.foundation/t/unofficial-gsi-android-15/71674)|Closed|ARM64|Sept 2026|
+|30 Oct|eOS4.4|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/15/) / [e Forum](https://community.e.foundation/t/unofficial-gsi-android-15/71674)|Closed|ARM64|Oct 2026|
 |05 Aug|crDroid 11.17|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|Aug 2026|
 |05 Jan|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.01.05-lineage22.2)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Dec 2025|
 |17 Jul|VoltageOS (End of Life)|chrisaw|[Download](https://github.com/cawilliamson/treble_voltage/releases/tag/4.5-20250717.114637)|[GitHub](https://github.com/cawilliamson/treble_voltage)|ARM64 - Binder|Jun 2025|
@@ -134,7 +134,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Latest Android 12, 13, 14 GSIs
 |Updated|Version|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|30 Sept|14|eOS4.4|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/)|Closed|ARM64|Sept 2026|
+|30 Oct|14|eOS4.4|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/)|Closed|ARM64|Oct 2026|
 |20 Jul|14|iodéOS|iodé.tech|[Download release](https://gitlab.iode.tech/ota/release/-/tree/master/gsi) / [Download beta](https://gitlab.iode.tech/ota/betas)|[GitLab](https://gitlab.iode.tech/os/public/manifests/android)|ARM64|Sept 2025|
 |04 Jan|14|PhantomAOSP |imphantomxd| [Download](https://github.com/imphantomxd/PhantomAOSP/releases/tag/v2026.01.04)|Closed|ARM64|?|
 |28 Dec|13|Pixel Experience Plus|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_peplus_patches/releases/latest)|[GitHub](https://github.com/ChonDoit/treble_peplus_patches)|ARM64|Dec 2025|
