@@ -92,6 +92,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|02 Nov|AstralOS|bearbeing|[Telegram](https://t.me/+lRYgKvE7l-hiZGE0) / [Download](https://drive.usercontent.google.com/download?id=1theKS_LCAfdCmIhu6_GvQiXRUMc_4KhF&export=download&authuser=0)|[GitHub](https://github.com/olaffx)|ARM64|Oct 2026|
 |07 Dec|MurasakiOS (End of Life)|AndroDumb|[Telegram](https://t.me/bendygsichat/1422)|Closed|ARM64|Jun 2025|
 |15 Jul|DerpFest (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-07-15)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Jul 2025|
 |12 Jul|Infinity X (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/manifest/releases/tag/2025-07-12)|[GitHub](https://github.com/Doze-off/manifest)|ARM64|Jul 2025|
