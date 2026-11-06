@@ -1,9 +1,10 @@
 # 📱 Xiaomi POCO X7 PRO - rodin
 
 ## Tested images
-[LineageOS 23.2 (2026-09-12)](https://mega.nz/file/8dhjgQCY#aZM_-lObPjHg209QGPGj5JLLjxpPb8Ngn4beFsSFP2E) (EROFS + GAPPS, self-compiled (MisterZtr's repo))
 
 [LineageOS 23.2 (2026-10-09)](https://mega.nz/file/ZYJxDArK#GScP_KF3SKfL3vIp7gNyxBMj9Q8wfq7SsZLkNrzkmGo) (EROFS + GAPPS, self-compiled (MisterZtr's repo))
+
+[LineageOS 23.2 (2026-11-05)](https://mega.nz/file/hcACySzZ#L0J5azWbKwaRgNsUCISTl1PdD6Iae86N91jiQyDAdyI) (EROFS + GAPPS, self-compiled (MisterZtr's repo))
 
 Working fine, but there are some MAJOR bugs.
 
