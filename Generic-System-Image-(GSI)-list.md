@@ -19,9 +19,9 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|09 Nov | VELIQEN OS17 | Aizner | [Download](https://github.com/eyzner/VELIQEN-OS/releases) / [Russia Mirror](https://disk.yandex.ru/d/TNq-34a1-y91VQ) | [GitHub](https://github.com/eyzner/VELIQEN-OS) | ARM64 | Oct 2026 |
-|09 Nov|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://gofile.io/d/ILFioRt9)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Oct 2026|
-| 04 Nov | LineageOS 24.0 | Aizner | [Download](https://github.com/eyzner/LineageOS-GSI/releases) / [Screenshots](https://github.com/eyzner/LineageOS-GSI#screenshots) | [GitHub](https://github.com/eyzner/LineageOS-GSI) | ARM64 | Oct 2026 |
+|09 Nov|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://gofile.io/d/MaxrvUWw)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Oct 2026|
+|09 Nov| VELIQEN OS17 | Aizner | [Download](https://github.com/eyzner/VELIQEN-OS/releases) / [Russia Mirror](https://disk.yandex.ru/d/TNq-34a1-y91VQ) | [GitHub](https://github.com/eyzner/VELIQEN-OS) | ARM64 | Oct 2026 |
+ 04 Nov| LineageOS 24.0 | Aizner | [Download](https://github.com/eyzner/LineageOS-GSI/releases) / [Screenshots](https://github.com/eyzner/LineageOS-GSI#screenshots) | [GitHub](https://github.com/eyzner/LineageOS-GSI) | ARM64 | Oct 2026 |
 
 ## Official Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
