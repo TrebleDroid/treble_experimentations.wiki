@@ -47,13 +47,13 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|19 Nov|BaiKalOS|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|Nov 2026|
 |18 Nov|Lineage23.2-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Nov 2026|
 |16 Nov|eOS4.5|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|Nov 2026|
 |17 Oct|AxionOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
 |09 Oct|Lineage23.2-SU|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Oct 2026|
 |07 Oct|Project Shinkai (test build)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://gofile.io/d/gfHs1YZx)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Aug 2026|
 |30 Sept|AxionOS 2.8|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/AxionOS_GSI/releases/tag/AxionOS-2.8-20260930)|[GitHub](https://github.com/itisFarzin/AxionOS_GSI)|ARM64|Sept 2026|
-|23 Sept|BaiKalOS V16.2|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|Sept 2026|
 |22 Sept|crDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
 |20 Sept|Evolution X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
 |15 Sept|Lineage23.2|ohotnik.88|[Download](https://mega.nz/folder/aGQ0BB7S#rYetdegc5CCV6r_fUzYL9g)|Closed|a64/ARM64|Aug 2026|
