@@ -40,7 +40,7 @@ Untested: Jack, PTP, USB tethering
 
 ***
 
-Tested by: arimotofu - SM-A022F, Android 11, 21/4/2026
+Tested by: Dazath - SM-A022F, Android 11, 21/4/2026
 
 GSIs tested:
 - [lineage-18.1-20240121-UNOFFICIAL-a64_bvS](https://sourceforge.net/projects/andyyan-gsi/files/lineage-18.x/lineage-18.1-20240121-UNOFFICIAL-a64_bvS.img.xz/download)
