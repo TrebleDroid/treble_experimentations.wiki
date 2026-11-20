@@ -25,7 +25,7 @@ Everything works as normal with full functionality from the stock firmware excep
 
 - Mobile data
 - MMS
-- Bluetooth (if it doesn't work, select Mediatek in Misc features, Bluetooth workarounds)
+- Bluetooth (if it doesn't work, select Mediatek in Misc features -> Bluetooth workarounds)
 - Offline charging (depends on the GSI)
 - Touch (doesn't work after turning off the screen)
 - Light sensor (doesn't show auto-brightness in settings)
