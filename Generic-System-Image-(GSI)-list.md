@@ -9,6 +9,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|21 Nov|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2026-11-20)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |02 Nov|RestlessOS (QPR0)|cawilliamson|[Telegram](https://t.me/restlessos)  [Download](https://github.com/cawilliamson/treble_restlessos/releases/) / [Mirror](https://build.chrisaw.io/)|[GitHub](https://github.com/cawilliamson/treble_restlessos)|ARM64|Oct 2026|
 |02 Sept|Google GSI (QPR3 Beta)|Google|[Download GMS](https://googledownloads.cn/developers/android/cinnamonbun/images/gsi/gsi_gms_arm64-exp-DP11.260918.006-16451184-028aa375.zip) / [Download NO GMS](https://googledownloads.cn/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-DP11.260918.006-16451184-ea6995a5.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Sept 2026|
 |17 Sept|Google GSI (QPR1)|Google|[Download GMS](https://googledownloads.cn/developers/android/cinnamonbun/images/gsi/gsi_gms_arm64-exp-CP3A.260905.010-16176746-d55d64aa.zip) / [Download NO GMS](https://googledownloads.cn/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-CP3A.260905.010-16176746-4a869a69.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Sept 2026|
@@ -19,7 +20,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|19 Nov|Infinity X (test build)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [GApps](https://gofile.io/d/dTAIUmp2) / [Vanilla](https://gofile.io/d/cZ7ybco3)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |17 Nov|Veliqen OS|Aizner|[Download](https://github.com/eyzner/VELIQEN-OS/releases) / [Russia Mirror EXT4](https://disk.yandex.ru/d/kjSo6YptKlg05A) / [Russia Mirror EROFS](https://disk.yandex.ru/d/750Yqlf8bF-dqg) |[GitHub](https://github.com/eyzner/VELIQEN-OS)|ARM64|Nov 2026|
 |07 Nov|LineageOS|AndyYan|[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-pure-userdebug/lineage-24.0-20261107-UNOFFICIAL-gsi_arm64.img.gz/download)|Closed|ARM64|Oct 2026|
 |04 Nov|LineageOS 24.0|Aizner|[Download](https://github.com/eyzner/LineageOS-GSI/releases) / [Screenshots](https://github.com/eyzner/LineageOS-GSI#screenshots)|[GitHub](https://github.com/eyzner/LineageOS-GSI)|ARM64|Oct 2026|
