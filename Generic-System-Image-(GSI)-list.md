@@ -28,7 +28,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |28 Oct|MindOS|brcwn|[Download](https://drive.usercontent.google.com/download?id=1QsKNUtCI_y29v1GSdeKXyjCnNZn6V1HK&export=download&authuser=0)|[GitHub](https://github.com/MindOS-Official)|ARM64|Sept 2026|
-|24 Oct|BestGSI|Amintum|[Download](https://github.com/amintum/BestGSI/releases/latest)|[GitHub](https://github.com/amintum/BestGSI)|ARM64|Jun 2026|
+|24 Oct|BestGSI|Amintum|[Download](https://github.com/amintum/BestGSI/releases/tag/20261024)|[GitHub](https://github.com/amintum/BestGSI)|ARM64|Jun 2026|
 |20 Sept|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
 |20 Sept|Lunaris-AOSP|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases/latest)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
 |20 Sept|WitAqua|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/WitAqua_treble/releases/tag/2026-01-30)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
