@@ -21,7 +21,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|17 Nov|Veliqen OS|Aizner|[Download](https://github.com/eyzner/VELIQEN-OS/releases) / [Russia Mirror EXT4](https://disk.yandex.ru/d/kjSo6YptKlg05A) / [Russia Mirror EROFS](https://disk.yandex.ru/d/750Yqlf8bF-dqg) |[GitHub](https://github.com/eyzner/VELIQEN-OS)|ARM64|Nov 2026|
+|17 Nov|Veliqen OS|Aizner|[Download](https://github.com/eyzner/VELIQEN-OS/releases) / [Telegram](https://t.me/veliqen) |[GitHub](https://github.com/eyzner/VELIQEN-OS)|ARM64|Nov 2026|
 |07 Nov|LineageOS|AndyYan|[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-pure-userdebug/lineage-24.0-20261107-UNOFFICIAL-gsi_arm64.img.gz/download)|Closed|ARM64|Oct 2026|
 |04 Nov|LineageOS 24.0|Aizner|[Download](https://github.com/eyzner/LineageOS-GSI/releases) / [Screenshots](https://github.com/eyzner/LineageOS-GSI#screenshots)|[GitHub](https://github.com/eyzner/LineageOS-GSI)|ARM64|Oct 2026|
 
