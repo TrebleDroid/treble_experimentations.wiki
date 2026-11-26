@@ -48,9 +48,9 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 16
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|25 Nov|eOS4.6|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|Nov 2026|
 |19 Nov|BaiKalOS|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|Nov 2026|
 |18 Nov|Lineage23.2-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Nov 2026|
-|16 Nov|eOS4.5|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|Nov 2026|
 |17 Oct|AxionOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
 |09 Oct|Lineage23.2-SU|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Oct 2026|
 |07 Oct|Project Shinkai (test build)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://gofile.io/d/gfHs1YZx)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Aug 2026|
@@ -108,7 +108,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|16 Nov|eOS4.5|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/15/) / [e Forum](https://community.e.foundation/t/unofficial-gsi-android-15/71674)|Closed|ARM64|Nov 2026|
+|25 Nov|eOS4.6|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/15/) / [e Forum](https://community.e.foundation/t/unofficial-gsi-android-15/71674)|Closed|ARM64|Nov 2026|
 |05 Aug|crDroid 11.17|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|Aug 2026|
 |05 Jan|LineageOS|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.01.05-lineage22.2)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|Dec 2025|
 |17 Jul|VoltageOS (End of Life)|chrisaw|[Download](https://github.com/cawilliamson/treble_voltage/releases/tag/4.5-20250717.114637)|[GitHub](https://github.com/cawilliamson/treble_voltage)|ARM64 - Binder|Jun 2025|
@@ -139,7 +139,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Latest Android 12, 13, 14 GSIs
 |Updated|Version|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|16 Nov|14|eOS4.5|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/)|Closed|ARM64|Nov 2026|
+|24 Nov|14|eOS4.6|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/)|Closed|ARM64|Nov 2026|
 |20 Jul|14|iodéOS|iodé.tech|[Download release](https://gitlab.iode.tech/ota/release/-/tree/master/gsi) / [Download beta](https://gitlab.iode.tech/ota/betas)|[GitLab](https://gitlab.iode.tech/os/public/manifests/android)|ARM64|Sept 2025|
 |04 Jan|14|PhantomAOSP |imphantomxd| [Download](https://github.com/imphantomxd/PhantomAOSP/releases/tag/v2026.01.04)|Closed|ARM64|?|
 |28 Dec|13|Pixel Experience Plus|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_peplus_patches/releases/latest)|[GitHub](https://github.com/ChonDoit/treble_peplus_patches)|ARM64|Dec 2025|
