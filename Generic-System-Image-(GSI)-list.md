@@ -9,7 +9,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|21 Nov|BestGSI|Amintum|[Download](https://github.com/amintum/BestGSI/releases/tag/17QPR0)|[GitHub](https://github.com/amintum/BestGSI)|ARM64|Oct 2026|
+|21 Nov|BestGSI (Beta)|Amintum|[Download](https://github.com/amintum/BestGSI/releases/tag/17QPR0)|[GitHub](https://github.com/amintum/BestGSI)|ARM64|Oct 2026|
 |20 Nov|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2026-11-20)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |02 Nov|RestlessOS|cawilliamson|[Telegram](https://t.me/restlessos)  [Download](https://github.com/cawilliamson/treble_restlessos/releases/) / [Mirror](https://build.chrisaw.io/)|[GitHub](https://github.com/cawilliamson/treble_restlessos)|ARM64|Oct 2026|
 |02 Sept|Google GSI (QPR3 Beta)|Google|[Download GMS](https://googledownloads.cn/developers/android/cinnamonbun/images/gsi/gsi_gms_arm64-exp-DP11.260918.006-16451184-028aa375.zip) / [Download NO GMS](https://googledownloads.cn/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-DP11.260918.006-16451184-ea6995a5.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Sept 2026|
