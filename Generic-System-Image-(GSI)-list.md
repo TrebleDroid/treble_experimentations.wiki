@@ -20,7 +20,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|29 Nov|MistOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://gofile.io/d/NECnSgwX)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
+|29 Nov|MistOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://gofile.io/d/xHBdHheq)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |29 Nov|Veliqen OS|Aizner|[Download](https://github.com/eyzner/VELIQEN-OS/releases) / [Telegram](https://t.me/veliqen) |[GitHub](https://github.com/eyzner/VELIQEN-OS)|ARM64|Nov 2026|
 |21 Nov|BestGSI|Amintum|[Download](https://github.com/amintum/BestGSI/releases/tag/17QPR0)|[GitHub](https://github.com/amintum/BestGSI)|ARM64|Oct 2026|
 |07 Nov|LineageOS|AndyYan|[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-pure-userdebug/lineage-24.0-20261107-UNOFFICIAL-gsi_arm64.img.gz/download)|Closed|ARM64|Oct 2026|
