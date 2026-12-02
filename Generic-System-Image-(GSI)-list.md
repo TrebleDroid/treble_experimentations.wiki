@@ -9,7 +9,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|01 Dec|MistOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Mist-OS_gsi/releases/tag/2026-12-01)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
+|01 Dec|MistOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Mist-OS_gsi/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |29 Nov|Veliqen OS|Aizner|[Download](https://github.com/eyzner/VELIQEN-OS/releases) / [Telegram](https://t.me/veliqen) |[GitHub](https://github.com/eyzner/VELIQEN-OS)|ARM64|Nov 2026|
 |27 Nov|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2026-11-27)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |02 Nov|RestlessOS|cawilliamson|[Telegram](https://t.me/restlessos)  [Download](https://github.com/cawilliamson/treble_restlessos/releases/) / [Mirror](https://build.chrisaw.io/)|[GitHub](https://github.com/cawilliamson/treble_restlessos)|ARM64|Oct 2026|
@@ -23,7 +23,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |02 Dec|crDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
-|01 Dec|Evolution X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2026-12-01)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
+|01 Dec|Evolution X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases/)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |21 Nov|BestGSI|Amintum|[Download](https://github.com/amintum/BestGSI/releases/tag/17QPR0)|[GitHub](https://github.com/amintum/BestGSI)|ARM64|Oct 2026|
 |07 Nov|LineageOS|AndyYan|[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-pure-userdebug/lineage-24.0-20261107-UNOFFICIAL-gsi_arm64.img.gz/download)|Closed|ARM64|Oct 2026|
 |04 Nov|LineageOS|Aizner|[Download](https://github.com/eyzner/LineageOS-GSI/releases) / [Screenshots](https://github.com/eyzner/LineageOS-GSI#screenshots)|[GitHub](https://github.com/eyzner/LineageOS-GSI)|ARM64|Oct 2026|
