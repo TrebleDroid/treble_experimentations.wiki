@@ -22,6 +22,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|04 Dec|DerpFest|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Derpfest_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Jul 2026|
 |02 Dec|crDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |01 Dec|Evolution X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases/)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |21 Nov|BestGSI|Amintum|[Download](https://github.com/amintum/BestGSI/releases/tag/17QPR0)|[GitHub](https://github.com/amintum/BestGSI)|ARM64|Oct 2026|
