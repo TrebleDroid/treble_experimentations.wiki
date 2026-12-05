@@ -5,6 +5,11 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 - *All images here **require a System-as-Root ("A/B") partition style**, unless otherwise specified through a column.*
 
 
+## Official Trash OS Builds
+|Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|05 Dec|Veliqen OS|Aizner|[Download](https://github.com/eyzner/VELIQEN-OS/releases) / [Telegram](https://t.me/veliqen) |[GitHub](https://github.com/eyzner/VELIQEN-OS)|ARM64|Nov 2026|
+
 
 ## Official Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
@@ -138,11 +143,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |21 Mar|Miku UI|yukineko2233|[Download](https://github.com/yukineko2233/treble_build_miku/releases)|[GitHub](https://github.com/yukineko2233/treble_build_miku)|ARM64|Mar 2025|
 |17 Nov|KLC OS|Kanagawa Yamada|[Telegram](https://t.me/KanagawaLabCom) / [Download](https://github.com/LoggingNewMemory/KLC_OS/releases)|[GitHub](https://github.com/LoggingNewMemory/KLC_OS/)|ARM64|Nov 2024|
 
-
-## Official Trash OS Builds
-|Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|05 Dec|Veliqen OS|Aizner|[Download](https://github.com/eyzner/VELIQEN-OS/releases) / [Telegram](https://t.me/veliqen) |[GitHub](https://github.com/eyzner/VELIQEN-OS)|ARM64|Nov 2026|
 
 ## Latest Android 12, 13, 14 GSIs
 |Updated|Version|Image|Maintainer|Links|Sources|Architecture|Security|
