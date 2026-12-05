@@ -8,12 +8,11 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official 🗑️
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-https://github.com/psychejang05
+|05 Dec|Veliqen OS|Aizner|[Download](https://github.com/eyzner/VELIQEN-OS/releases) / [Telegram](https://t.me/veliqen) |[GitHub](https://github.com/eyzner/VELIQEN-OS)|ARM64|Nov 2026|
 
 ## Official Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|05 Dec|Veliqen OS|Aizner|[Download](https://github.com/eyzner/VELIQEN-OS/releases) / [Telegram](https://t.me/veliqen) |[GitHub](https://github.com/eyzner/VELIQEN-OS)|ARM64|Nov 2026|
 |05 Dec|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |01 Dec|MistOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Mist-OS_gsi/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |02 Nov|RestlessOS|cawilliamson|[Telegram](https://t.me/restlessos)  [Download](https://github.com/cawilliamson/treble_restlessos/releases/) / [Mirror](https://build.chrisaw.io/)|[GitHub](https://github.com/cawilliamson/treble_restlessos)|ARM64|Oct 2026|
