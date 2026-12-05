@@ -139,6 +139,11 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |17 Nov|KLC OS|Kanagawa Yamada|[Telegram](https://t.me/KanagawaLabCom) / [Download](https://github.com/LoggingNewMemory/KLC_OS/releases)|[GitHub](https://github.com/LoggingNewMemory/KLC_OS/)|ARM64|Nov 2024|
 
 
+## Official Trash OS Builds
+|Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|05 Dec|Veliqen OS|Aizner|[Download](https://github.com/eyzner/VELIQEN-OS/releases) / [Telegram](https://t.me/veliqen) |[GitHub](https://github.com/eyzner/VELIQEN-OS)|ARM64|Nov 2026|
+
 ## Latest Android 12, 13, 14 GSIs
 |Updated|Version|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
