@@ -1,4 +1,4 @@
-This page covered all supported Android devices under Lenovo brand, including Motorola and NEC.
+This page covered all supported Android devices under Lenovo brand, including Motorola, NEC and ZUK.
 
 |Device Name|Codename|Support from OEM|Image Type|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
@@ -84,3 +84,6 @@ This page covered all supported Android devices under Lenovo brand, including Mo
 |[[Motorola Razr 2022]]|oneli|✓|A/B|arm64|
 |[[Motorola Edge 40 Pro / X40]]|rtwo|✓|A/B|arm64|
 |[[Motorola One Fusion Plus]]|liber|✓|A/B|arm64|
+|[[ZUK Edge]]|z2x/z2151|X|A|arm64|
+|[[ZUK Z2 Pro]]|z2_row/z2121|X|A/B|arm64|
+|[[ZUK Z2 Plus]]|z2_plus/z2131|X|A/B|arm64|
