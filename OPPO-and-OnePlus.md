@@ -20,6 +20,7 @@
 |[[OnePlus Nord 2]]|denniz|✓|A/B|arm64|
 |[[OnePlus Nord 2T]]|karen|✓|A/B|arm64|
 |[[OnePlus Nord CE 5G]]|ebba|✓|A/B|arm64|
+|[[OnePlus Nord CE4 Lite and OPPO K12x 5G China]]|camry|✓|A/B|arm64|
 |[[OnePlus Nord N10]]|billie8 and billie8t|✓|A/B|arm64|
 |[[OnePlus Nord N20]]|gunnar|✓|A/B|arm64|
 |[[OnePlus Nord N100]]|billie2 and billie2t|✓|A/B|arm64|
