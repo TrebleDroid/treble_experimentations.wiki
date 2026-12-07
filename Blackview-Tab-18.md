@@ -318,4 +318,4 @@ Two options:
 - **trinineba-oss** — the [UMIDIGI G7 Tab Pro TrebleDroid wiki page](https://github.com/TrebleDroid/treble_experimentations/wiki/UMIDIGI-G7-Tab-Pro), which solved the vbmeta/TEE mystery
 - **LineageOS team**
 
-If this helped you, hit 👍 and please report your results (especially Bluetooth, GPS and SIM) below. I'd also like to add the Tab 18 to the TrebleDroid wiki once more people confirm it.
+If this helped you, please report your results (especially Bluetooth, GPS and SIM) in the [XDA thread](https://xdaforums.com/t/guide-gsi-lineageos-20-on-blackview-tab-18-mt6789-tested-working.4811872/).
