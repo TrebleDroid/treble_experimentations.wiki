@@ -8,7 +8,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Official Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|05 Dec|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
+|05 Dec|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Dec 2026|
 |01 Dec|MistOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Mist-OS_gsi/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |17 Nov|BlueOS (experimental)|m89wppy|[Download](https://github.com/m89wppy/BlueOS/releases/tag/v0.9.0-gsi-treble)|[GitHub](https://github.com/m89wppy/BlueOS)|ARM64|Nov 2026|
 |02 Nov|RestlessOS|cawilliamson|[Telegram](https://t.me/restlessos)  [Download](https://github.com/cawilliamson/treble_restlessos/releases/) / [Mirror](https://build.chrisaw.io/)|[GitHub](https://github.com/cawilliamson/treble_restlessos)|ARM64|Oct 2026|
