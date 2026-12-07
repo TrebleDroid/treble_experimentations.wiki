@@ -58,12 +58,12 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |07 Dec|Lineage23.2-MicroG|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Dec 2026|
 |25 Nov|eOS4.6|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/16/)|Closed|ARM64|Nov 2026|
 |19 Nov|BaiKalOS|anna-adnana|[Download](https://sourceforge.net/projects/crdroidos/files/GSI/)|Closed|ARM64|Nov 2026|
-|17 Oct|AxionOS (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/latest)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
+|17 Oct|AxionOS (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/axion_aosp/releases/tag/2026-10-17)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
 |09 Oct|Lineage23.2-SU|Colors|[Download](https://sourceforge.net/projects/lineageos-4-microg/files/GSI/16/)|Closed|ARM64|Oct 2026|
 |07 Oct|Project Shinkai (test build)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://gofile.io/d/gfHs1YZx)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Aug 2026|
 |30 Sept|AxionOS 2.8|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/AxionOS_GSI/releases/tag/AxionOS-2.8-20260930)|[GitHub](https://github.com/itisFarzin/AxionOS_GSI)|ARM64|Sept 2026|
-|22 Sept|crDroid (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
-|20 Sept|Evolution X (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
+|22 Sept|crDroid (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases/tag/2026-09-22)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
+|20 Sept|Evolution X (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases/tag/2026-09-20)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2026|
 |15 Sept|Lineage23.2|ohotnik.88|[Download](https://mega.nz/folder/aGQ0BB7S#rYetdegc5CCV6r_fUzYL9g)|Closed|a64/ARM64|Aug 2026|
 |14 Sept|BaiKalOS V16.2|ohotnik.88|[Download](https://mega.nz/folder/h7kSwQ7J#ZkRMpPY_J8DubuTedN-w1A)|Closed|a64/ARM64|Jun 2026|
 |8 Sept|PresenceOS-Pilot|Paul|[Download](https://mega.nz/file/OQ00DDgY#cM7G__zifGbSg8Vqo9UwlnFYg2LA9ZuqajL2-LbA3Ck)|Closed|ARM64|Jun 2026|
@@ -72,20 +72,18 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |12 Aug|Project Sakura (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectSakura_gsi/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|May 2026|
 |13 Jul|AxionOS 2.7|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/AxionOS_GSI/releases/tag/AxionOS-2.7-20260711)|[GitHub](https://github.com/itisFarzin/AxionOS_GSI)|ARM64|Jul 2026|
 |11 Jul|VoltageOS (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/voltage_a16_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Jul 2026|
-|10 Jul|Matrixx (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Matrixx_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Jul 2026|
+|10 Jul|Matrixx (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Matrixx_treble/releases#release-2026-07-10)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Jul 2026|
 |10 Jul|AlphaDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Alphadroid_gsi/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Jul 2026|
 |09 Jul|RisingOS-Revived (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Rising-revived_treble/releases/tag/2026-07-09)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Jul 2026|
 |23 Jun|crDroid (MisterZtr based)|Lost-Entrepreneur439|[Download](https://github.com/Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based/releases/latest)|[GitHub](https://github.com/Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based)|ARM64 - Binder|Jun 2026|
 |20 Jun|Lineage23.2 (MisterZtr based)|Lost-Entrepreneur439|[Download](https://github.com/Lost-Entrepreneur439/LineageOS-a64_gsi/releases/tag/2026-06-20)|[GitHub](https://github.com/Lost-Entrepreneur439/LineageOS-a64_gsi)|arm32/binder64|Jun 2026|
-|03 Jun|LineageOS (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/lineage_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|May 2026|
-|29 May|GenesisOS (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Genesis_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|May 2026|
+|03 Jun|LineageOS (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/lineage_treble/releases/tag/2026-06-03)|[GitHub](https://github.com/Doze-off/patches)|ARM64|May 2026|
+|29 May|GenesisOS (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Genesis_treble/releases/tag/2026-05-29)|[GitHub](https://github.com/Doze-off/patches)|ARM64|May 2026|
 |24 May|LineageOS 23.2|MisterZtr|[Download](https://github.com/MisterZtr/LineageOS_gsi/releases/tag/v2026.05.24-lineage23.2)|[GitHub](https://github.com/MisterZtr/LineageOS_gsi)|ARM64|May 2026|
-|11 Jun|Clover (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Clover_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Jun 2026|
-|17 May|YAAP (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/YAAP_treble/releases/latest)|[GitHub](https://github.com/Doze-off/patches)|ARM64|May 2026|
-|02 May|PixelOS (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/PixelOS_GSI_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|May 2026|
+|11 Jun|Clover (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Clover_treble/releases/tag/2026-06-11)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Jun 2026|
+|17 May|YAAP (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/YAAP_treble/releases/tag/2026-05-17)|[GitHub](https://github.com/Doze-off/patches)|ARM64|May 2026|
+|02 May|PixelOS (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/PixelOS_GSI_treble/releases#release-2026-06-28)|[GitHub](https://github.com/Doze-off/patches)|ARM64|May 2026|
 |02 May|AviumUI (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/AviumUI_gsi/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|May 2026|
-|01 May|BlissOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/blissOS_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|May 2026|
-|01 May|AICP|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/AICP_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|May 2026|
 |05 Mar|LumineDroid (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/luminedroid_gsi/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Mar 2026|
 |12 Jan|EuclidOS (End of Life)|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EuclidOS_gsi/releases/tag/2026-01-11)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Sept 2025|
 |19 Dec|VoltageOS|itisFarzin|[Telegram](https://t.me/itisFarzinBuilds) / [Download](https://github.com/itisFarzin/VoltageOS_GSI/releases/tag/voltageos-5.3-20251219)|[GitHub](https://github.com/itisFarzin/VoltageOS_GSI)|ARM64|Nov 2025|
