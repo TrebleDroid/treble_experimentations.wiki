@@ -30,7 +30,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |02 Dec|crDroid|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/crdroid_gsi_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |01 Dec|Evolution X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/EvoX_treble/releases/)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |07 Nov|LineageOS|AndyYan|[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-pure-userdebug/lineage-24.0-20261107-UNOFFICIAL-gsi_arm64.img.gz/download)|Closed|ARM64|Oct 2026|
-|04 Nov|LineageOS|Aizner|[Download](https://github.com/eyzner/LineageOS-GSI/releases) / [Screenshots](https://github.com/eyzner/LineageOS-GSI#screenshots)|[GitHub](https://github.com/eyzner/LineageOS-GSI)|ARM64|Oct 2026|
+|10 Nov|LineageOS|Aizner|[Download](https://github.com/eyzner/LineageOS-GSI/releases) / [Screenshots](https://github.com/eyzner/LineageOS-GSI#screenshots)|[GitHub](https://github.com/eyzner/LineageOS-GSI)|ARM64|Dec 2026|
 |27 Oct|Miku UI|Majokeiko|[Download](https://sourceforge.net/projects/divarelease/files/gsi_phone_arm64_Cinderella_A3/)|[Closed](https://github.com/keiko233/miku-ui-next/)|ARM64|Oct 2026|
 
 ## Official Android 16
