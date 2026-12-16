@@ -2,11 +2,9 @@
 
 ## Tested images
 
-[LineageOS 23.2 (2026-10-09)](https://mega.nz/file/ZYJxDArK#GScP_KF3SKfL3vIp7gNyxBMj9Q8wfq7SsZLkNrzkmGo) (EROFS + GAPPS, self-compiled (MisterZtr's repo))
+[LineageOS 24.0 (2026-12-15)](https://github.com/3Rr0rExE404/LineageOS_gsi/releases/tag/24.0-2026.12.15) (bgNE variant)
 
-[LineageOS 23.2 (2026-11-05)](https://mega.nz/file/hcACySzZ#L0J5azWbKwaRgNsUCISTl1PdD6Iae86N91jiQyDAdyI) (EROFS + GAPPS, self-compiled (MisterZtr's repo))
-
-Working fine, but there are some MAJOR bugs.
+Working fine, but there are some minor bugs.
 
 KernelSU Next root and Vector xposed works.
 
@@ -56,9 +54,10 @@ fastboot reboot
 | SIM / Data / Voice / IMS  | ✅     |      Works without MMS and legacy protocols                 |
 | WiFi                      | ✅     |      Works                                                  |
 | Bluetooth                 | ✅     |      Works                                                  |
-| Fingerprint               | ❌     |      Unable to enroll fingerprint                           |
+| Fingerprint               | ✅     |      Works                                                  |
 | NFC                       | ✅     |      Works                                                  |
 | 120 Hz display            | ✅     |      Works, see issues below                                |
+| Quick charge (PD)         | ✅     |      Works                                                  |
 | IR                        | ✅     |      Works                                                  |
 | Flashlight                | ⚠️     |      Works, see issues below                                |
 | Sensors                   | ✅     |      Works except proximity                                 |
@@ -75,7 +74,6 @@ adb shell settings put system peak_refresh_rate 120.0
 ```sh
 echo 380 > /sys/devices/virtual/flashlight_core/flashlight/torchbrightness
 ```
-- OpenCamera sometimes throws fatal error and hangs. In such case you need to change camera ID or reopen apk. Lineage camera works fine.
 - Speaker requires calibration for stereo playback. Use [ViperFX](https://github.com/likelikeslike/ViPERFX_RE) to solve this issue.
 - Bluetooth crashes while connecting to the speaker. It's vendor issue - just flash latest HyperOS and enable MTK workarounds in phh app.
 - Video hangs (in NewPipe apk for example). It's another vendor issue - fix same as above.
