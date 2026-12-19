@@ -4,10 +4,15 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 - *If your device uses VNDKLite, only use VNDKLite GSIs. To verify what image is right for your device, check the "Required Image" section of the [Treble Info](https://github.com/TrebleDroid/treble_experimentations/wiki/Frequently-Asked-Questions-(FAQ)#how-can-i-check-if-my-device-is-treble-enabled) app.*
 - *All images here **require a System-as-Root ("A/B") partition style**, unless otherwise specified through a column.*
 
+## Official Android 18
+|Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|17 Dec|Google GSI (Beta)|Google|[Download GMS](https://dl.google.com/developers/android/daifuku/images/gsi/gsi_gms_arm64-exp-DP21.261204.009-17239458-d83220d6.zip) / [Download NO GMS](https://dl.google.com/developers/android/daifuku/images/gsi/aosp_arm64-exp-DP21.261204.009-17239458-b2084319.zip)|Closed|ARM64 - X86|Dec 2026|
 
 ## Official Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|08 Dec|Veliqen OS|Aizner|[Telegram](https://t.me/veliqen) / [Download](https://github.com/eyzner/VELIQEN-OS/releases)|[GitHub](https://github.com/eyzner/VELIQEN-OS)|ARM64|Dec 2026|
 |05 Dec|Infinity X|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Dec 2026|
 |04 Dec|BlueOS|m89wppy|[Download](https://github.com/m89wppy/BlueOS/releases/tag/v1.0-gsi-treble)|[GitHub](https://github.com/m89wppy/BlueOS)|ARM64|Nov 2026|
 |01 Dec|MistOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Mist-OS_gsi/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
@@ -17,7 +22,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 |16 Jul|Google GSI (QPR2 beta)|Google|[Download GMS](https://dl.google.com/developers/android/cinnamonbun/images/gsi/gsi_gms_arm64-exp-CP41.260701.005-15834971-d6664f6a.zip) / [Download NO GMS](https://dl.google.com/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-CP41.260701.005-15834971-eaf198c8.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jul 2026|
 |22 Apr|Google GSI (QPR1 beta)|Google|[Download GMS](https://dl.google.com/developers/android/cinnamonbun/images/gsi/gsi_gms_arm64-exp-CP31.260403.005.A1-15246833-3c422ec6.zip) / [Download NO GMS](https://dl.google.com/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-CP31.260403.005.A1-15246833-96d79047.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Apr 2026|
 |26 Feb|Google GSI (Initial Beta)|Google|[Download GMS](https://dl.google.com/developers/android/cinnamonbun/images/gsi/gsi_gms_arm64-exp-CP21.260206.011-14911669-32f205cf.zip) / [Download NO GMS](https://dl.google.com/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-CP21.260206.011-14911669-04f2dce1.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Feb 2026|
-|08 Dec|Veliqen OS|Aizner|[Telegram](https://t.me/veliqen) / [Download](https://github.com/eyzner/VELIQEN-OS/releases)|[GitHub](https://github.com/eyzner/VELIQEN-OS)|ARM64|Dec 2026|
 
 
 ## Unofficial Android 17
