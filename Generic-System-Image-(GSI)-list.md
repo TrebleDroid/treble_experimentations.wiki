@@ -28,7 +28,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 ## Unofficial Android 17
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|15 Dec|LineageOS 24.0|3Rr0rExE404|[Download](https://github.com/3Rr0rExE404/LineageOS_gsi/releases/)|[GitHub](https://github.com/3Rr0rExE404/LineageOS_gsi)|ARM64|Dec 2026|
+|21 Dec|LineageOS 24.0|3Rr0rExE404|[Download](https://github.com/3Rr0rExE404/LineageOS_gsi/releases/)|[GitHub](https://github.com/3Rr0rExE404/LineageOS_gsi)|ARM64|Dec 2026|
 |07 Dec|RisingOS-Revived|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Rising-revived_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |07 Dec|PixelOS|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/PixelOS_GSI_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
 |04 Dec|DerpFest|Doze-off|[Telegram](https://t.me/dozeoff_treble) / [Download](https://github.com/Doze-off/Derpfest_treble/releases)|[GitHub](https://github.com/Doze-off/patches)|ARM64|Nov 2026|
