@@ -14,7 +14,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
  
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|20 Nov 2026|XGSI (Pixel 7 Pro port)|XGSI|[Telegram](https://t.me/shortgsi) / [Download](https://sourceforge.net/projects/shortgsi/files/Pixel%20%28from%20stock%20firmware%29/Mantainer/XGSI/XGSI_LYNX_DP21.261120.006_arm64.img/download)|Closed|ARM64|—|
+|20 Nov 2026|XGSI (Pixel 7 Pro port)|XGSI|[Telegram](https://t.me/shortgsi) / [Download](https://sourceforge.net/projects/shortgsi/files/Pixel%20%28from%20stock%20firmware%29/Mantainer/XGSI/XGSI_LYNX_DP21.261120.006_arm64.img/download)|Closed|ARM64|Dec 3099|
  
 ## Official Android 17
  
@@ -164,7 +164,7 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
  
 |Updated|Version|Image|Maintainer|Links|Sources|Architecture|Security|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|24 Nov|14|eOS4.6|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/)|Closed|ARM64|Nov 2026|
+|25 Dec|14|eOS4.6|Colors|[Download](https://sourceforge.net/projects/e-os/files/GSI/)|Closed|ARM64|Dec 2026|
 |20 Jul|14|iodéOS|iodé.tech|[Download release](https://gitlab.iode.tech/ota/release/-/tree/master/gsi) / [Download beta](https://gitlab.iode.tech/ota/betas)|[GitLab](https://gitlab.iode.tech/os/public/manifests/android)|ARM64|Sept 2025|
 |04 Jan|14|PhantomAOSP|imphantomxd|[Download](https://github.com/imphantomxd/PhantomAOSP/releases/tag/v2026.01.04)|Closed|ARM64|?|
 |28 Dec|13|Pixel Experience Plus|ChonDoit|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_peplus_patches/releases/latest)|[GitHub](https://github.com/ChonDoit/treble_peplus_patches)|ARM64|Dec 2025|
