@@ -11,11 +11,6 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 | :-----: | :---------------: | :--------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----: | :----------: | :------: |
 | 17 Dec  | Google GSI (Beta) | Google     | [Download GMS](https://dl.google.com/developers/android/daifuku/images/gsi/gsi_gms_arm64-exp-DP21.261204.009-17239458-d83220d6.zip) / [Download NO GMS](https://dl.google.com/developers/android/daifuku/images/gsi/aosp_arm64-exp-DP21.261204.009-17239458-b2084319.zip) | Closed  | ARM64 - X86  | Dec 2026 |
 
-## Unofficial Android 18
-
-| Updated     | Image                | Maintainer | Links                                                                                                                                                                                             | Sources | Architecture    | Security |
-| :---------: | :------------------: | :--------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----: | :-------------: | :------: |
-
 ## Official Android 17
 
 | Updated | Image                     | Maintainer   | Links                                                                                                                                                                                                                                                                                                                                                           | Sources                                                      | Architecture | Security  |
